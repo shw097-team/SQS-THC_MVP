@@ -179,4 +179,7 @@
 | 生效時間 | `2026-11-30T21:31:15+08:00` |
 | 有效版本 | `2026-11-30_r2_CODEX_FINAL` |
 
+
+> 發布讀回：`a5188d696e4b1dba728557baf1781834e044d6bc`／`80_W0_B1-MP_20261130`；見 `OVQP/EVIDENCE/REPO_READBACK.md`。
+
 **效力：** 本 receipt 在文件 scope 內有效；超出 scope 的產品、第三方、金融、世界效果均無效。任何「產品 READY／ACCEPTED／W0 COMPLETE」宣稱均不成立。
