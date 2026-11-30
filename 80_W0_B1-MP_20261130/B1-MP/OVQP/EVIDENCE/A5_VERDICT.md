@@ -2,7 +2,7 @@
 
 > 判定 ID：`A5-B1MP-R2-20261130-01`  
 > 候選：`SST_PLP_PH01_W0_B1-MP`／`2026-11-30_r2_CODEX_FINAL`  
-> 核心候選 digest：`d1a7c2d43e36e65bcb77b803a7c25536d4bd28f8457365355774c2d837fe948a`  
+> 核心候選 digest：`36bded0cb0c0c9daac956ff4d8569efca440d692c13fd1b1a925b4839a90cd97`  
 > 判定時間：`2026-11-30T21:31:15+08:00`  
 > 判定者：獨立 deterministic oracle（`verify_b1mp.py`），不是作者自讀、不是產品 Checker、不是 R16。
 
@@ -15,7 +15,7 @@
 | Checks | 81 |
 | Failed | 0 |
 | Blocking | 0 |
-| Candidate core digest | `d1a7c2d43e36e65bcb77b803a7c25536d4bd28f8457365355774c2d837fe948a` |
+| Candidate core digest | `36bded0cb0c0c9daac956ff4d8569efca440d692c13fd1b1a925b4839a90cd97` |
 | Evidence | `VERIFY_RESULTS.json`；`V-D_RESULTS.md`；`SOURCE_DICTIONARY.md`；`UNIT_CASE_MAP_*` |
 
 **判定語句：** 在 `EXACT_SET_FIELD_LINKAGE_DELIVERY_CONTRACT` scope 內，本候選的 2,165 Unit／4,447 Case、B6 183＋126、B1 EDGE/SEC 9、32 Op 合同、15＋2、5 COMMIT、逐 Unit 欄位鏈、相對連結、交付完整性與治理／雙去耦合文件檢查均通過；未發現 blocking。
@@ -102,7 +102,7 @@
 
 ## 5｜判定邊界
 
-1. 本判定只對 `d1a7c2d43e36e65bcb77b803a7c25536d4bd28f8457365355774c2d837fe948a` 這個核心候選有效。
+1. 本判定只對 `36bded0cb0c0c9daac956ff4d8569efca440d692c13fd1b1a925b4839a90cd97` 這個核心候選有效。
 2. 任何核心檔案變更（README／ORSP／RECP／OVQP／EVIDENCE_INDEX／START_PROMPT／maps／B6 NEG／SOURCE_DICTIONARY／GOVERNANCE_REVIEW／V-D_RESULTS／VERIFY_RESULTS）即需重新核證；A5／A6／REPO／MANIFEST 本身不在核心 digest 內。
 3. 本判定不轉移任何產品 verdict、歷史 receipt、Reader 或 R16。
 4. 本判定不證明產品可執行、產品已接受、W0 完成或世界效果。

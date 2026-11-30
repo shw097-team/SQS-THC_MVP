@@ -2,7 +2,7 @@
 
 > 決策 ID：`A6-B1MP-R2-20261130-01`  
 > 候選：`SST_PLP_PH01_W0_B1-MP`／`2026-11-30_r2_CODEX_FINAL`  
-> 核心候選 digest：`d1a7c2d43e36e65bcb77b803a7c25536d4bd28f8457365355774c2d837fe948a`  
+> 核心候選 digest：`36bded0cb0c0c9daac956ff4d8569efca440d692c13fd1b1a925b4839a90cd97`  
 > A5 verdict：`A5-B1MP-R2-20261130-01`／`PASS`／scope `EXACT_SET_FIELD_LINKAGE_DELIVERY_CONTRACT`  
 > 決策時間：`2026-11-30T21:31:15+08:00`  
 > 決策者：任務具權 human OWNER（本次明示預授權）＋CODEX 受委派記錄  
@@ -16,7 +16,7 @@
 | 主用 | 是（文件 scope） |
 | 可執行施工宣達 | 是（E4 導航 scope） |
 | Scope | `B1-MP_DOCUMENT_AND_E4_NAVIGATION` |
-| Candidate | 核心 13 檔，digest `d1a7c2d43e36e65bcb77b803a7c25536d4bd28f8457365355774c2d837fe948a` |
+| Candidate | 核心 13 檔，digest `36bded0cb0c0c9daac956ff4d8569efca440d692c13fd1b1a925b4839a90cd97` |
 | A5 | 同候選文件 A5 `PASS`；見 `OVQP/EVIDENCE/A5_VERDICT.md` |
 | Old version | GPT WORK r1；`SUPERSEDED_HISTORY`，不再主用；歷史 raw 不刪不改 |
 | LastGood | r1（文件 scope）；產品 LastGood 不變 |

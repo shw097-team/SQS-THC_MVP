@@ -5,7 +5,7 @@
 - 文件狀態：`DOCUMENT_ADOPTED_BOUNDED`（文件 scope；見 `B1-MP/ADOPTION/A6_RECEIPT.md`）。
 - 產品狀態：`PRODUCT_ACTUAL=NOT_EXECUTED`；`FIN_ORDER=DENY`；B3 `R-12 HOLD`。
 - 唯一入口：`B1-MP/README.md`。
-- 核心候選 digest：`d1a7c2d43e36e65bcb77b803a7c25536d4bd28f8457365355774c2d837fe948a`。
+- 核心候選 digest：`36bded0cb0c0c9daac956ff4d8569efca440d692c13fd1b1a925b4839a90cd97`。
 - 公開投影不是本地 raw；完整索引與 LOCAL_ONLY 原值不在此。
 
 ## 讀取順序
