@@ -1,0 +1,478 @@
+{
+  "package": "<LOCAL_OUTPUT>",
+  "sources": {
+    "B1": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B3_r7\\SST_PLP_PH01_W0_B1_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md",
+      "bytes": 266543,
+      "lines": 2877,
+      "sha256": "28437e1b249291f9a89c54c35c23fa11f515d1803c770d4a65e6b28f394f63f7",
+      "units": 30,
+      "cases": 60
+    },
+    "B2": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B3_r7\\SST_PLP_PH01_W0_B2_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md",
+      "bytes": 12552061,
+      "lines": 131547,
+      "sha256": "acd3282319116142cf55b1bd7d109d1cf08a62907cd05dee8e65eef49554c340",
+      "units": 1465,
+      "cases": 2930
+    },
+    "B3": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B3_r7\\SST_PLP_PH01_W0_B3_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md",
+      "bytes": 1577104,
+      "lines": 11984,
+      "sha256": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5",
+      "units": 365,
+      "cases": 752
+    },
+    "B4": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B4_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+      "bytes": 348822,
+      "lines": 2432,
+      "sha256": "15a74095f1f0855c9d3efeb0efb7897564fa175d43e3b70e454358f7981bc5ae",
+      "units": 59,
+      "cases": 136
+    },
+    "B5": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B5_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+      "bytes": 423169,
+      "lines": 3174,
+      "sha256": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e",
+      "units": 85,
+      "cases": 176
+    },
+    "B6": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B6_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+      "bytes": 615677,
+      "lines": 4777,
+      "sha256": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+      "units": 119,
+      "cases": 309
+    },
+    "B7": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B7_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+      "bytes": 125574,
+      "lines": 1111,
+      "sha256": "a78f3dc38f410bd9e72b247cc8de0853820b4d397ae4401ee51bd3c3ef2d0a55",
+      "units": 21,
+      "cases": 42
+    },
+    "B8": {
+      "path": "<K>\\SST_PLP_PH01_W0_B0-B8\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B8_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+      "bytes": 121378,
+      "lines": 1064,
+      "sha256": "fdd364a767dcfad1f12d56884c779a9b9a592e4b667cadc54ac7ec30fbb3efe8",
+      "units": 21,
+      "cases": 42
+    }
+  },
+  "checks": [
+    {
+      "name": "B1 unit count",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "B1 case count",
+      "ok": true,
+      "detail": "60 vs 60"
+    },
+    {
+      "name": "B1 unique unit_id",
+      "ok": true,
+      "detail": "30/30"
+    },
+    {
+      "name": "B1 unique key",
+      "ok": true,
+      "detail": "30/30"
+    },
+    {
+      "name": "B1 unique case_id",
+      "ok": true,
+      "detail": "60/60"
+    },
+    {
+      "name": "B1 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B2 unit count",
+      "ok": true,
+      "detail": "1465"
+    },
+    {
+      "name": "B2 case count",
+      "ok": true,
+      "detail": "2930 vs 2930"
+    },
+    {
+      "name": "B2 unique unit_id",
+      "ok": true,
+      "detail": "1465/1465"
+    },
+    {
+      "name": "B2 unique key",
+      "ok": true,
+      "detail": "1465/1465"
+    },
+    {
+      "name": "B2 unique case_id",
+      "ok": true,
+      "detail": "2930/2930"
+    },
+    {
+      "name": "B2 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B3 unit count",
+      "ok": true,
+      "detail": "365"
+    },
+    {
+      "name": "B3 case count",
+      "ok": true,
+      "detail": "752 vs 752"
+    },
+    {
+      "name": "B3 unique unit_id",
+      "ok": true,
+      "detail": "365/365"
+    },
+    {
+      "name": "B3 unique key",
+      "ok": true,
+      "detail": "365/365"
+    },
+    {
+      "name": "B3 unique case_id",
+      "ok": true,
+      "detail": "752/752"
+    },
+    {
+      "name": "B3 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B4 unit count",
+      "ok": true,
+      "detail": "59"
+    },
+    {
+      "name": "B4 case count",
+      "ok": true,
+      "detail": "136 vs 136"
+    },
+    {
+      "name": "B4 unique unit_id",
+      "ok": true,
+      "detail": "59/59"
+    },
+    {
+      "name": "B4 unique key",
+      "ok": true,
+      "detail": "59/59"
+    },
+    {
+      "name": "B4 unique case_id",
+      "ok": true,
+      "detail": "136/136"
+    },
+    {
+      "name": "B4 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B5 unit count",
+      "ok": true,
+      "detail": "85"
+    },
+    {
+      "name": "B5 case count",
+      "ok": true,
+      "detail": "176 vs 176"
+    },
+    {
+      "name": "B5 unique unit_id",
+      "ok": true,
+      "detail": "85/85"
+    },
+    {
+      "name": "B5 unique key",
+      "ok": true,
+      "detail": "85/85"
+    },
+    {
+      "name": "B5 unique case_id",
+      "ok": true,
+      "detail": "176/176"
+    },
+    {
+      "name": "B5 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B6 unit count",
+      "ok": true,
+      "detail": "119"
+    },
+    {
+      "name": "B6 case count",
+      "ok": true,
+      "detail": "309 vs 309"
+    },
+    {
+      "name": "B6 unique unit_id",
+      "ok": true,
+      "detail": "119/119"
+    },
+    {
+      "name": "B6 unique key",
+      "ok": true,
+      "detail": "119/119"
+    },
+    {
+      "name": "B6 unique case_id",
+      "ok": true,
+      "detail": "309/309"
+    },
+    {
+      "name": "B6 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B7 unit count",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "name": "B7 case count",
+      "ok": true,
+      "detail": "42 vs 42"
+    },
+    {
+      "name": "B7 unique unit_id",
+      "ok": true,
+      "detail": "21/21"
+    },
+    {
+      "name": "B7 unique key",
+      "ok": true,
+      "detail": "21/21"
+    },
+    {
+      "name": "B7 unique case_id",
+      "ok": true,
+      "detail": "42/42"
+    },
+    {
+      "name": "B7 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "B8 unit count",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "name": "B8 case count",
+      "ok": true,
+      "detail": "42 vs 42"
+    },
+    {
+      "name": "B8 unique unit_id",
+      "ok": true,
+      "detail": "21/21"
+    },
+    {
+      "name": "B8 unique key",
+      "ok": true,
+      "detail": "21/21"
+    },
+    {
+      "name": "B8 unique case_id",
+      "ok": true,
+      "detail": "42/42"
+    },
+    {
+      "name": "B8 declared==table",
+      "ok": true,
+      "detail": "0 symmetric diff"
+    },
+    {
+      "name": "exact set 2165 units",
+      "ok": true,
+      "detail": "2165"
+    },
+    {
+      "name": "exact set 4447 cases",
+      "ok": true,
+      "detail": "4447"
+    },
+    {
+      "name": "map exists UNIT_CASE_MAP_B1-B3.md",
+      "ok": true,
+      "detail": "<LOCAL_OUTPUT>\\OVQP\\EVIDENCE\\UNIT_CASE_MAP_B1-B3.md"
+    },
+    {
+      "name": "map exists UNIT_CASE_MAP_B4-B8.md",
+      "ok": true,
+      "detail": "<LOCAL_OUTPUT>\\OVQP\\EVIDENCE\\UNIT_CASE_MAP_B4-B8.md"
+    },
+    {
+      "name": "map covers all units",
+      "ok": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "name": "map field-level exact match",
+      "ok": true,
+      "detail": "bad=[] count=0"
+    },
+    {
+      "name": "B6 PORT_FIELD 63 units",
+      "ok": true,
+      "detail": "63"
+    },
+    {
+      "name": "B6 PORT_FIELD 189 cases",
+      "ok": true,
+      "detail": "189"
+    },
+    {
+      "name": "B6 PORT_FIELD 63 POS",
+      "ok": true,
+      "detail": "63"
+    },
+    {
+      "name": "B6 PORT_FIELD 126 NEG",
+      "ok": true,
+      "detail": "126"
+    },
+    {
+      "name": "B6 309 total",
+      "ok": true,
+      "detail": "119 units / 309 cases"
+    },
+    {
+      "name": "core exists README.md",
+      "ok": true,
+      "detail": "22839"
+    },
+    {
+      "name": "core exists ORSP_INDEX.md",
+      "ok": true,
+      "detail": "63828"
+    },
+    {
+      "name": "core exists RECP/README.md",
+      "ok": true,
+      "detail": "40331"
+    },
+    {
+      "name": "core exists OVQP/README.md",
+      "ok": true,
+      "detail": "11959"
+    },
+    {
+      "name": "core exists OVQP/EVIDENCE_INDEX.md",
+      "ok": true,
+      "detail": "10577"
+    },
+    {
+      "name": "core exists START_PROMPT.md",
+      "ok": true,
+      "detail": "4992"
+    },
+    {
+      "name": "32 Op present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "DAG 15 requires",
+      "ok": true,
+      "detail": "15"
+    },
+    {
+      "name": "DAG 2 observes",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "5 COMMIT files",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "B6 20 Edge IDs",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "B6 8 Port names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6 63 fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6 6 COMPAT",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "name": "README marker PRODUCT_ACTUAL=NOT_EXECUTED",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README marker FIN_ORDER=DENY",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README marker A5_PRODUCT=NOT_EXECUTED",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README marker A6_PRODUCT=NOT_EXECUTED",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "README marker W0_PARTIAL/HOLD",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all relative links resolve",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no secret-like values",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no self hash",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": [],
+  "ok": true
+}
