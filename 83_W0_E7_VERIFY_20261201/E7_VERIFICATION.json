@@ -1,0 +1,61 @@
+{
+ "schema": "SST.PH01.W0.E7.Verification/1",
+ "repo_head": "6c4edaa563d4a66075f5cbd6995300f0f947e789",
+ "e4_freeze": "2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806",
+ "e5_freeze": "d22271b588b91f52142180578456fc9adf33409b534c7341d42de47e45fe367d",
+ "e5_freeze_members": 24,
+ "counts": {
+  "total": 4447,
+  "pass": 3060,
+  "hold": 1385,
+  "fail": 2,
+  "e5_tally_hold_after": 1387,
+  "note": "E5 hold_after=1387 is non-pass (1385 HOLD + 2 FAIL_QLF)"
+ },
+ "b2_a6": {
+  "verdict": "ACCEPT_B2_DMP_APPLIED_SCOPE_BOUNDED",
+  "moved": 122,
+  "pass": 122,
+  "hold": 40,
+  "fail": 2,
+  "a6": "A6-B2DMP-R1-20261201-01",
+  "provenance": {
+   "record": "DELEGATED_RECEIPT",
+   "signature": null,
+   "window_id": null,
+   "quoted_owner_message": true,
+   "note": "delegated record per B1-MP A6 precedent; not a human signature"
+  }
+ },
+ "dmp_r2": {
+  "candidate_sha256": "afb72b12797230668fd778479431ced33f1c9eb491bf922a9aaf223882618e0d",
+  "actual_sha256": "afb72b12797230668fd778479431ced33f1c9eb491bf922a9aaf223882618e0d",
+  "a5": "PASS_MECHANICAL",
+  "units": 365,
+  "owner_missing": 104,
+  "requiredness_missing": 104,
+  "a6": "ABSENT",
+  "b3_state": "HOLD_R12"
+ },
+ "freeze_publish_record_drift": true,
+ "w1": "NOT_ADMITTED",
+ "cause_counts": {
+  "LOCATOR": 5,
+  "SPEC_BASELINE": 278,
+  "OWNER_RATIFICATION": 2,
+  "ORACLE": 57,
+  "ORIGINAL_ARTEFACT": 12,
+  "QUALIFIER_MISMATCH_FAIL": 2,
+  "ORACLE_B2F05": 6,
+  "UNCLASSIFIED_B2": 34,
+  "SPEC_AND_AUTHORITY": 752,
+  "SOURCE": 69,
+  "DISCRIMINATING_INPUT": 4,
+  "ABI": 73,
+  "PARITY": 6,
+  "REAL_FIXTURE": 63,
+  "FUO": 5,
+  "DEPENDENCY": 3,
+  "R16_AUDIT": 16
+ }
+}

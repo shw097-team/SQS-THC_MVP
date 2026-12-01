@@ -1,0 +1,8 @@
+{
+ "admission": "NOT_ADMITTED",
+ "evidence": [
+  "no W1 execution pack in repo",
+  "no same-candidate W1 A5/A6",
+  "W0 seven conditions not all met"
+ ]
+}

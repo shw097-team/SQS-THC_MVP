@@ -1,0 +1,26 @@
+{
+ "wave": "83_W0_E7_VERIFY_20261201",
+ "label": "SST-PLP-PH01-W0-E7-VERIFY",
+ "repo_head": "6c4edaa563d4a66075f5cbd6995300f0f947e789",
+ "e5_freeze": "d22271b588b91f52142180578456fc9adf33409b534c7341d42de47e45fe367d",
+ "counts": {
+  "total": 4447,
+  "pass": 3060,
+  "hold": 1385,
+  "fail": 2,
+  "e5_tally_hold_after": 1387,
+  "note": "E5 hold_after=1387 is non-pass (1385 HOLD + 2 FAIL_QLF)"
+ },
+ "b2_a6": "A6-B2DMP-R1-20261201-01",
+ "b2_verdict": "ACCEPT_B2_DMP_APPLIED_SCOPE_BOUNDED",
+ "dmp_r2": {
+  "a5": "PASS_MECHANICAL",
+  "a6": "ABSENT",
+  "b3": "HOLD_R12"
+ },
+ "freeze_publish_record_drift": true,
+ "w1": "NOT_ADMITTED",
+ "status": "W0_PARTIAL",
+ "product_commits": 0,
+ "fin_order": "DENY"
+}
