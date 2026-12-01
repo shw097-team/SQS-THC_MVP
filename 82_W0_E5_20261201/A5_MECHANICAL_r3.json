@@ -1,0 +1,666 @@
+{
+ "schema": "SST.PH01.W0.DMP.A5Mechanical/3",
+ "candidate": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r3.md",
+ "sha256": "e9c2c7b80ace5a2d78a7b915657a21cab8c1213e7d8374a8ad957787ffdc1039",
+ "units": 365,
+ "units_with_owner": 344,
+ "units_with_requiredness": 365,
+ "child_predicates": 11,
+ "join": {
+  "child_keys": [
+   "REQ-01::AUTHOR-SPLIT-01",
+   "REQ-01::AUTHOR-SPLIT-02",
+   "REQ-01::AUTHOR-SPLIT-03",
+   "REQ-01::AUTHOR-SPLIT-04",
+   "REQ-01::AUTHOR-SPLIT-05",
+   "REQ-01::AUTHOR-SPLIT-06",
+   "REQ-01::AUTHOR-SPLIT-07",
+   "REQ-01::AUTHOR-SPLIT-08",
+   "REQ-01::AUTHOR-SPLIT-09",
+   "REQ-01::AUTHOR-SPLIT-10",
+   "REQ-12::AUTHOR-SPLIT-02"
+  ],
+  "b2_tool_keys": 1447,
+  "joined": 11,
+  "missing": [],
+  "rule": "exact REQ-id join only; no fuzzy match, no basename match"
+ },
+ "still_undetermined": [
+  {
+   "unit": "B3.U0001",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0002",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0003",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0004",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0005",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0006",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0007",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0008",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0009",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0010",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0011",
+   "kind": "CHILD",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0220",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0221",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0222",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0223",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0224",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0225",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0226",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0227",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0250",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0251",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0252",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0253",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0254",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0255",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0268",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0269",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0270",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0271",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0276",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0277",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0279",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0280",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0281",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0282",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0283",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0286",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0289",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0290",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0291",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0292",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0293",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0296",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0301",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0302",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0308",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0327",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0328",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0329",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0330",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0331",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0332",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0333",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0334",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0335",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0336",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0337",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0338",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0339",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0340",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0341",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0342",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0343",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0344",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0345",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0346",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0347",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "applicability",
+    "admission"
+   ]
+  },
+  {
+   "unit": "B3.U0348",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0349",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0350",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0351",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0352",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0353",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0354",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0355",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0356",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0357",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0358",
+   "kind": "PROTECTED",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0359",
+   "kind": "RECOVERY",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0360",
+   "kind": "RECOVERY",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0361",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0362",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0363",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0364",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability"
+   ]
+  },
+  {
+   "unit": "B3.U0365",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability"
+   ]
+  }
+ ],
+ "checks": {
+  "all_365": true,
+  "eleven_children": true,
+  "every_kind_present": true
+ },
+ "verdict": "PASS_MECHANICAL"
+}
