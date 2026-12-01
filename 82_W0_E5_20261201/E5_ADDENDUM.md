@@ -2,7 +2,7 @@
 
 > 基線：E4 凍結 `2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806`（4447 案、PASS 2936、HOLD 1511）。
 > 本輪只跑受影案（B1 BASE-017/018 共 4 案、B1 FDA 14 案），其餘 4,429 案不重跑。
-> E5 凍結：`0b05b18b35ccd6270cd69d809c4d2d55cad44d2318af3e76f697f294215eb260`（21 members）。
+> E5 凍結：`0363c8fd05cfbe55674be5123ae8621d82be39a89afd31252d3dc61768acaa33`（24 members）。
 
 ## 1｜本輪實際閉合
 

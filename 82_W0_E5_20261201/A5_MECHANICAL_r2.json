@@ -1,0 +1,26 @@
+{
+ "schema": "SST.PH01.W0.DMP.A5Mechanical/2",
+ "candidate": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r2.md",
+ "sha256": "afb72b12797230668fd778479431ced33f1c9eb491bf922a9aaf223882618e0d",
+ "units": 365,
+ "units_in_table": 365,
+ "kinds": {
+  "CHILD": 11,
+  "DOC_BRIDGE": 92,
+  "H1_ROUTE": 81,
+  "CHILD_ROUTE": 90,
+  "BEHAVIOR_ROUTE": 73,
+  "PROTECTED": 11,
+  "RECOVERY": 2,
+  "AUTHORITY_SEAM": 5
+ },
+ "owner_missing": 104,
+ "requiredness_missing": 104,
+ "source_bound": 275,
+ "checks": {
+  "all_365": true,
+  "every_kind_has_rows": true,
+  "no_invented_values": true
+ },
+ "verdict": "PASS_MECHANICAL"
+}
