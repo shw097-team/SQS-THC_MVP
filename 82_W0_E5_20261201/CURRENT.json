@@ -3,7 +3,7 @@
  "label": "SST-PLP-PH01-W0-E5",
  "status": "W0_PARTIAL",
  "baseline_freeze": "2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806",
- "e5_freeze": "0363c8fd05cfbe55674be5123ae8621d82be39a89afd31252d3dc61768acaa33",
+ "e5_freeze": "d22271b588b91f52142180578456fc9adf33409b534c7341d42de47e45fe367d",
  "b2_adopted": {
   "a6": "A6-B2DMP-R1-20261201-01",
   "moved_to_pass": 122,
