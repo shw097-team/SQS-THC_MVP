@@ -2,7 +2,7 @@
 
 > 基線：E4 凍結 `2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806`（4447 案、PASS 2936、HOLD 1511）。
 > 本輪只跑受影案（B1 BASE-017/018 共 4 案、B1 FDA 14 案），其餘 4,429 案不重跑。
-> E5 凍結：`6a7270f923652f761cf922c91f2d08ab08c9e5a4732472327f2ee3c55841ecfd`（15 members）。
+> E5 凍結：`0b05b18b35ccd6270cd69d809c4d2d55cad44d2318af3e76f697f294215eb260`（21 members）。
 
 ## 1｜本輪實際閉合
 
@@ -13,8 +13,9 @@
 | BASE-017 | HOLD_TARGET_UNRESOLVED | **HOLD_CANDIDATE_NOT_RATIFIED**（binding 可回定位，但未經 Owner 批准） | SPEC 明寫 `CANDIDATE_NOT_RATIFIED；不冒原權`；本輪只記錄候選，不計 PASS |
 | FDA live_submit | HOLD_DENY_INVARIANT_CONSTANT | **PASS_DENY_INVARIANT**（POS＋NEG 2 案） | 已執行 `test_no_live_broker_write` OK＋binding `denied_scope: live broker write` |
 | F06 B2→B5 | B5 receiver 0/1,465 | **10/1,465** accepted | pypi 官方 JSON（10 筆 HTTP 200，raw sha 逐筆 pin）；8 筆為 NOT_A_DISTRIBUTION |
+| **B2 DMP_r1（A6 採納）** | B2 164 HOLD | **122 案轉 PASS**、42 案具名 HOLD（6 B2-F05、34 route 不可解析、2 qualifier 真不符） | `A6-B2DMP-R1-20261201-01`，scope `B2_REQUIREDNESS_AND_ROUTE_ONLY`；逐案 oracle/actual/first_fail 見 `B2_DMP_R1_APPLIED.json` |
 
-**tally：PASS 2936 → 2938（+2）；HOLD 1511 → 1509。**
+**tally：PASS 2936 → 3060（+124）；HOLD 1511 → 1387。**
 
 ## 2｜BASE 逐列
 
@@ -32,17 +33,17 @@
 | case | verdict | basis |
 |---|---|---|
 | B1.POS.FDA_watch_ui | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
-| B1.NEG.FDA_watch_ui | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
+| B1.NEG.FDA_watch_ui | HOLD_BASELINE_NOT_VALID | F03/D-3 simulated broker; baseline not an original FDA artefact |
 | B1.POS.FDA_radar_signal | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
-| B1.NEG.FDA_radar_signal | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
+| B1.NEG.FDA_radar_signal | HOLD_BASELINE_NOT_VALID | F03/D-3 simulated broker; baseline not an original FDA artefact |
 | B1.POS.FDA_xs_compile | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
-| B1.NEG.FDA_xs_compile | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
+| B1.NEG.FDA_xs_compile | HOLD_BASELINE_NOT_VALID | F03/D-3 simulated broker; baseline not an original FDA artefact |
 | B1.POS.FDA_xs_backtest | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
-| B1.NEG.FDA_xs_backtest | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
+| B1.NEG.FDA_xs_backtest | HOLD_BASELINE_NOT_VALID | F03/D-3 simulated broker; baseline not an original FDA artefact |
 | B1.POS.FDA_at_simulated_order | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
-| B1.NEG.FDA_at_simulated_order | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
+| B1.NEG.FDA_at_simulated_order | HOLD_BASELINE_NOT_VALID | F03/D-3 simulated broker; baseline not an original FDA artefact |
 | B1.POS.FDA_broker_external_event_read | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
-| B1.NEG.FDA_broker_external_event_read | HOLD_ORIGINAL_ARTEFACT_ABSENT | F03 window/handle/raw for this slot still absent |
+| B1.NEG.FDA_broker_external_event_read | HOLD_BASELINE_NOT_VALID | F03/D-3 simulated broker; baseline not an original FDA artefact |
 | B1.POS.FDA_broker_live_submit | PASS_DENY_INVARIANT | EXECUTED_SECURITY_CEILING_TEST_AND_DECLARED_DENIED_SCOPE |
 | B1.NEG.FDA_broker_live_submit | PASS_DENY_INVARIANT | EXECUTED_SECURITY_CEILING_TEST_AND_DECLARED_DENIED_SCOPE |
 

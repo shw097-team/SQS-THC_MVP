@@ -1,0 +1,31 @@
+{
+ "schema": "SST.PH01.W0.A6/1",
+ "decision_id": "A6-B2DMP-R1-20261201-01",
+ "candidate": "SST_PLP_PH01_W0_B1-DMP_r1",
+ "candidate_sha256": "c8642ffd0832e3bbd36f55bbb15e5cc93fce284daf0b771de726a0fa9a1f1220",
+ "a5": {
+  "id": "A5-B2DMP-R1-20261201-01",
+  "verdict": "PASS_MECHANICAL",
+  "scope": "MECHANICAL_COMPLETENESS"
+ },
+ "decision": "ADOPT_DMP_BOUNDED",
+ "scope": "B2_REQUIREDNESS_AND_ROUTE_ONLY",
+ "decided_at": "2026-12-01T20:51:19+0800",
+ "decider": "SST W0 具權 human OWNER（本輪明示決策）",
+ "owner_text": "採用「B2 受界先採納、B3 另出 DMP_r2」方案，兩線並行，不互相等待。本決策僅適用於已核實身份、原 A5 合格且具權的 B2 差額，不包含 B3 採納、產品效果或獨立接受。",
+ "included": [
+  "DMP_r1 §1 qualifier table",
+  "§2 N1-N5 non-Q contract",
+  "§3 R1-R3 route precedence"
+ ],
+ "excluded": [
+  "DMP_r1 §4 B3 typed mapping",
+  "B3 construction",
+  "product A6",
+  "R16",
+  "any world effect",
+  "F01 binding ratification",
+  "F03/F04 oracle"
+ ],
+ "note": "document adoption only; no B3JOIN/CHILD/ROUTE/COMMIT is authorised by this receipt"
+}

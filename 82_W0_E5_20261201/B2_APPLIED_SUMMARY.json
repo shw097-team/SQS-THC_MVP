@@ -1,0 +1,14 @@
+{
+ "a6": "A6-B2DMP-R1-20261201-01",
+ "holds": 164,
+ "moved_to_pass": 122,
+ "verdicts": {
+  "FAIL_QLF": 2,
+  "HOLD_ORACLE_B2F05": 6,
+  "HOLD_UNCLASSIFIED": 34,
+  "PASS_DMP_COMPOSITE": 2,
+  "PASS_DMP_QLF": 66,
+  "PASS_REFUSAL_DMP_ROUTE": 54
+ },
+ "claim": "each PASS carries rule id, oracle (carrier line), actual and first_fail; 40 cases stay HOLD with named causes"
+}
