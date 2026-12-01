@@ -1,0 +1,70 @@
+{
+ "wave": "81_W0_E4_20261201",
+ "label": "SST-PLP-PH01-W0-E4",
+ "status": "W0_PARTIAL",
+ "fin_order": "DENY",
+ "b3": "R-12 HOLD",
+ "product_commits": 0,
+ "accepted": false,
+ "evidence_digest": "2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806",
+ "evidence_members": 22,
+ "manifest_self_check": true,
+ "cases": 4447,
+ "batches": {
+  "B1": {
+   "HOLD_BASELINE_NOT_VALID": 12,
+   "HOLD_DENY_INVARIANT_CONSTANT": 2,
+   "HOLD_ORACLE_UNBOUND": 5,
+   "HOLD_ORIGINAL_ARTEFACT_ABSENT": 6,
+   "HOLD_TARGET_UNRESOLVED": 6,
+   "PASS_REFUSAL": 12,
+   "PASS_SOURCE_BOUND": 17
+  },
+  "B2": {
+   "HOLD": 164,
+   "PASS": 2766
+  },
+  "B3": {
+   "HOLD_R12_NO_NEW_AUTHORISATION": 752
+  },
+  "B4": {
+   "HOLD_BASELINE_NOT_VALID": 48,
+   "HOLD_DENY_INVARIANT_CONSTANT": 2,
+   "HOLD_ORACLE_UNBOUND": 37,
+   "HOLD_ORIGINAL_ARTEFACT_ABSENT": 6,
+   "HOLD_SOURCE_UNBOUND": 6,
+   "PASS_REFUSAL": 12,
+   "PASS_SOURCE_BOUND": 25
+  },
+  "B5": {
+   "HOLD_ABI_UNBOUND": 2,
+   "HOLD_BASELINE_NOT_VALID": 122,
+   "PASS_REFUSAL": 26,
+   "PASS_SOURCE_BOUND": 26
+  },
+  "B6": {
+   "HOLD_ABI_UNBOUND": 71,
+   "HOLD_BASELINE_NOT_VALID": 63,
+   "HOLD_DENY_INVARIANT_CONSTANT": 2,
+   "HOLD_FIXTURE_CONSTRUCTED": 63,
+   "HOLD_PARITY_NOT_CLAIMED": 6,
+   "HOLD_SOURCE_UNBOUND": 63,
+   "PASS_SOURCE_BOUND": 41
+  },
+  "B7": {
+   "HOLD_BASELINE_NOT_VALID": 18,
+   "HOLD_FUO_NOT_QUALIFIED": 5,
+   "HOLD_ORACLE_UNBOUND": 5,
+   "HOLD_REQUIRES_INCOMPLETE": 3,
+   "PASS_REFUSAL": 3,
+   "PASS_SOURCE_BOUND": 8
+  },
+  "B8": {
+   "HOLD_BASELINE_NOT_VALID": 16,
+   "HOLD_ORACLE_UNBOUND": 10,
+   "HOLD_ORIGINAL_AUDIT_ABSENT": 16
+  }
+ },
+ "verdict": "ACCEPT_NON_INFLATION",
+ "note": "documents + redacted receipt summary only; full evidence stays in the work root"
+}
