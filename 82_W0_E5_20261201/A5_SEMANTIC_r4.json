@@ -1,0 +1,2222 @@
+{
+ "schema": "SST.PH01.W0.DMP.A5Semantic/4",
+ "candidate": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r4.md",
+ "sha256": "79f3e6e2700857767fb1a8166e192ecc6f67633e0b5edd74e797097dc1cb7c4d",
+ "checks": {
+  "h1_one_delta_class_each": true,
+  "pointer_not_counted": true,
+  "ready_owner_present": true,
+  "ready_has_oracle": true,
+  "joins_carry_full_key": true,
+  "eleven_children": true,
+  "all_365": true
+ },
+ "exact": 150,
+ "pointer": 215,
+ "missing": 0,
+ "ready": [
+  "B3.U0001",
+  "B3.U0002",
+  "B3.U0003",
+  "B3.U0004",
+  "B3.U0005",
+  "B3.U0006",
+  "B3.U0007",
+  "B3.U0008",
+  "B3.U0009",
+  "B3.U0010",
+  "B3.U0011",
+  "B3.U0104",
+  "B3.U0105",
+  "B3.U0109",
+  "B3.U0110",
+  "B3.U0111",
+  "B3.U0123",
+  "B3.U0124",
+  "B3.U0125",
+  "B3.U0126",
+  "B3.U0127",
+  "B3.U0128",
+  "B3.U0185",
+  "B3.U0186",
+  "B3.U0187",
+  "B3.U0188",
+  "B3.U0189",
+  "B3.U0190",
+  "B3.U0191",
+  "B3.U0192",
+  "B3.U0193",
+  "B3.U0194",
+  "B3.U0195",
+  "B3.U0196",
+  "B3.U0197",
+  "B3.U0198",
+  "B3.U0199",
+  "B3.U0200",
+  "B3.U0201",
+  "B3.U0202",
+  "B3.U0203",
+  "B3.U0204",
+  "B3.U0205",
+  "B3.U0206",
+  "B3.U0207",
+  "B3.U0208",
+  "B3.U0209",
+  "B3.U0210",
+  "B3.U0211",
+  "B3.U0212",
+  "B3.U0213",
+  "B3.U0214",
+  "B3.U0215",
+  "B3.U0216",
+  "B3.U0217",
+  "B3.U0218",
+  "B3.U0219",
+  "B3.U0228",
+  "B3.U0229",
+  "B3.U0230",
+  "B3.U0231",
+  "B3.U0232",
+  "B3.U0233",
+  "B3.U0234",
+  "B3.U0235",
+  "B3.U0236",
+  "B3.U0237",
+  "B3.U0238",
+  "B3.U0239",
+  "B3.U0240",
+  "B3.U0241",
+  "B3.U0242",
+  "B3.U0243",
+  "B3.U0244",
+  "B3.U0245",
+  "B3.U0246",
+  "B3.U0247",
+  "B3.U0248",
+  "B3.U0249",
+  "B3.U0256",
+  "B3.U0257",
+  "B3.U0258",
+  "B3.U0259",
+  "B3.U0260",
+  "B3.U0261",
+  "B3.U0262",
+  "B3.U0263",
+  "B3.U0264",
+  "B3.U0265",
+  "B3.U0266",
+  "B3.U0267",
+  "B3.U0272",
+  "B3.U0273",
+  "B3.U0274",
+  "B3.U0305",
+  "B3.U0309",
+  "B3.U0310",
+  "B3.U0311",
+  "B3.U0312",
+  "B3.U0313",
+  "B3.U0314",
+  "B3.U0315",
+  "B3.U0316",
+  "B3.U0317",
+  "B3.U0318",
+  "B3.U0319",
+  "B3.U0320",
+  "B3.U0321",
+  "B3.U0322",
+  "B3.U0323",
+  "B3.U0324",
+  "B3.U0325",
+  "B3.U0326",
+  "B3.U0360",
+  "B3.U0361",
+  "B3.U0362",
+  "B3.U0363",
+  "B3.U0364",
+  "B3.U0365"
+ ],
+ "ready_count": 119,
+ "typed_missing": [
+  {
+   "unit": "B3.U0012",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0013",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0014",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0015",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0016",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0017",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0018",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0019",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0020",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0021",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0022",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0023",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0024",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0025",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0026",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0027",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0028",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0029",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0030",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0031",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0032",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0033",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0034",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0035",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0036",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0037",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0038",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0039",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0040",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0041",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0042",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0043",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0044",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0045",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0046",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0047",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0048",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0049",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0050",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0051",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0052",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0053",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0054",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0055",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0056",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0057",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0058",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0059",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0060",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0061",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0062",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0063",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0064",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0065",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0066",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0067",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0068",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0069",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0070",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0071",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0072",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0073",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0074",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0075",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0076",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0077",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0078",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0079",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0080",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0081",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0082",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0083",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0084",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0085",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0086",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0087",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0088",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0089",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0090",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0091",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0092",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0093",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0094",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0095",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0096",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0097",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0098",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0099",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0100",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0101",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0102",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0103",
+   "kind": "DOC_BRIDGE",
+   "missing": [
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0106",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0107",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0108",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0112",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0113",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0114",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0115",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0116",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0117",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0118",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0119",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0120",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0121",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0122",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0129",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0130",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0131",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0132",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0133",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0134",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0135",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0136",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0137",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0138",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0139",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0140",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0141",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0142",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0143",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0144",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0145",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0146",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0147",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0148",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0149",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0150",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0151",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0152",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0153",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0154",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0155",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0156",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0157",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0158",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0159",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0160",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0161",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0162",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0163",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0164",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0165",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0166",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0167",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0168",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0169",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0170",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0171",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0172",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0173",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0174",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0175",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0176",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0177",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0178",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0179",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0180",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0181",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0182",
+   "kind": "H1_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0183",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0184",
+   "kind": "H1_ROUTE",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0220",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0221",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0222",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0223",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0224",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0225",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0226",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0227",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0250",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0251",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0252",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0253",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0254",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0255",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0268",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0269",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0270",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0271",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0275",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0276",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0277",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0278",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0279",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0280",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0281",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0282",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0283",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0284",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0285",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0286",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0287",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0288",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0289",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0290",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0291",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0292",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0293",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0294",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0295",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0296",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0297",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0298",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0299",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0300",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0301",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0302",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0303",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0304",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0306",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0307",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0308",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0327",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0328",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0329",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0330",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0331",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0332",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0333",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0334",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0335",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0336",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0337",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0338",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0339",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0340",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0341",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0342",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0343",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0344",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0345",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0346",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0347",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "owner",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0348",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0349",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0350",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0351",
+   "kind": "PROTECTED",
+   "missing": [],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0352",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0353",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0354",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0355",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0356",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0357",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0358",
+   "kind": "PROTECTED",
+   "missing": [
+    "admission"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0359",
+   "kind": "RECOVERY",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_CLAUSE"
+  }
+ ],
+ "join": {
+  "rows": [
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-01",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-02",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-03",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-04",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-05",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-06",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-07",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-08",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-09",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-01::AUTHOR-SPLIT-10",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   },
+   {
+    "child": "REQ-12::AUTHOR-SPLIT-02",
+    "counterparts": [],
+    "status": "NO_B2_COUNTERPART"
+   }
+  ],
+  "found": 0,
+  "total": 11,
+  "rule": "exact tool-id occurrence in the child text; full key carried"
+ },
+ "verdict": "PASS_SEMANTIC"
+}
