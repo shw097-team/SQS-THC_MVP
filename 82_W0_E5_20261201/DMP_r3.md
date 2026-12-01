@@ -19,7 +19,7 @@
 | kind | units | 仍 NOT_IN_PAYLOAD（owner） |
 |---|---:|---:|
 | AUTHORITY_SEAM | 5 | 0 |
-| BEHAVIOR_ROUTE | 73 | 21 |
+| BEHAVIOR_ROUTE | 73 | 19 |
 | CHILD | 11 | 0 |
 | CHILD_ROUTE | 90 | 0 |
 | DOC_BRIDGE | 92 | 0 |
@@ -27,7 +27,7 @@
 | PROTECTED | 11 | 0 |
 | RECOVERY | 2 | 0 |
 
-合計 365 unit；仍缺 Owner 21。
+合計 365 unit；仍缺 Owner 19。
 
 ## 3｜B2→B3 typed join
 
@@ -381,7 +381,7 @@
 | B3.U0324 | BEHAVIOR_ROUTE | `CAP:CAP-FACT` | R13 | R13 | ORIGINAL_READER_PENDING | PH04` / `P4-W01M | PENDING | 2 |
 | B3.U0325 | BEHAVIOR_ROUTE | `CAP:CAP-SHARED` | SQS/GENIE Consumers | SQS/GENIE Consumers | ORIGINAL_READER_PENDING | PH03` / `P3-W00M/P3-W02M | PENDING | 2 |
 | B3.U0326 | BEHAVIOR_ROUTE | `CAP:CAP-DELIVERY` | R16/R18/Receivers | R16/R18/Receivers | ORIGINAL_READER_PENDING | PH04` / `P4-W03M/P4-W04M | PENDING | 2 |
-| B3.U0327 | BEHAVIOR_ROUTE | `SKILL:SK-T01` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E00 | NOT_STATED_IN_SOURCE | 2 |
+| B3.U0327 | BEHAVIOR_ROUTE | `SKILL:SK-T01` | SOURCE_OWNER_MISSING | SOURCE_OWNER_MISSING | BY_ORIGINAL_CLAUSE | E00 | NOT_STATED_IN_SOURCE | 2 |
 | B3.U0328 | BEHAVIOR_ROUTE | `SKILL:SK-T02` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E00 | NOT_STATED_IN_SOURCE | 2 |
 | B3.U0329 | BEHAVIOR_ROUTE | `SKILL:SK-T03` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E02 | NOT_STATED_IN_SOURCE | 2 |
 | B3.U0330 | BEHAVIOR_ROUTE | `SKILL:SK-T04` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E02 | NOT_STATED_IN_SOURCE | 2 |
@@ -396,7 +396,7 @@
 | B3.U0339 | BEHAVIOR_ROUTE | `SKILL:SK-T13` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E03 | HOLD | 2 |
 | B3.U0340 | BEHAVIOR_ROUTE | `SKILL:SK-T14` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E04 | HOLD | 2 |
 | B3.U0341 | BEHAVIOR_ROUTE | `SKILL:SK-T15` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E04 | NOT_STATED_IN_SOURCE | 2 |
-| B3.U0342 | BEHAVIOR_ROUTE | `SKILL:EC-T01` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E04 | NOT_STATED_IN_SOURCE | 2 |
+| B3.U0342 | BEHAVIOR_ROUTE | `SKILL:EC-T01` | SOURCE_OWNER_MISSING | SOURCE_OWNER_MISSING | BY_ORIGINAL_CLAUSE | E04 | NOT_STATED_IN_SOURCE | 2 |
 | B3.U0343 | BEHAVIOR_ROUTE | `SKILL:EC-T02` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E04 | NOT_STATED_IN_SOURCE | 2 |
 | B3.U0344 | BEHAVIOR_ROUTE | `SKILL:EC-T03` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E04 | NOT_STATED_IN_SOURCE | 2 |
 | B3.U0345 | BEHAVIOR_ROUTE | `SKILL:EC-T04` | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | BY_ORIGINAL_CLAUSE | E04 | NOT_STATED_IN_SOURCE | 2 |
@@ -415,11 +415,11 @@
 | B3.U0358 | PROTECTED | `PROTECTED:CH-04` | 原 Requiredness 仍依原 Owner | 原 Requiredness 仍依原 Owner | BY_ORIGINAL_CLAUSE | PH01 | HOLD | 2 |
 | B3.U0359 | RECOVERY | `F14.MIN_STOP` | 原 Host/Repo Reader | 原 Host/Repo Reader | BY_ORIGINAL_CLAUSE | PH01 | HOLD | 2 |
 | B3.U0360 | RECOVERY | `F14.FULL_DURABLE` | 原 OPS/WorldReader | 原 OPS/WorldReader | BY_ORIGINAL_CLAUSE | PH02 | HOLD | 2 |
-| B3.U0361 | AUTHORITY_SEAM | `SEAM:S1 Source/Intent/Profile` | 原 FHS/SBL OriginalReader → SQS SourceCapsule；OriginalID+Scop | 原 FHS/SBL OriginalReader → SQS SourceCapsule；Origi | READ；Missing U4→OriginalReaderHold | NOT_IN_PAYLOAD | READ；Missing U4→OriginalReaderHold | 2 |
-| B3.U0362 | AUTHORITY_SEAM | `SEAM:S2 PI→PD/ECP/TQAEP` | 原 Canonical Writer → SQS Plan Consumer；Intent/Manifest/Profi | 原 Canonical Writer → SQS Plan Consumer；Intent/Mani | DRAFT→原 PIPD；作者不能簽 PI | NOT_IN_PAYLOAD | DRAFT→原 PIPD；作者不能簽 PI | 2 |
-| B3.U0363 | AUTHORITY_SEAM | `SEAM:S3 Plan/Policy→HGK` | 原 HGK Issuer WorkID/Grant/PolicyEpoch/WriteSet | 原 HGK Issuer WorkID/Grant/PolicyEpoch/WriteSet | DEV/OPS；欠 Grant 拒寫 | NOT_IN_PAYLOAD | DEV/OPS；欠 Grant 拒寫 | 2 |
-| B3.U0364 | AUTHORITY_SEAM | `SEAM:S4 Work→Hermes/Codex→World` | 真 Host/TaskID/OperationID/WorldRaw | 真 Host/TaskID/OperationID/WorldRaw | Effect；Done≠World | NOT_IN_PAYLOAD | Effect；Done≠World | 2 |
-| B3.U0365 | AUTHORITY_SEAM | `SEAM:S5 Raw/Oracle→Checker/Publisher` | 原 R16/R18／ConsumerEvidence | 原 R16/R18／ConsumerEvidence | 獨立驗收/Release；SelfChecked 拒收 | NOT_IN_PAYLOAD | 獨立驗收/Release；SelfChecked 拒收 | 2 |
+| B3.U0361 | AUTHORITY_SEAM | `SEAM:S1 Source/Intent/Profile` | 原 FHS/SBL OriginalReader → SQS SourceCapsule；OriginalID+Scop | 原 FHS/SBL OriginalReader → SQS SourceCapsule；Origi | READ；Missing U4→OriginalReaderHold | NOT_STATED_IN_SOURCE | READ；Missing U4→OriginalReaderHold | 2 |
+| B3.U0362 | AUTHORITY_SEAM | `SEAM:S2 PI→PD/ECP/TQAEP` | 原 Canonical Writer → SQS Plan Consumer；Intent/Manifest/Profi | 原 Canonical Writer → SQS Plan Consumer；Intent/Mani | DRAFT→原 PIPD；作者不能簽 PI | NOT_STATED_IN_SOURCE | DRAFT→原 PIPD；作者不能簽 PI | 2 |
+| B3.U0363 | AUTHORITY_SEAM | `SEAM:S3 Plan/Policy→HGK` | 原 HGK Issuer WorkID/Grant/PolicyEpoch/WriteSet | 原 HGK Issuer WorkID/Grant/PolicyEpoch/WriteSet | DEV/OPS；欠 Grant 拒寫 | NOT_STATED_IN_SOURCE | DEV/OPS；欠 Grant 拒寫 | 2 |
+| B3.U0364 | AUTHORITY_SEAM | `SEAM:S4 Work→Hermes/Codex→World` | 真 Host/TaskID/OperationID/WorldRaw | 真 Host/TaskID/OperationID/WorldRaw | Effect；Done≠World | NOT_STATED_IN_SOURCE | Effect；Done≠World | 2 |
+| B3.U0365 | AUTHORITY_SEAM | `SEAM:S5 Raw/Oracle→Checker/Publisher` | 原 R16/R18／ConsumerEvidence | 原 R16/R18／ConsumerEvidence | 獨立驗收/Release；SelfChecked 拒收 | NOT_STATED_IN_SOURCE | 獨立驗收/Release；SelfChecked 拒收 | 2 |
 
 ## 6｜仍未定（送 OWNER 的最小集合）
 

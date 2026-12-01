@@ -1,9 +1,9 @@
 {
  "schema": "SST.PH01.W0.DMP.A5Mechanical/3",
  "candidate": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r3.md",
- "sha256": "f01379c95b6239660ce7222292d6bad67d461065f7e5fb6dd9c06284c5902f56",
+ "sha256": "5a4669fc729118fa714f66561597a4d5d44412d8e710158dd297d4811d65e84a",
  "units": 365,
- "units_with_owner": 344,
+ "units_with_owner": 346,
  "units_with_requiredness": 365,
  "child_predicates": 11,
  "join": {
@@ -26,13 +26,6 @@
   "rule": "exact REQ-id join only; no fuzzy match, no basename match"
  },
  "still_undetermined": [
-  {
-   "unit": "B3.U0327",
-   "kind": "BEHAVIOR_ROUTE",
-   "missing": [
-    "owner"
-   ]
-  },
   {
    "unit": "B3.U0328",
    "kind": "BEHAVIOR_ROUTE",
@@ -132,13 +125,6 @@
    ]
   },
   {
-   "unit": "B3.U0342",
-   "kind": "BEHAVIOR_ROUTE",
-   "missing": [
-    "owner"
-   ]
-  },
-  {
    "unit": "B3.U0343",
    "kind": "BEHAVIOR_ROUTE",
    "missing": [
@@ -171,41 +157,6 @@
    "kind": "BEHAVIOR_ROUTE",
    "missing": [
     "owner"
-   ]
-  },
-  {
-   "unit": "B3.U0361",
-   "kind": "AUTHORITY_SEAM",
-   "missing": [
-    "applicability"
-   ]
-  },
-  {
-   "unit": "B3.U0362",
-   "kind": "AUTHORITY_SEAM",
-   "missing": [
-    "applicability"
-   ]
-  },
-  {
-   "unit": "B3.U0363",
-   "kind": "AUTHORITY_SEAM",
-   "missing": [
-    "applicability"
-   ]
-  },
-  {
-   "unit": "B3.U0364",
-   "kind": "AUTHORITY_SEAM",
-   "missing": [
-    "applicability"
-   ]
-  },
-  {
-   "unit": "B3.U0365",
-   "kind": "AUTHORITY_SEAM",
-   "missing": [
-    "applicability"
    ]
   }
  ],
