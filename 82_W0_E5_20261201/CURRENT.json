@@ -1,0 +1,48 @@
+{
+ "wave": "82_W0_E5_20261201",
+ "label": "SST-PLP-PH01-W0-E6",
+ "status": "W0_PARTIAL",
+ "baseline_freeze": "2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806",
+ "e5_freeze": "6a7270f923652f761cf922c91f2d08ab08c9e5a4732472327f2ee3c55841ecfd",
+ "e6_freeze": "33adf5ecc4cba945a9141a55fab1ce0bbad73d0b30b598567b21746925a16ccd",
+ "cases": 4447,
+ "pass": 2938,
+ "hold": 1509,
+ "delta_pass": 2,
+ "separation": "ACCEPT_E5_DELTA_NON_INFLATION",
+ "w1": "NOT_ADMITTED",
+ "product_commits": 0,
+ "fin_order": "DENY",
+ "b3": "R-12 HOLD",
+ "base017": "HOLD_CANDIDATE_NOT_RATIFIED (not delta)",
+ "base018": "PASS unchanged (not delta)",
+ "closed": [
+  "F02 allowlist 23",
+  "BASE-018 rights-only (non-delta)",
+  "FDA live_submit DENY invariant (2 cases)",
+  "F06 pypi metadata 10/18 -> B5 10/1465",
+  "E5 inflation corrected (+2 not +6)"
+ ],
+ "still_open": {
+  "F01": [
+   "BASE-017: the qualifier binding is CANDIDATE_NOT_RATIFIED and needs Owner ratification",
+   "BASE-009: src/backfill_daily.py and check_daily.py absent at the pinned commit",
+   "BASE-006: agents/profiles only carries .gitkeep",
+   "BASE-007/008: two YAML files exist in the worktree but are untracked (no commit identity)"
+  ],
+  "F03": [
+   "7 slot artefacts (window handle, radar signal, compiler raw, backtest rule, sim receipt, broker seq) absent",
+   "KG1_NAMESPACE_MODEL.json absent on this host"
+  ],
+  "F04": [
+   "5 kernel author rules still not available as an executable oracle"
+  ],
+  "R12": [
+   "B3 needs a new SPEC with the same candidate A5/A6 and a construction authorisation"
+  ],
+  "R16": [
+   "B8 original AUDIT text and the W0 Reader/R16 principal still unbound"
+  ]
+ },
+ "owner_envelope": "NOT_AVAILABLE_IN_SESSION"
+}

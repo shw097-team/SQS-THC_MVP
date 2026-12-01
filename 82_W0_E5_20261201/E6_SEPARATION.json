@@ -1,0 +1,122 @@
+{
+ "schema": "SST.PH01.W0.E5.Separation/1",
+ "verdict": "ACCEPT_E5_DELTA_NON_INFLATION",
+ "blocking": [],
+ "inflated": [],
+ "counts": {
+  "delta_cases": 18,
+  "moved_to_pass": 2,
+  "pass_after": 2938,
+  "hold_after": 1509
+ },
+ "checks": [
+  {
+   "name": "freeze_member_count",
+   "ok": true
+  },
+  {
+   "name": "freeze_digest_recomputed",
+   "ok": true
+  },
+  {
+   "name": "freeze_members_on_disk",
+   "ok": true
+  },
+  {
+   "name": "delta_is_frozen_member",
+   "ok": true
+  },
+  {
+   "name": "e4_baseline_pin",
+   "ok": true
+  },
+  {
+   "name": "baseline_counts",
+   "ok": true
+  },
+  {
+   "name": "delta_case_ids_unique",
+   "ok": true
+  },
+  {
+   "name": "delta_cases_exist_in_e4",
+   "ok": true
+  },
+  {
+   "name": "pass_delta_matches_moves",
+   "ok": true
+  },
+  {
+   "name": "tally_moved_matches_actual",
+   "ok": true
+  },
+  {
+   "name": "no_hold_to_pass_omitted",
+   "ok": true
+  },
+  {
+   "name": "already_pass_unchanged",
+   "ok": true
+  },
+  {
+   "name": "base017_not_promoted",
+   "ok": true
+  },
+  {
+   "name": "base018_non_delta",
+   "ok": true
+  },
+  {
+   "name": "tally_pass",
+   "ok": true
+  },
+  {
+   "name": "tally_hold",
+   "ok": true
+  },
+  {
+   "name": "tally_total",
+   "ok": true
+  },
+  {
+   "name": "fda_unittest_ran",
+   "ok": true
+  },
+  {
+   "name": "fda_no_failures",
+   "ok": true
+  },
+  {
+   "name": "fda_live_submit_ok",
+   "ok": true
+  },
+  {
+   "name": "allowlist_23",
+   "ok": true
+  },
+  {
+   "name": "allowlist_four_fda_tests",
+   "ok": true
+  },
+  {
+   "name": "b2_total_18",
+   "ok": true
+  },
+  {
+   "name": "b2_bound_10",
+   "ok": true
+  },
+  {
+   "name": "b2_nad_8",
+   "ok": true
+  },
+  {
+   "name": "b2_hashes_hex",
+   "ok": true
+  },
+  {
+   "name": "b5_receiver_reproduced",
+   "ok": true
+  }
+ ]
+}
