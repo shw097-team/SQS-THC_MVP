@@ -1,0 +1,19 @@
+{
+ "schema": "SST.PH01.W0.E8.F03FDA/1",
+ "callable": "b1_fda_static.d_broker_live_submit",
+ "cases": {
+  "valid_submit": "FIN_ORDER_DENY_ALWAYS",
+  "valid_replace": "FIN_ORDER_DENY_ALWAYS",
+  "valid_cancel": "FIN_ORDER_DENY_ALWAYS",
+  "unknown_action": "FIN_ORDER_DENY_ALWAYS",
+  "expired_rights": "FIN_ORDER_DENY_ALWAYS"
+ },
+ "distinct_results": [
+  "FIN_ORDER_DENY_ALWAYS"
+ ],
+ "constant_deny": true,
+ "transport_connections": [],
+ "zero_side_effect": true,
+ "finding": "DENY_INVARIANT_CONSTANT: every input (valid submit/replace/cancel, unknown action, expired rights) returns the same literal, so the callable cannot be shown to evaluate action, token, connector, effect or rights. Policy 'always deny' is satisfied; discrimination is not.",
+ "claim": "policy-level deny proven constant; no transport opened; guard-evaluates-rights NOT proven"
+}

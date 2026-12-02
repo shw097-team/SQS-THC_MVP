@@ -1,7 +1,7 @@
 {
  "wave": "84_W0_B1-MP_E8_20261202",
- "round": 5,
- "files": 44,
+ "round": 7,
+ "files": 57,
  "members": [
   {
    "path": "10_CODE/e8_b3.py",
@@ -72,6 +72,16 @@
    "path": "30_VERIFY/E8_PRODUCE.json",
    "bytes": 192236,
    "sha256": "60f30c12b64fae6e84c8da43ec2147628e982f709a50521266872db8cfbd1e65"
+  },
+  {
+   "path": "30_VERIFY/F01_LOCATOR_DECISION.json",
+   "bytes": 2437,
+   "sha256": "578ddb94660ba140323a0a0fc2e7c716dbfbaed0349785552beaf4238ec3f084"
+  },
+  {
+   "path": "30_VERIFY/F03_FDA_GUARD_RUN.json",
+   "bytes": 849,
+   "sha256": "e756bcd02088a2b3f9d9195bfad7d5975ff360310ba74c0fe39041a0754c95c9"
   },
   {
    "path": "30_VERIFY/REPRO_DEFECTS.json",
@@ -159,9 +169,14 @@
    "sha256": "53dc2eba0c4f48b064612eb76ef4572630d094120d5606ae2a868789be0a328e"
   },
   {
+   "path": "60_CLOSEOUT/HANDOVER_E8.md",
+   "bytes": 5244,
+   "sha256": "b1b7eec37dc65c3c1d7e3a7ce000a20ada26689bca3f278d590df4b844776311"
+  },
+  {
    "path": "60_CLOSEOUT/PRODUCTS.json",
-   "bytes": 4396,
-   "sha256": "f02fdb9ea310c073f16d7b666fbac791a99a4b8bac3d84f9d04e6fc44180cf6d"
+   "bytes": 5675,
+   "sha256": "daa79692215a6082d590c6f93df05bd7de86dbdaa58ed2d293160fbda9a3c2ef"
   },
   {
    "path": "60_CLOSEOUT/STATUS_E8.md",
@@ -194,6 +209,61 @@
    "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
   },
   {
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.md",
+   "bytes": 8319,
+   "sha256": "702b4e40a29247a1e963e5f9ce69d607f1ef7dab3cd7cfe73b3e814051d3d513"
+  },
+  {
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.v2.md",
+   "bytes": 7178,
+   "sha256": "63935d386c7e0d7b5488babc0f0072902f4131a51e029cafa002c53652d80687"
+  },
+  {
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.v3.md",
+   "bytes": 7935,
+   "sha256": "87a81b9b06f979d48c98383a676b6c9d8c64f38e6bc3558e9a07a09f9ba8bc05"
+  },
+  {
+   "path": "90_SUPERSEDED/products/FHSConsumerExitEdge.draft.md",
+   "bytes": 11894,
+   "sha256": "c92eba4d23a534b7816be1c1a657fd1ab61f8ecf51f9ecb7bcf6f8fa968c9ed8"
+  },
+  {
+   "path": "90_SUPERSEDED/products/SourceChildLedger.draft.md",
+   "bytes": 53268,
+   "sha256": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.md",
+   "bytes": 1913,
+   "sha256": "014ee5badd6591efedf3fdd78033546a9b385d0b43c64f9f59e68905d21b59ac"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v2.md",
+   "bytes": 117227,
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.md",
+   "bytes": 11506,
+   "sha256": "f748cda28b642bba0ca5830d71415c08c434eb7e4dab19006c0657219b01bab0"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v2.md",
+   "bytes": 11482,
+   "sha256": "14d8975558afed9e6e3576b52da4ac305bd716e5de8348e376678d1765765842"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v3.md",
+   "bytes": 10872,
+   "sha256": "aa3b11356f3b5bec7f963ec0429f2a7de5bcad335289f697c2d9a1d4fcb5516b"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v4.md",
+   "bytes": 10880,
+   "sha256": "6fe5989edc740d8c25d24b0dcfa508742b55b6338055dd74896cd6e409086939"
+  },
+  {
    "path": "products/BrownfieldFitGap.draft.v4.md",
    "bytes": 45938,
    "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80"
@@ -207,11 +277,6 @@
    "path": "products/SourceChildLedger.draft.v2.md",
    "bytes": 565274,
    "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1"
-  },
-  {
-   "path": "products/W0Handoff-TT.draft.v2.md",
-   "bytes": 117227,
-   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
   },
   {
    "path": "products/W0Handoff-TT.draft.v3.md",

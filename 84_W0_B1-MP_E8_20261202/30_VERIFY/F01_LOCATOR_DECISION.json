@@ -1,0 +1,110 @@
+{
+ "schema": "SST.PH01.W0.E8.F01Locator/1",
+ "repo_commit": "7ccd09803e3498d99d6a33617c21e613d6805751",
+ "fab_commit": "765df6289cfb7730aa56efbd522d76df6ec9809a",
+ "trees": {
+  "sqs_blobs": 948,
+  "fabric_readset": 23
+ },
+ "units": {
+  "BASE-006": {
+   "unit_id": "B1.U0006",
+   "kind": "BASE",
+   "declared": 0,
+   "resolved": [],
+   "verdict": "HOLD_TARGET_UNRESOLVED"
+  },
+  "BASE-007": {
+   "unit_id": "B1.U0007",
+   "kind": "BASE",
+   "declared": 1,
+   "resolved": [
+    {
+     "declared": "SQS/TWICT_RUNTIME_PACK_MANIFEST.yaml",
+     "exact": [],
+     "how": "ABSENT",
+     "leads": []
+    }
+   ],
+   "verdict": "HOLD_TARGET_UNRESOLVED"
+  },
+  "BASE-008": {
+   "unit_id": "B1.U0008",
+   "kind": "BASE",
+   "declared": 2,
+   "resolved": [
+    {
+     "declared": "SQS_ENGINEERING_BASE_DISPOSITION.yaml",
+     "exact": [],
+     "how": "ABSENT",
+     "leads": []
+    },
+    {
+     "declared": "SQS_STACK_MANIFEST.yaml",
+     "exact": [],
+     "how": "ABSENT",
+     "leads": []
+    }
+   ],
+   "verdict": "HOLD_TARGET_UNRESOLVED"
+  },
+  "BASE-009": {
+   "unit_id": "B1.U0009",
+   "kind": "BASE",
+   "declared": 2,
+   "resolved": [
+    {
+     "declared": "src/backfill_daily.py",
+     "exact": [],
+     "how": "ABSENT",
+     "leads": []
+    },
+    {
+     "declared": "check_daily.py",
+     "exact": [],
+     "how": "ABSENT",
+     "leads": []
+    }
+   ],
+   "verdict": "HOLD_TARGET_UNRESOLVED"
+  },
+  "BASE-017": {
+   "unit_id": "B1.U0017",
+   "kind": "BASE",
+   "declared": 3,
+   "resolved": [
+    {
+     "declared": "FDA_EXECUTION_BINDING.json",
+     "exact": [
+      "FABRIC/fabric-desktop-automation/FDA_EXECUTION_BINDING.json"
+     ],
+     "how": "SUFFIX_EXACT",
+     "leads": [
+      "FABRIC/fabric-desktop-automation/FDA_EXECUTION_BINDING.json"
+     ]
+    },
+    {
+     "declared": "governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+     "exact": [
+      "FABRIC/fabric-desktop-automation/governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml"
+     ],
+     "how": "SUFFIX_EXACT",
+     "leads": [
+      "FABRIC/fabric-desktop-automation/governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml"
+     ]
+    },
+    {
+     "declared": "FDA_INTEROP_DISPOSITION.yaml",
+     "exact": [
+      "FABRIC/fabric-desktop-automation/governance/FDA_INTEROP_DISPOSITION.yaml"
+     ],
+     "how": "SUFFIX_EXACT",
+     "leads": [
+      "FABRIC/fabric-desktop-automation/governance/FDA_INTEROP_DISPOSITION.yaml"
+     ]
+    }
+   ],
+   "verdict": "LOCATOR_EXACT"
+  }
+ }
+}
