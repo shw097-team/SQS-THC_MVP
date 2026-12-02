@@ -1,0 +1,42 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-098188a241a2",
+  "issued_at": "2026-12-03T00:19:47+0800",
+  "a6_id": "A6-B5COMMIT-V6-20261203-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/WheelAdmissionPlan.draft.v6.md",
+    "sha256": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
+    "bytes": 89009
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/WheelAdmissionPlan.draft.v6.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 85
+  },
+  "supersedes": "WheelAdmissionPlan.draft.v5.md",
+  "version_note": "producer repair: B5.U0084/U0085 hold key restored to SLOT:-prefixed original key; dispositions, table, units unchanged"
+ },
+ "payload_sha256": "e2c4ab6a59b523d7c97e0f33ea40b4171df960c5e18dfeaddb9434f23feb51fc",
+ "signature_hex": "07fe76fd06ae6e2f17cbd151637f2d94d0a0d02f25b92b9f82025e627a9cef4c8750365be28cf65d9fa930d10642451a2a210215a170ff52b3c8e2388d57e607",
+ "window_id": "WIN-098188a241a2",
+ "ops_used": 1,
+ "signed_at": "2026-12-03T00:19:47+0800"
+}

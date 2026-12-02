@@ -1,0 +1,44 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-098188a241a2",
+  "issued_at": "2026-12-03T00:19:52+0800",
+  "a6_id": "A6-B7COMMIT-V4-20261203-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/W0Handoff-TT.draft.v4.md",
+    "sha256": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a",
+    "bytes": 136703
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/W0Handoff-TT.draft.v4.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 21,
+   "hold_set_records": 453,
+   "distinct_hold_keys": 437
+  },
+  "supersedes": "W0Handoff-TT.draft.v3.md",
+  "version_note": "B4 joined: 66 reason records over 50 distinct units appended verbatim; input_refs gains b4 and re-pins b5 to v6; multi-reason records preserved"
+ },
+ "payload_sha256": "fd34b94896488c4f8fdb9a6292f11a165a0de9914291481ccc463a96d7380ed1",
+ "signature_hex": "7b0df8306ed6ae9647a1781957a7dda9d7d67c04ddef3355c314680e40c0ecdbcd5d5b6d0d0c389aae8fc2452392c55ddd93352c301c7a92e550084dd15b7203",
+ "window_id": "WIN-098188a241a2",
+ "ops_used": 2,
+ "signed_at": "2026-12-03T00:19:52+0800"
+}
