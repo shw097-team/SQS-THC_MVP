@@ -1,0 +1,44 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-098188a241a2",
+  "issued_at": "2026-12-03T00:56:52+0800",
+  "a6_id": "A6-B6COMMIT-V3-20261203-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/FHSConsumerExitEdge.draft.v3.md",
+    "sha256": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+    "bytes": 119418
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/FHSConsumerExitEdge.draft.v3.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 119,
+   "detail_payload_typed": 111,
+   "detail_payload_prose_kept": 8
+  },
+  "supersedes": "FHSConsumerExitEdge.draft.v2.md",
+  "version_note": "detail.payload encoding repaired: 111 list literals become JSON arrays; 8 prose units kept as strings; no field type asserted, no ABI claimed, decision/physical_status/writer unchanged"
+ },
+ "payload_sha256": "8bd8b9d266b4a03c8d232ff33f000e6f4f9b87f53f52339d1e9ef48f4eb3bc70",
+ "signature_hex": "4c3fa470672da2f6550315e0a25f96ef54d026bac37647a8d24f93f16f37c284fef5b0f6b63ee9f44fe75b4da179f5e652d4b178258237133ab62fb579989a02",
+ "window_id": "WIN-098188a241a2",
+ "ops_used": 3,
+ "signed_at": "2026-12-03T00:56:52+0800"
+}

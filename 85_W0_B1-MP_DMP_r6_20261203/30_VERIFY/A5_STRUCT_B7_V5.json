@@ -1,0 +1,64 @@
+{
+ "schema": "SST.PH01.W0.A5_STRUCT_B7/1",
+ "claim": "author-side structural check; NOT a separated A5, NOT acceptance",
+ "old": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a",
+ "new": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
+ "bytes": 136708,
+ "input_refs_diff": {
+  "b6": [
+   "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5"
+  ]
+ },
+ "checks": [
+  {
+   "id": "units_equal",
+   "pass": true
+  },
+  {
+   "id": "tt_id_equal",
+   "pass": true
+  },
+  {
+   "id": "version_equal",
+   "pass": true
+  },
+  {
+   "id": "effect_equal",
+   "pass": true
+  },
+  {
+   "id": "fin_order_equal",
+   "pass": true
+  },
+  {
+   "id": "expected_set_equal",
+   "pass": true
+  },
+  {
+   "id": "fuo_claim_equal",
+   "pass": true
+  },
+  {
+   "id": "w0_complete_equal",
+   "pass": true
+  },
+  {
+   "id": "hold_set_equal",
+   "pass": true
+  },
+  {
+   "id": "records_453",
+   "pass": true
+  },
+  {
+   "id": "distinct_437",
+   "pass": true
+  },
+  {
+   "id": "only_b6_repinned",
+   "pass": true
+  }
+ ],
+ "verdict": "STRUCT_OK"
+}

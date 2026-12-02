@@ -13,11 +13,6 @@
    "status": "CURRENT"
   },
   {
-   "name": "FHSConsumerExitEdge.draft.v2.md",
-   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
-   "status": "CURRENT"
-  },
-  {
    "name": "WheelAdmissionPlan.draft.v6.md",
    "sha256": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
    "status": "CURRENT",
@@ -25,11 +20,18 @@
    "supersedes": "WheelAdmissionPlan.draft.v5.md"
   },
   {
-   "name": "W0Handoff-TT.draft.v4.md",
-   "sha256": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a",
+   "name": "FHSConsumerExitEdge.draft.v3.md",
+   "sha256": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
    "status": "CURRENT",
-   "a6": "A6-B7COMMIT-V4-20261203-01",
-   "supersedes": "W0Handoff-TT.draft.v3.md"
+   "a6": "A6-B6COMMIT-V3-20261203-01",
+   "supersedes": "FHSConsumerExitEdge.draft.v2.md"
+  },
+  {
+   "name": "W0Handoff-TT.draft.v5.md",
+   "sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
+   "status": "CURRENT",
+   "a6": "A6-B7COMMIT-V5-20261203-01",
+   "supersedes": "W0Handoff-TT.draft.v4.md"
   }
  ],
  "last_good": [
@@ -104,6 +106,34 @@
    "status": "LAST_GOOD",
    "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v4.md",
    "note": "superseded in E8 hygiene"
+  },
+  {
+   "name": "WheelAdmissionPlan.draft.v5.md",
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v5.md",
+   "note": "superseded in DMP_r6 wave"
+  },
+  {
+   "name": "W0Handoff-TT.draft.v3.md",
+   "sha256": "2586c4420ccb97a9e688db5d568d7d66c353cc135912f08efa38b3cde8d8e223",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v3.md",
+   "note": "superseded in DMP_r6 wave"
+  },
+  {
+   "name": "FHSConsumerExitEdge.draft.v2.md",
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/FHSConsumerExitEdge.draft.v2.md",
+   "note": "superseded in DMP_r6 wave (round 2)"
+  },
+  {
+   "name": "W0Handoff-TT.draft.v4.md",
+   "sha256": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v4.md",
+   "note": "superseded in DMP_r6 wave (round 2)"
   }
  ],
  "policy": "products/ holds only current; superseded versions move to 90_SUPERSEDED/products/",
@@ -184,6 +214,22 @@
    "name": "W0Handoff-TT.draft.v4.md",
    "sha256": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a",
    "a6": "A6-B7COMMIT-V4-20261203-01"
+  },
+  {
+   "at": "2026-12-03T00:56:52+0800",
+   "wave": "DMP_r6_20261203",
+   "action": "CURRENT_POINTER",
+   "name": "FHSConsumerExitEdge.draft.v3.md",
+   "sha256": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+   "a6": "A6-B6COMMIT-V3-20261203-01"
+  },
+  {
+   "at": "2026-12-03T00:56:56+0800",
+   "wave": "DMP_r6_20261203",
+   "action": "CURRENT_POINTER",
+   "name": "W0Handoff-TT.draft.v5.md",
+   "sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
+   "a6": "A6-B7COMMIT-V5-20261203-01"
   }
  ]
 }

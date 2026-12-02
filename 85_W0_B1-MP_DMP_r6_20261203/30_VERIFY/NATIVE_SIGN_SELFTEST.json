@@ -1,0 +1,35 @@
+{
+ "schema": "SST.PH01.W0.NATIVE_SIGN.SELFTEST/1",
+ "claim": "mechanism selftest on a throwaway key; proves the verifier discriminates",
+ "principal": "sst-owner@sqs-thc",
+ "namespace": "sst-a6",
+ "passed": 6,
+ "total": 6,
+ "arms": [
+  {
+   "id": "A00_POS",
+   "pass": true
+  },
+  {
+   "id": "A01_WRONG_NAMESPACE",
+   "pass": true
+  },
+  {
+   "id": "A02_WRONG_PRINCIPAL",
+   "pass": true
+  },
+  {
+   "id": "A03_TAMPERED_BYTES",
+   "pass": true
+  },
+  {
+   "id": "A04_FOREIGN_TRUST_ROOT",
+   "pass": true
+  },
+  {
+   "id": "A05_ABSENT_SIGNATURE",
+   "pass": true
+  }
+ ],
+ "verdict": "PASS"
+}
