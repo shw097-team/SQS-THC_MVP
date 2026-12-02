@@ -1,0 +1,35 @@
+{
+ "schema": "SST.PH01.W0.E8.B4v4/1",
+ "file": "BrownfieldFitGap.draft.v4.md",
+ "bytes": 45938,
+ "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
+ "repo_commit": "d3d629e45c50f0c61823ef4dc0b48e756c54f748",
+ "tree_blobs": 938,
+ "counts": {
+  "units": 59,
+  "decisions": {
+   "ADAPT": 9,
+   "HOLD": 50
+  },
+  "git_resolved": 9,
+  "holds": 66
+ },
+ "receivers": {
+  "B6": {
+   "accepted": 9,
+   "refused": 50,
+   "first_fail": {
+    "NO_RESOLVABLE_ASSET": 34,
+    "PATH_UNBOUND": 11,
+    "BASENAME_ONLY_LEAD": 5
+   }
+  },
+  "B7": {
+   "accepted": 59,
+   "refused": 0,
+   "first_fail": {}
+  }
+ },
+ "b3_units": 365,
+ "claim": "candidate only; no acceptance; KEEP needs four evidence states"
+}

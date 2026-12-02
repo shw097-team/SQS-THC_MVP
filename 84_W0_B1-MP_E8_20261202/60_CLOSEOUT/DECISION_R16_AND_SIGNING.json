@@ -1,0 +1,23 @@
+{
+ "schema": "SST.PH01.W0.E8.Decision/1",
+ "at": "2026-12-02",
+ "owner_ruling": "withdraw SST_E8_VERIFIER / dedicated Windows account / Task Scheduler / admin PowerShell; no FHS-SBL-HGK runtime in the active chain",
+ "r16_substitute": {
+  "mechanism": "codex exec -s workspace-write (codex-cli 0.164.0, already present)",
+  "why_mature": "proven on B0 (10 rounds, same command shape); non-interactive; no elevation, no new platform, no second account",
+  "claim_ceiling": "process/session separation only; OS-principal SoD is NOT established unless codex runs under a different principal; model axis not asserted",
+  "command_shape": "codex exec --skip-git-repo-check -s workspace-write --cd <wave> - < brief.md"
+ },
+ "authorization_substitute": {
+  "mechanism": "ssh-keygen -Y sign -f <owner-key> -n sst-a6 <payload>  -> detached .sig",
+  "why_mature": "OpenSSH signature tooling already on the host; detached signature keeps the payload immutable; no broker, no FHS envelope, no new signer",
+  "owner_step": "OWNER supplies the key path and passphrase at the ssh-keygen prompt; the agent never sees either",
+  "effect": "a COMMIT receipt becomes {payload_sha256, row_digest, sig_path} - the payload file itself is never rewritten after signing"
+ },
+ "retired_local_artefacts": [
+  "register_verifier_task.ps1",
+  "run_verify.cmd"
+ ],
+ "a6_02_repair_rule": "adoption facts move OUT of the applied payload into a detached receipt; the payload is written once and never rewritten",
+ "unchanged": "FIN_ORDER=DENY; products stay under W; K read-only; no new governance layer"
+}

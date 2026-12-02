@@ -1,12 +1,17 @@
 {
  "wave": "84_W0_B1-MP_E8_20261202",
- "round": 3,
- "files": 34,
+ "round": 4,
+ "files": 39,
  "members": [
   {
    "path": "10_CODE/e8_b3.py",
    "bytes": 8444,
    "sha256": "5532e9026dfab09db8a1e41f6270cb70fa2a81fe381711263d9be76405f55ecc"
+  },
+  {
+   "path": "10_CODE/e8_b4.py",
+   "bytes": 7739,
+   "sha256": "6be87fe308bd56312e065187797598b164018efd4f0686eb9c769f3f883be248"
   },
   {
    "path": "10_CODE/e8_commit.py",
@@ -42,6 +47,11 @@
    "path": "30_VERIFY/B3_V2_PRODUCE.json",
    "bytes": 891,
    "sha256": "3c52eaffd2e13d577fffdb0f363adae2a8f410d7fbf6cc93cf37f14734278bed"
+  },
+  {
+   "path": "30_VERIFY/B4_V4_PRODUCE.json",
+   "bytes": 715,
+   "sha256": "10e72ece10764d0e763db526fca53a012395a43a623d84987c29f5c25114b8af"
   },
   {
    "path": "30_VERIFY/B8_READBACK_COMMITTED.json",
@@ -89,6 +99,11 @@
    "sha256": "d3feb4e57ff9d39573aeac374285208a3f8f973a7e6be408c50e9746a9fb4f31"
   },
   {
+   "path": "50_VERIFIER/R16_BRIEF.md",
+   "bytes": 3233,
+   "sha256": "01891873b4278bd06c6a5ab21384681e2bd05b04eae212b33f3f8f367f5bf7fa"
+  },
+  {
    "path": "50_VERIFIER/expected/pins.json",
    "bytes": 1312,
    "sha256": "3e2e297734ca3cdc4f4c4d805ff5c641a030c01d1f2fa89d861529c7da5ac162"
@@ -124,6 +139,11 @@
    "sha256": "f7c3fda2336b76c73c5a5742f52a0fe996a0daba815349cd775bb358416e9890"
   },
   {
+   "path": "60_CLOSEOUT/DECISION_R16_AND_SIGNING.json",
+   "bytes": 1574,
+   "sha256": "53dc2eba0c4f48b064612eb76ef4572630d094120d5606ae2a868789be0a328e"
+  },
+  {
    "path": "60_CLOSEOUT/PRODUCTS.json",
    "bytes": 3547,
    "sha256": "36db2af3ca2104ca89c43c28b93b20ef10e55e9950249466885440fb1ea528e0"
@@ -137,6 +157,11 @@
    "path": "60_CLOSEOUT/STATUS_E8_R2.md",
    "bytes": 4371,
    "sha256": "a90d62f77a6513dd1ed871529af35185624d1464acb5929a191b922d24f9b320"
+  },
+  {
+   "path": "60_CLOSEOUT/candidates/BrownfieldFitGap.draft.v4.md",
+   "bytes": 45938,
+   "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80"
   },
   {
    "path": "60_CLOSEOUT/candidates/FHSConsumerExitEdge.draft.v2.md",
