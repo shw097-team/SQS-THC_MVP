@@ -1,7 +1,7 @@
 {
  "wave": "84_W0_B1-MP_E8_20261202",
- "round": 2,
- "files": 33,
+ "round": 3,
+ "files": 34,
  "members": [
   {
    "path": "10_CODE/e8_b3.py",
@@ -22,6 +22,11 @@
    "path": "10_CODE/repro_defects.py",
    "bytes": 10501,
    "sha256": "29a8a89882bfa3ad8e61bbf58ce924aaf4a82d5612e379f25cce7955d6f37439"
+  },
+  {
+   "path": "30_VERIFY/A6_02_DRIFT_RECONCILE.json",
+   "bytes": 2238,
+   "sha256": "f36b5a2bc099d9c3a6179e4387a665f662a7e71fff78a79b3fe77cf398f2aef2"
   },
   {
    "path": "30_VERIFY/B2_TOOLREADSET_v2.json",

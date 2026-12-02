@@ -1,0 +1,49 @@
+{
+ "schema": "SST.PH01.W0.E8.A6DriftReconcile/1",
+ "at": "2026-12-02T20:19:13+08:00",
+ "receipt": "40_OPS/dmp/A6-B2DMP-R1-20261201-02.signed.json (window WIN-ac9fc8bc5560)",
+ "pinned_applied_sha256": "6c6b2d47d5e31de3bc4158c169714319a0ebbf6fca2986f1518bffa099fda7ef",
+ "actual_applied_sha256": "3f4f8bc93ed36d4a8908e56c6d21bcb103a9c8b79777283977481dade8a9ee49",
+ "actual_bytes": 87073,
+ "candidate_match": false,
+ "self_reference_fields": [
+  "adopted_by",
+  "a6_signed",
+  "a6_receipt"
+ ],
+ "self_reference_values": {
+  "adopted_by": "A6-B2DMP-R1-20261201-02",
+  "a6_signed": true,
+  "a6_receipt": "40_OPS/dmp/A6-B2DMP-R1-20261201-02.signed.json"
+ },
+ "row_set": {
+  "rows": 164,
+  "unique_case_ids": 164,
+  "duplicates": 0
+ },
+ "verdict_counts": {
+  "PASS_DMP_QLF_PENDING_A6": 68,
+  "HOLD_ORACLE_B2F05": 6,
+  "PASS_DMP_COMPOSITE_PENDING_A6": 2,
+  "PASS_REFUSAL_DMP_ROUTE_PENDING_A6": 54,
+  "HOLD_UNCLASSIFIED": 34
+ },
+ "moved_to_pass": 124,
+ "declared_holds": 164,
+ "padd_arithmetic": {
+  "moved_to_pass_plus_holds": 164,
+  "rows": 164
+ },
+ "row_digest_sha256": "7b0082015d7fc13d42a8c80503a21c81d35ddeb1e0107fc83d0a61a792f08841",
+ "finding": "the pinned applied-file digest predates the adoption: the file records its own adoption in three fields, so a successful signature necessarily changes its sha. Whole-file pin can never match after signing.",
+ "standing": "adoption of the 124 rows is NOT re-ratified by this reconcile; the original signer must re-pin row_digest_sha256 in a new receipt naming the same candidate",
+ "claim": "reconcile only; no adoption, no product effect",
+ "cross_check_vs_T1_LEDGER": {
+  "T1_ledger": "30_VERIFY/T1_LEDGER.json comparison.a6_tally_state = 3061/1386",
+  "T1_classification": "122 rows met the DMP condition (66 PASS_DMP_QLF_FULL_COMPOSITE + 2 composite pending + 54 refusal route)",
+  "applied_file": "124 moved_to_pass (68 PASS_DMP_QLF_PENDING_A6 + 2 + 54)",
+  "difference": 2,
+  "reading": "2 rows are counted as moved in the applied file but classified FULL_COMPOSITE_PENDING in T1; neither side is authoritative until the signer re-pins the row digest",
+  "metadata_defect": "field 'holds' equals 164 (the row count), not 40 (the hold count); the real hold tally is in verdict_counts"
+ }
+}
