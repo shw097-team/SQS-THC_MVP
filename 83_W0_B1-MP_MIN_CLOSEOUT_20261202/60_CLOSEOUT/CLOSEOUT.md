@@ -62,5 +62,5 @@
 - Window `WIN-3e170849e36c`：A6-B4COMMIT-V2／A6-B5COMMIT-V2，ops 2/4，已關；不重放。
 - Window `WIN-de9c5f7207eb`：A6-B4COMMIT-V3／A6-B5COMMIT-V3，ops 2/4，已關；不重放。
 - Window `WIN-fcf7c44e2867`：A6-B5COMMIT-V4，ops 1/2，已關；不重放。
-- 發布：`shw097-team/SQS-THC_MVP` main `2420cfd6…`，`83_W0_B1-MP_MIN_CLOSEOUT_20261202` 58 檔；遠端 blob 與 local SHA 相符（`4f51b7d2…`）。
+- 發布：`shw097-team/SQS-THC_MVP` main（83 波；`products/PRODUCTS.json` 為現行清單）；遠端 blob 與 local SHA 相符（`4f51b7d2…`）。
 - 未改 K、E4/E5 freeze、B0、原 active pin。

@@ -4,24 +4,98 @@
  "status": "W0_PARTIAL",
  "goal": "承接 B0 r34、B1-MP r2、A6-B2/A6-B3；完成 B1-B8 當期必要產品、五 COMMIT、R16、W0 七件、C/H、合法發布與 W1 自身准入；真必要 HOLD 不降標",
  "goal_entry": "client-side /goal slash only (no native goal tool in this runtime); encoded here + native todo_list",
- "cases": {"total": 4447, "pass": 3059, "hold": 1388, "fail": 0},
+ "cases": {
+  "total": 4447,
+  "pass": 3059,
+  "hold": 1388,
+  "fail": 0
+ },
  "product_commits": 5,
  "commit_status": "B3; B4 v3; B5 v4; B6 full 119 (2 verified / 117 plan-only); B7 full 21 (FUO not observed); versions v1-v3 LastGood",
- "current_products": ["products/SourceChildLedger.draft.md", "products/BrownfieldFitGap.draft.v3.md", "products/WheelAdmissionPlan.draft.v4.md", "products/FHSConsumerExitEdge.draft.md", "products/W0Handoff-TT.draft.md"],
- "e2e": {"file": "30_VERIFY/E2E_FULL.json", "b6": "ACCEPT", "b7": "ACCEPT", "b8": "PASS", "checks": ["B7_reads_B6", "B8_reads_B7"]},
- "commit_files": ["products/SourceChildLedger.draft.md", "products/BrownfieldFitGap.draft.md", "products/WheelAdmissionPlan.draft.md", "products/BrownfieldFitGap.draft.v2.md", "products/WheelAdmissionPlan.draft.v2.md", "products/BrownfieldFitGap.draft.v3.md", "products/WheelAdmissionPlan.draft.v3.md", "products/WheelAdmissionPlan.draft.v4.md", "products/FHSConsumerExitEdge.draft.md", "products/W0Handoff-TT.draft.md"],
- "adoptions": ["A6-B2DMP-R1-20261201-02", "A6-B3DMP-R4-20261201-03", "A6-D1D5-20261202-01", "A6-B3COMMIT-20261202-01", "A6-B4COMMIT-20261202-01", "A6-B5COMMIT-20261202-01", "A6-B4COMMIT-V2-20261202-01", "A6-B5COMMIT-V2-20261202-01", "A6-B4COMMIT-V3-20261202-01", "A6-B5COMMIT-V3-20261202-01", "A6-B5COMMIT-V4-20261202-01", "A6-B6COMMIT-20261202-01", "A6-B7COMMIT-20261202-01"],
- "b3_slice": {"units": 90, "cases": 202, "pass": 202, "counted_in_global": false},
+ "current_products": [
+  "products/SourceChildLedger.draft.md",
+  "products/BrownfieldFitGap.draft.v3.md",
+  "products/WheelAdmissionPlan.draft.v4.md",
+  "products/FHSConsumerExitEdge.draft.md",
+  "products/W0Handoff-TT.draft.md"
+ ],
+ "e2e": {
+  "file": "30_VERIFY/E2E_FULL.json",
+  "b6": "ACCEPT",
+  "b7": "ACCEPT",
+  "b8": "PASS",
+  "checks": [
+   "B7_reads_B6",
+   "B8_reads_B7"
+  ]
+ },
+ "commit_files": [
+  "products/SourceChildLedger.draft.md",
+  "products/BrownfieldFitGap.draft.md",
+  "products/WheelAdmissionPlan.draft.md",
+  "products/BrownfieldFitGap.draft.v2.md",
+  "products/WheelAdmissionPlan.draft.v2.md",
+  "products/BrownfieldFitGap.draft.v3.md",
+  "products/WheelAdmissionPlan.draft.v3.md",
+  "products/WheelAdmissionPlan.draft.v4.md",
+  "products/FHSConsumerExitEdge.draft.md",
+  "products/W0Handoff-TT.draft.md"
+ ],
+ "adoptions": [
+  "A6-B2DMP-R1-20261201-02",
+  "A6-B3DMP-R4-20261201-03",
+  "A6-D1D5-20261202-01",
+  "A6-B3COMMIT-20261202-01",
+  "A6-B4COMMIT-20261202-01",
+  "A6-B5COMMIT-20261202-01",
+  "A6-B4COMMIT-V2-20261202-01",
+  "A6-B5COMMIT-V2-20261202-01",
+  "A6-B4COMMIT-V3-20261202-01",
+  "A6-B5COMMIT-V3-20261202-01",
+  "A6-B5COMMIT-V4-20261202-01",
+  "A6-B6COMMIT-20261202-01",
+  "A6-B7COMMIT-20261202-01"
+ ],
+ "b3_slice": {
+  "units": 90,
+  "cases": 202,
+  "pass": 202,
+  "counted_in_global": false
+ },
  "w0_seven": "NOT_ALL_MET",
  "w1": "NOT_ADMITTED",
- "publish": {"repo": "https://github.com/shw097-team/SQS-THC_MVP", "branch": "main",
-             "commit": "2420cfd6293df58442d74c20e6398abc00afc768",
-             "wave": "83_W0_B1-MP_MIN_CLOSEOUT_20261202", "files": 58, "verified": true},
+ "publish": {
+  "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+  "branch": "main",
+  "commit": "see refs/heads/main",
+  "wave": "83_W0_B1-MP_MIN_CLOSEOUT_20261202",
+  "files": 58,
+  "verified": true,
+  "head": "75d1726ad39adda1dee1bba93d9bd19ba12a37e8"
+ },
  "fin_order": "DENY",
- "repo_main": "2420cfd6293df58442d74c20e6398abc00afc768",
  "repo_main_note": "83_W0_B1-MP_MIN_CLOSEOUT_20261202 pushed on top of b4466c29 (82_W0_E5)",
  "owner_window": "WIN-3c992ed57d0b used 2/6 ops; CLOSED. WIN-fbf0c1b236dc used 2/12; CLOSED",
- "publish_status": "PUSHED_2420cfd6",
- "t1": {"ledger": "30_VERIFY/T1_LEDGER.json", "account": "30_VERIFY/T1_RECONCILIATION.md", "signatures": "A6-02 + A6-03 ed25519 PASS", "drift": ["E7 pre-dates A6-03", "E7 tally label FAIL->HOLD", "A6-B2 applied post-sign rewrite"]},
- "next": "R16 independent principal; W1 admission after W0; B8 16 AUDIT originals; B6 remaining physical chains"
+ "publish_status": "PUSHED_75d1726a",
+ "t1": {
+  "ledger": "30_VERIFY/T1_LEDGER.json",
+  "account": "30_VERIFY/T1_RECONCILIATION.md",
+  "signatures": "A6-02 + A6-03 ed25519 PASS",
+  "drift": [
+   "E7 pre-dates A6-03",
+   "E7 tally label FAIL->HOLD",
+   "A6-B2 applied post-sign rewrite"
+  ]
+ },
+ "next": "R16 independent principal; W1 admission after W0; B8 16 AUDIT originals; B6 remaining physical chains",
+ "hygiene": {
+  "at": "2026-12-02",
+  "current_products": "products/ (5)",
+  "last_good": "90_SUPERSEDED/products/",
+  "candidates": "90_SUPERSEDED/candidates/MANIFEST.json",
+  "e2e_superseded": "90_SUPERSEDED/e2e/",
+  "temp_clone_removed": true
+ },
+ "handover": "60_CLOSEOUT/SESSION_HANDOVER.md",
+ "repo_main": "75d1726ad39adda1dee1bba93d9bd19ba12a37e8"
 }
