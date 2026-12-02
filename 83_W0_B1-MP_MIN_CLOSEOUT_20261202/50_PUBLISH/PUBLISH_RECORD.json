@@ -2,9 +2,10 @@
  "schema": "SST.PH01.W0.PUBLISH/1",
  "repo": "https://github.com/shw097-team/SQS-THC_MVP",
  "branch": "main",
- "commit": "2420cfd6293df58442d74c20e6398abc00afc768",
+ "commit": "see refs/heads/main (initial wave commit 2420cfd6)",
+ "initial_commit": "2420cfd6293df58442d74c20e6398abc00afc768",
  "wave": "83_W0_B1-MP_MIN_CLOSEOUT_20261202",
- "files": 58,
+ "files": 59,
  "verified_blob": {
   "path": "83_W0_B1-MP_MIN_CLOSEOUT_20261202/products/SourceChildLedger.draft.md",
   "sha256": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3",
