@@ -3,11 +3,6 @@
  "wave": "83_W0_B1-MP_MIN_CLOSEOUT_20261202",
  "current": [
   {
-   "name": "SourceChildLedger.draft.md",
-   "sha256": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3",
-   "status": "CURRENT"
-  },
-  {
    "name": "BrownfieldFitGap.draft.v3.md",
    "sha256": "87a81b9b06f979d48c98383a676b6c9d8c64f38e6bc3558e9a07a09f9ba8bc05",
    "status": "CURRENT"
@@ -32,6 +27,13 @@
    "status": "CURRENT",
    "a6": "A6-B7COMMIT-V2-20260812-01",
    "supersedes": "W0Handoff-TT.draft.md"
+  },
+  {
+   "name": "SourceChildLedger.draft.v2.md",
+   "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+   "status": "CURRENT",
+   "a6": "A6-B3COMMIT-V2-20260812-01",
+   "supersedes": "SourceChildLedger.draft.md"
   }
  ],
  "last_good": [
@@ -91,6 +93,14 @@
    "name": "W0Handoff-TT.draft.v2.md",
    "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
    "a6": "A6-B7COMMIT-V2-20260812-01"
+  },
+  {
+   "at": "2026-12-02T20:15:57+0800",
+   "wave": "E8_20261202",
+   "action": "CURRENT_POINTER",
+   "name": "SourceChildLedger.draft.v2.md",
+   "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+   "a6": "A6-B3COMMIT-V2-20260812-01"
   }
  ]
 }

@@ -1,0 +1,42 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-c90e89d5b05a",
+  "issued_at": "2026-12-02T20:15:57+0800",
+  "a6_id": "A6-B3COMMIT-V2-20260812-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/SourceChildLedger.draft.v2.md",
+    "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+    "bytes": 565274
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/SourceChildLedger.draft.v2.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 365
+  },
+  "supersedes": "SourceChildLedger.draft.md",
+  "version_note": "machine payload complete; predecessors stay LastGood"
+ },
+ "payload_sha256": "17729d27faea3c99b7be58b62af12f240a04056ed99a5b37c77d17f84d31b92f",
+ "signature_hex": "3085808c42bf09769158f294b71afb3b45d74995df297309c84a4fd689e53d366c44a62dccc77c4638e616fcc2706f4fa1faf99bce917dccf81a50151d78ea0c",
+ "window_id": "WIN-c90e89d5b05a",
+ "ops_used": 1,
+ "signed_at": "2026-12-02T20:15:57+0800"
+}

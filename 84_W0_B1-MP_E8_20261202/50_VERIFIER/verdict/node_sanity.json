@@ -1,0 +1,391 @@
+{
+ "schema": "SST.PH01.W0.E8.Verdict/1",
+ "verifier_principal": "user",
+ "verifier_host": "DESKTOP-57EO414",
+ "checked_at": "2026-12-02T12:15:24.125Z",
+ "runtime": "node v24.19.0",
+ "candidate_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E8_20261202\\50_VERIFIER\\candidate",
+ "checks": [
+  {
+   "id": "identity:WheelAdmissionPlan.draft.v5.md",
+   "result": "PASS",
+   "expected": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+   "actual": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
+  },
+  {
+   "id": "spec_identity:B5",
+   "result": "PASS",
+   "expected": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e",
+   "actual": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e"
+  },
+  {
+   "id": "clean:WheelAdmissionPlan.draft.v5.md",
+   "result": "PASS",
+   "expected": "85 units from B5 SPEC",
+   "actual": []
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:DROP_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "MISSING_UNITS 1",
+    "UNIT_COUNT 84!=85"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:EXTRA_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "EXTRA_UNITS 1",
+    "UNIT_COUNT 86!=85"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:OUT_OF_ENUM_DISPOSITION",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_OUT_OF_ENUM B5.U0001 HACKED_WRONG"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:SWAP_DISPOSITIONS",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_OUT_OF_ENUM B5.U0001 FORGED_SWAP"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:TRUNCATE_DETAIL",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DETAIL_CONTRACT_VIOLATED B5.U0001 b3_unit,b3_source_ref"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:DUPLICATE_UNIT_ID",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DUPLICATE_UNIT_ID",
+    "KEY_MISMATCH B5.U0001",
+    "MISSING_UNITS 1"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:KEY_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KEY_MISMATCH B5.U0001"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:KIND_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KIND_MISMATCH B5.U0001"
+   ]
+  },
+  {
+   "id": "mutation:WheelAdmissionPlan.draft.v5.md:HOLD_ENTRY_ALTERED",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "HOLD_ENTRY_INCOMPLETE B5.U0001"
+   ]
+  },
+  {
+   "id": "identity:FHSConsumerExitEdge.draft.v2.md",
+   "result": "PASS",
+   "expected": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "actual": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6"
+  },
+  {
+   "id": "spec_identity:B6",
+   "result": "PASS",
+   "expected": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+   "actual": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00"
+  },
+  {
+   "id": "clean:FHSConsumerExitEdge.draft.v2.md",
+   "result": "PASS",
+   "expected": "119 units from B6 SPEC",
+   "actual": []
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:DROP_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "MISSING_UNITS 1",
+    "UNIT_COUNT 118!=119"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:EXTRA_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "EXTRA_UNITS 1",
+    "UNIT_COUNT 120!=119"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:OUT_OF_ENUM_DISPOSITION",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_MISMATCH B6.U0001 HACKED_WRONG!=DEFER_FUTURE_EFFECT",
+    "DISPOSITION_OUT_OF_ENUM B6.U0001 HACKED_WRONG"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:SWAP_DISPOSITIONS",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_MISMATCH B6.U0001 FORGED_SWAP!=DEFER_FUTURE_EFFECT",
+    "DISPOSITION_OUT_OF_ENUM B6.U0001 FORGED_SWAP"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:TRUNCATE_DETAIL",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DETAIL_CONTRACT_VIOLATED B6.U0001 payload"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:DUPLICATE_UNIT_ID",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DUPLICATE_UNIT_ID",
+    "KEY_MISMATCH B6.U0001",
+    "MISSING_UNITS 1"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:KEY_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KEY_MISMATCH B6.U0001"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:KIND_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KIND_MISMATCH B6.U0001"
+   ]
+  },
+  {
+   "id": "mutation:FHSConsumerExitEdge.draft.v2.md:HOLD_ENTRY_ALTERED",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "HOLD_ENTRY_INCOMPLETE B6.U0001"
+   ]
+  },
+  {
+   "id": "identity:W0Handoff-TT.draft.v2.md",
+   "result": "PASS",
+   "expected": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
+   "actual": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+  },
+  {
+   "id": "spec_identity:B7",
+   "result": "PASS",
+   "expected": "a78f3dc38f410bd9e72b247cc8de0853820b4d397ae4401ee51bd3c3ef2d0a55",
+   "actual": "a78f3dc38f410bd9e72b247cc8de0853820b4d397ae4401ee51bd3c3ef2d0a55"
+  },
+  {
+   "id": "clean:W0Handoff-TT.draft.v2.md",
+   "result": "PASS",
+   "expected": "21 units from B7 SPEC",
+   "actual": []
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:DROP_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "MISSING_UNITS 1",
+    "UNIT_COUNT 20!=21"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:EXTRA_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "EXTRA_UNITS 1",
+    "UNIT_COUNT 22!=21"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:OUT_OF_ENUM_DISPOSITION",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_MISMATCH B7.U0001 HACKED_WRONG!=KEEP",
+    "DISPOSITION_OUT_OF_ENUM B7.U0001 HACKED_WRONG"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:SWAP_DISPOSITIONS",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_MISMATCH B7.U0001 DEFER!=KEEP",
+    "DISPOSITION_MISMATCH B7.U0002 KEEP!=DEFER"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:TRUNCATE_DETAIL",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "HOLDSET_MISSING_FUO PH01_CORE_USABLE,PH01_LIVE_READ_QUALIFIED,PH01_ENGINEERING_QUALIFIED,PH01_UX_QUALIFIED,PH01_OVERALL"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:DUPLICATE_UNIT_ID",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_MISMATCH B7.U0001 DEFER!=KEEP",
+    "DUPLICATE_UNIT_ID",
+    "KEY_MISMATCH B7.U0001"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:KEY_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KEY_MISMATCH B7.U0001"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:KIND_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KIND_MISMATCH B7.U0001"
+   ]
+  },
+  {
+   "id": "mutation:W0Handoff-TT.draft.v2.md:HOLD_ENTRY_ALTERED",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "HOLDSET_ENTRY_INCOMPLETE",
+    "HOLDSET_MISSING_FUO PH01_CORE_USABLE,PH01_LIVE_READ_QUALIFIED,PH01_ENGINEERING_QUALIFIED,PH01_UX_QUALIFIED,PH01_OVERALL"
+   ]
+  },
+  {
+   "id": "identity:SourceChildLedger.draft.v2.md",
+   "result": "PASS",
+   "expected": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+   "actual": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1"
+  },
+  {
+   "id": "spec_identity:B3",
+   "result": "PASS",
+   "expected": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5",
+   "actual": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5"
+  },
+  {
+   "id": "clean:SourceChildLedger.draft.v2.md",
+   "result": "PASS",
+   "expected": "365 units from B3 SPEC",
+   "actual": []
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:SWAP_DISPOSITIONS",
+   "result": "N_A",
+   "expected": "not applicable: the SPEC unit carries no disposition to swap",
+   "actual": "declared, not counted as a pass"
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:DROP_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "MISSING_UNITS 1",
+    "UNIT_COUNT 364!=365"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:EXTRA_UNIT",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "EXTRA_UNITS 1",
+    "UNIT_COUNT 366!=365"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:OUT_OF_ENUM_DISPOSITION",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DISPOSITION_PROVENANCE_UNLABELLED B3.U0001"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:TRUNCATE_DETAIL",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "MISSING_REASON_GENERIC B3.U0001"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:DUPLICATE_UNIT_ID",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "DUPLICATE_UNIT_ID",
+    "KEY_MISMATCH B3.U0001",
+    "MISSING_UNITS 1"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:KEY_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KEY_MISMATCH B3.U0001"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:KIND_MISMATCH",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "KIND_MISMATCH B3.U0001"
+   ]
+  },
+  {
+   "id": "mutation:SourceChildLedger.draft.v2.md:HOLD_ENTRY_ALTERED",
+   "result": "PASS",
+   "expected": "rejected",
+   "actual": [
+    "HOLD_ENTRY_INCOMPLETE B3.U0001"
+   ]
+  }
+ ],
+ "first_fail": null,
+ "result": "PASS"
+}

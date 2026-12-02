@@ -1,0 +1,42 @@
+{
+ "quality": {
+  "oracle_unbound_units": 365,
+  "note": "receive acceptance is not product acceptance: every unit is ORACLE_UNBOUND, so no POS can be PASS on merit"
+ },
+ "schema": "SST.PH01.W0.E8.B3v2/1",
+ "file": "SourceChildLedger.draft.v2.md",
+ "bytes": 565274,
+ "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+ "counts": {
+  "units": 365,
+  "ready": 90,
+  "not_ready": 275,
+  "oracle_bound": 0,
+  "with_reasons": 365
+ },
+ "receivers": {
+  "B4": {
+   "accepted": 365,
+   "refused": 0,
+   "first_fail": {}
+  },
+  "B5": {
+   "accepted": 111,
+   "refused": 254,
+   "first_fail": {
+    "REQUIREDNESS_TYPED_MISSING": 254
+   }
+  },
+  "B7": {
+   "accepted": 365,
+   "refused": 0,
+   "first_fail": {}
+  }
+ },
+ "reason_kinds": {
+  "ORACLE_NOT_BOUND": 365,
+  "UNVERIFIED": 365,
+  "NOT_EXECUTED": 365
+ },
+ "claim": "candidate only; per-key provenance; no acceptance"
+}

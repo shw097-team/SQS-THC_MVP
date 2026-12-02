@@ -15,6 +15,10 @@
   "W0Handoff-TT.draft.v2.md": {
    "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
    "bytes": 117227
+  },
+  "SourceChildLedger.draft.v2.md": {
+   "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+   "bytes": 565274
   }
  },
  "evidence": {
@@ -41,6 +45,9 @@
   "B8_READBACK_COMMITTED.json": {
    "sha256": "4eefd0bc8d2379e3c88c2322cffaf34ef6e4744e91090847a6119915a47398ec",
    "bytes": 966
+  },
+  "B3_V2_PRODUCE.json": {
+   "sha256": "3c52eaffd2e13d577fffdb0f363adae2a8f410d7fbf6cc93cf37f14734278bed"
   }
  },
  "a6": {
@@ -55,6 +62,9 @@
   "A6-B7COMMIT-V2-20260812-01.signed.json": {
    "sha256": "d3feb4e57ff9d39573aeac374285208a3f8f973a7e6be408c50e9746a9fb4f31",
    "bytes": 1331
+  },
+  "A6-B3COMMIT-V2-20260812-01.signed.json": {
+   "sha256": "1912cf9d05047fdabf6aea372cc85a36ae0177fa3b64345447579ebb2823f785"
   }
  },
  "global_tally": {
@@ -74,5 +84,29 @@
  "w0_seven": "NOT_ALL_MET",
  "w1": "NOT_ADMITTED",
  "fin_order": "DENY",
- "claim": "E8 wave: 3 product COMMITs + reproduced-and-repaired defects; no R16, no W0 COMPLETE, no W1"
+ "claim": "E8 wave: 3 product COMMITs + reproduced-and-repaired defects; no R16, no W0 COMPLETE, no W1",
+ "r16": {
+  "principal": "B1-CHECKER",
+  "sid": "S-1-5-21-2687334950-3868438633-1592137926-1006",
+  "verifier": "50_VERIFIER/tools/verify_e8.mjs",
+  "maker_side_sanity": "PASS 48 checks",
+  "blocked_on": "OWNER must run 50_VERIFIER/register_verifier_task.ps1 elevated (S4U registration); blank password rejected; non-admin registration denied",
+  "status": "HOLD_R16_PENDING_ELEVATION"
+ },
+ "b3_v2": {
+  "units": 365,
+  "oracle_bound": 0,
+  "receivers": {
+   "B4": {
+    "accepted": 365
+   },
+   "B5": {
+    "accepted": 111,
+    "refused": 254
+   },
+   "B7": {
+    "accepted": 365
+   }
+  }
+ }
 }

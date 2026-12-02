@@ -1,0 +1,35 @@
+{
+ "schema": "SST.PH01.W0.E8.VerifyPins/1",
+ "candidate_root": "candidate",
+ "spec_pins": {
+  "B3": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5",
+  "B5": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e",
+  "B6": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+  "B7": "a78f3dc38f410bd9e72b247cc8de0853820b4d397ae4401ee51bd3c3ef2d0a55"
+ },
+ "products": {
+  "WheelAdmissionPlan.draft.v5.md": {
+   "bid": "B5",
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+   "bytes": 88864
+  },
+  "FHSConsumerExitEdge.draft.v2.md": {
+   "bid": "B6",
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "bytes": 116222
+  },
+  "W0Handoff-TT.draft.v2.md": {
+   "bid": "B7",
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
+   "bytes": 117227
+  },
+  "SourceChildLedger.draft.v2.md": {
+   "bid": "B3",
+   "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+   "bytes": 565274
+  }
+ },
+ "expected_author": "SPEC-derived (deterministic from the pinned S-series units); NOT Owner-authored",
+ "claim": "pins only; the verifier re-derives Expected from the SPEC at run time",
+ "spec_source": "e4lib.PINS (S1-S8 r7/r4 raw sha256, recomputed at E4 freeze)"
+}
