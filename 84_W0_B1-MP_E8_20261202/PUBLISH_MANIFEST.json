@@ -1,7 +1,7 @@
 {
  "wave": "84_W0_B1-MP_E8_20261202",
  "round": 5,
- "files": 42,
+ "files": 44,
  "members": [
   {
    "path": "10_CODE/e8_b3.py",
@@ -109,6 +109,11 @@
    "sha256": "d3feb4e57ff9d39573aeac374285208a3f8f973a7e6be408c50e9746a9fb4f31"
   },
   {
+   "path": "40_OPS/A6-B7COMMIT-V3-20260812-01.signed.json",
+   "bytes": 1331,
+   "sha256": "f9fa057262cf8785b443525a1ccdfe311cf2148b834da7d6ac0f418171a3b77b"
+  },
+  {
    "path": "50_VERIFIER/R16_BRIEF.md",
    "bytes": 3233,
    "sha256": "01891873b4278bd06c6a5ab21384681e2bd05b04eae212b33f3f8f367f5bf7fa"
@@ -155,8 +160,8 @@
   },
   {
    "path": "60_CLOSEOUT/PRODUCTS.json",
-   "bytes": 3901,
-   "sha256": "ceb9c5f287de8824a2e271360d8951dfcf719f3c751f9d0f3a6657aafec71b09"
+   "bytes": 4396,
+   "sha256": "f02fdb9ea310c073f16d7b666fbac791a99a4b8bac3d84f9d04e6fc44180cf6d"
   },
   {
    "path": "60_CLOSEOUT/STATUS_E8.md",
@@ -207,6 +212,11 @@
    "path": "products/W0Handoff-TT.draft.v2.md",
    "bytes": 117227,
    "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+  },
+  {
+   "path": "products/W0Handoff-TT.draft.v3.md",
+   "bytes": 117753,
+   "sha256": "2586c4420ccb97a9e688db5d568d7d66c353cc135912f08efa38b3cde8d8e223"
   },
   {
    "path": "products/WheelAdmissionPlan.draft.v5.md",

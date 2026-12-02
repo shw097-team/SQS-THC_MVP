@@ -36,6 +36,13 @@
    "status": "CURRENT",
    "a6": "A6-B4COMMIT-V4-20260812-01",
    "supersedes": "BrownfieldFitGap.draft.v3.md"
+  },
+  {
+   "name": "W0Handoff-TT.draft.v3.md",
+   "sha256": "2586c4420ccb97a9e688db5d568d7d66c353cc135912f08efa38b3cde8d8e223",
+   "status": "CURRENT",
+   "a6": "A6-B7COMMIT-V3-20260812-01",
+   "supersedes": "W0Handoff-TT.draft.md"
   }
  ],
  "last_good": [
@@ -111,6 +118,14 @@
    "name": "BrownfieldFitGap.draft.v4.md",
    "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
    "a6": "A6-B4COMMIT-V4-20260812-01"
+  },
+  {
+   "at": "2026-12-02T21:05:38+0800",
+   "wave": "E8_20261202",
+   "action": "CURRENT_POINTER",
+   "name": "W0Handoff-TT.draft.v3.md",
+   "sha256": "2586c4420ccb97a9e688db5d568d7d66c353cc135912f08efa38b3cde8d8e223",
+   "a6": "A6-B7COMMIT-V3-20260812-01"
   }
  ]
 }
