@@ -14,11 +14,14 @@
  "b3_slice": {"units": 90, "cases": 202, "pass": 202, "counted_in_global": false},
  "w0_seven": "NOT_ALL_MET",
  "w1": "NOT_ADMITTED",
+ "publish": {"repo": "https://github.com/shw097-team/SQS-THC_MVP", "branch": "main",
+             "commit": "2420cfd6293df58442d74c20e6398abc00afc768",
+             "wave": "83_W0_B1-MP_MIN_CLOSEOUT_20261202", "files": 58, "verified": true},
  "fin_order": "DENY",
- "repo_main": "b4466c29491ecaeb2e782ccc81fa3cd14e17cd75",
- "repo_main_note": "82_W0_E5 carries A6-B2-02 and A6-B3-03; E7 branch not merged",
+ "repo_main": "2420cfd6293df58442d74c20e6398abc00afc768",
+ "repo_main_note": "83_W0_B1-MP_MIN_CLOSEOUT_20261202 pushed on top of b4466c29 (82_W0_E5)",
  "owner_window": "WIN-3c992ed57d0b used 2/6 ops; CLOSED. WIN-fbf0c1b236dc used 2/12; CLOSED",
- "publish": "HOLD_NO_CREDENTIAL_HELPER",
+ "publish_status": "PUSHED_2420cfd6",
  "t1": {"ledger": "30_VERIFY/T1_LEDGER.json", "account": "30_VERIFY/T1_RECONCILIATION.md", "signatures": "A6-02 + A6-03 ed25519 PASS", "drift": ["E7 pre-dates A6-03", "E7 tally label FAIL->HOLD", "A6-B2 applied post-sign rewrite"]},
- "next": "B6 one real edge exit plan + SQS_ONLY narrow verification; B5 54 ROUTE original requiredness; B7 four outcomes; R16 reader; credential helper for publish"
+ "next": "R16 independent principal; W1 admission after W0; B8 16 AUDIT originals; B6 remaining physical chains"
 }
