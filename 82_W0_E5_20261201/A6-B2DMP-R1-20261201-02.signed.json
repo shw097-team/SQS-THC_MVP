@@ -1,0 +1,46 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "<OWNER_WINDOW_ID>",
+  "issued_at": "2026-12-01T22:55:23+0800",
+  "tally_state": {
+   "pass": 2937,
+   "hold": 1510,
+   "note": "official E5 tally before this A6 is counted"
+  },
+  "a6_id": "A6-B2DMP-R1-20261201-02",
+  "kind": "B2_DMP_R1",
+  "candidates": {
+   "dmp_r1": {
+    "path": "40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r1.md",
+    "sha256": "c8642ffd0832e3bbd36f55bbb15e5cc93fce284daf0b771de726a0fa9a1f1220"
+   },
+   "applied": {
+    "path": "30_VERIFY/B2_DMP_R1_APPLIED.json",
+    "sha256": "6c6b2d47d5e31de3bc4158c169714319a0ebbf6fca2986f1518bffa099fda7ef",
+    "moved_to_pass": 124,
+    "rows_left": 40
+   }
+  },
+  "scope": [
+   "B2_REQUIREDNESS_AND_ROUTE_ONLY"
+  ],
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "adopted": 124,
+   "hold": 40
+  }
+ },
+ "payload_sha256": "15ac942698ee718c9063d502783602460d8081b0d0900de5fc4d0adc7ad85879",
+ "signature_hex": "ae836c0dd2d8f7b109ee2a88079c42bd2958476c2df0cabb01f0fc8412332aacc2af5a7a618eda126c241518b65de672897f0ddf723a63243790dd40bd190108",
+ "window_id": "<OWNER_WINDOW_ID>",
+ "ops_used": 1,
+ "signed_at": "2026-12-01T22:55:23+0800"
+}

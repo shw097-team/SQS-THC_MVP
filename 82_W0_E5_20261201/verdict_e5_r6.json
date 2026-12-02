@@ -1,0 +1,42 @@
+{
+ "verdict": "ACCEPT_NON_INFLATION",
+ "blocking": [],
+ "non_blocking": [
+  {
+   "id": "N1",
+   "finding": "錨點表中的 0911cac61ebb52bc 是 E5_FREEZE 的 evidence_digest（亦為 E5_FREEZE.tsv 的 sha256），不是 E5_FREEZE.json 檔案自身 sha256（365210d7747c2665...）。依 digest_rule 重算 28 個 member 得 0911cac6...，28/28 的 sha256/bytes 均與磁碟相符，E5_DELTA.json 檔案 sha256 亦為 264b6dfb...；因此不是 STALE_TREE，只是錨點標籤錯置。"
+  },
+  {
+   "id": "N2",
+   "finding": "F01 的 binding basis 只存在於未 freeze 的 10_CODE/e5/b1_delta.py:21-31（declared FDA_INTEROP_DISPOSITION.yaml -> governance/FDA_INTEROP_DISPOSITION.yaml，rule=QUALIFIER_INSERTION，有 basis，ratified=false）；E5_DELTA.json:80-93 只記錄 resolved path。該檔在 v1/v2 allowlist 且 POS/NEG 均為 HOLD_CANDIDATE_NOT_RATIFIED，沒有把找不到改成 PASS，但凍結 delta 未帶 rule/basis。"
+  },
+  {
+   "id": "N3",
+   "finding": "PASS_DENY_INVARIANT 2 例不是固定字面：fda_delta.py:77-79 以 live_test.log 的 Ran 1 test/OK 加 denied_scope 含 live broker write 決定 verdict；但 test_fda_security.py:151-158 是讀未 freeze 的 C:\\Projects\\Agent_Workspace\\SQS-THC\\adapters\\xq-read-watch.yaml 做 config ceiling 檢查，不是 live write 嘗試，adapter bytes 也未 pin，重現性有缺口。"
+  },
+  {
+   "id": "N4",
+   "finding": "F06 的 PyPI 3 筆重抓無法執行：Invoke-WebRequest 連 pypi.org 失敗（network restricted）。凍結資料內部一致：10/10 列 HTTP 200 且有 version，8/8 NOT_A_DISTRIBUTION 有 rationale；B5 accepted=10 可由 frozen readset 重建為 10 個有 source_row 的 canonical 列，其餘 1,455 列被拒；但沒有獨立 sha 比對。"
+  },
+  {
+   "id": "N5",
+   "finding": "A5 仍有弱檢查：dmp_r4.py:310 pointer_not_counted 是同義反覆（pointer 清單必為 POINTER），dmp_r4.py:314 joins_carry_full_key 在 0/11 counterparts 下 vacuous，dmp_r4.py:308 h1_each_has_acceptance 只檢查 admission token，81 列 H1 全部是 NO_ORIGINAL_ACCEPTANCE 而非 accepted。實質數字另行核對無誤：H1 81/42、EXACT 145/POINTER 220、Ready 90 全 EXACT 且 0 POINTER、join 0/11 全 NO_B2_COUNTERPART、U0361-U0365 不在 Ready。"
+  },
+  {
+   "id": "N6",
+   "finding": "E4 的 12 筆 BASE NEG PASS_REFUSAL 仍在官方 baseline 的 2,937 PASS 內；E5 只在 still_open.E4_BASE_NEG_CONSTRUCTIVE 如實登記，沒有重設 E4 基線，也沒有把它們改成 HOLD。這是 E4 基線殘餘，不是 E5 新增膨脹，但這 12 筆仍是 construct-absent 的 PASS。"
+  },
+  {
+   "id": "N7",
+   "finding": "b1_source_allowlist_v2.json 的 generated_at 仍是 2026-11-26T12:54:49，但 7 筆條目標 added_by E5 T1a/T1c；23/23 的 sha256/bytes 均等於 Fabric commit 765df628 的 blob，內容可信，時間戳與 E5 新增不一致。"
+  }
+ ],
+ "measured": {
+  "freeze_mismatches": 0,
+  "pass": 2937,
+  "hold": 1510,
+  "b2_pending": 124,
+  "b2_fails": 0,
+  "fda_tests": "38/1"
+ }
+}

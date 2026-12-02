@@ -1,18 +1,22 @@
 {
  "schema": "SST.PH01.W0.DMP.A5Semantic/4",
  "candidate": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r4.md",
- "sha256": "79f3e6e2700857767fb1a8166e192ecc6f67633e0b5edd74e797097dc1cb7c4d",
+ "sha256": "b57002cb81217e11883debc99f6b5c19228ed03a1872b2816e3260a27c53deb5",
  "checks": {
-  "h1_one_delta_class_each": true,
+  "h1_rows": 81,
+  "h1_with_exact_class": 42,
+  "h1_each_has_acceptance": true,
   "pointer_not_counted": true,
   "ready_owner_present": true,
+  "ready_req_exact": true,
   "ready_has_oracle": true,
   "joins_carry_full_key": true,
   "eleven_children": true,
-  "all_365": true
+  "all_365": true,
+  "pointer_token_not_in_span": true
  },
- "exact": 150,
- "pointer": 215,
+ "exact": 145,
+ "pointer": 220,
  "missing": 0,
  "ready": [
   "B3.U0001",
@@ -72,10 +76,6 @@
   "B3.U0217",
   "B3.U0218",
   "B3.U0219",
-  "B3.U0228",
-  "B3.U0229",
-  "B3.U0230",
-  "B3.U0231",
   "B3.U0232",
   "B3.U0233",
   "B3.U0234",
@@ -108,34 +108,9 @@
   "B3.U0267",
   "B3.U0272",
   "B3.U0273",
-  "B3.U0274",
-  "B3.U0305",
-  "B3.U0309",
-  "B3.U0310",
-  "B3.U0311",
-  "B3.U0312",
-  "B3.U0313",
-  "B3.U0314",
-  "B3.U0315",
-  "B3.U0316",
-  "B3.U0317",
-  "B3.U0318",
-  "B3.U0319",
-  "B3.U0320",
-  "B3.U0321",
-  "B3.U0322",
-  "B3.U0323",
-  "B3.U0324",
-  "B3.U0325",
-  "B3.U0326",
-  "B3.U0360",
-  "B3.U0361",
-  "B3.U0362",
-  "B3.U0363",
-  "B3.U0364",
-  "B3.U0365"
+  "B3.U0274"
  ],
- "ready_count": 119,
+ "ready_count": 90,
  "typed_missing": [
   {
    "unit": "B3.U0012",
@@ -1459,6 +1434,42 @@
    "pointer": "BY_ORIGINAL_CLAUSE"
   },
   {
+   "unit": "B3.U0228",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0229",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0230",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0231",
+   "kind": "CHILD_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
    "unit": "B3.U0250",
    "kind": "CHILD_ROUTE",
    "missing": [
@@ -1824,6 +1835,16 @@
    "pointer": "BY_ORIGINAL_CLAUSE"
   },
   {
+   "unit": "B3.U0305",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
    "unit": "B3.U0306",
    "kind": "BEHAVIOR_ROUTE",
    "missing": [
@@ -1851,6 +1872,168 @@
     "predicate"
    ],
    "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0309",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0310",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0311",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0312",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0313",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0314",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0315",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0316",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0317",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0318",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0319",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0320",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0321",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0322",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0323",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0324",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0325",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0326",
+   "kind": "BEHAVIOR_ROUTE",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
   },
   {
    "unit": "B3.U0327",
@@ -2154,6 +2337,65 @@
     "predicate"
    ],
    "pointer": "BY_ORIGINAL_CLAUSE"
+  },
+  {
+   "unit": "B3.U0360",
+   "kind": "RECOVERY",
+   "missing": [
+    "admission",
+    "predicate"
+   ],
+   "pointer": null
+  },
+  {
+   "unit": "B3.U0361",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0362",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0363",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0364",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
+  },
+  {
+   "unit": "B3.U0365",
+   "kind": "AUTHORITY_SEAM",
+   "missing": [
+    "applicability",
+    "admission",
+    "predicate"
+   ],
+   "pointer": "BY_ORIGINAL_OWNER"
   }
  ],
  "join": {

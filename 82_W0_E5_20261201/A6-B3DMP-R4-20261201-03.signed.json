@@ -1,0 +1,78 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "<OWNER_WINDOW_ID>",
+  "issued_at": "2026-12-01T22:56:42+0800",
+  "tally_state": {
+   "pass": 3061,
+   "hold": 1386,
+   "note": "official E5 tally before this A6 is counted"
+  },
+  "a6_id": "A6-B3DMP-R4-20261201-03",
+  "kind": "B3_DMP_R4",
+  "candidates": {
+   "dmp_r4": {
+    "path": "40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r4.md",
+    "sha256": "b57002cb81217e11883debc99f6b5c19228ed03a1872b2816e3260a27c53deb5",
+    "units": 365,
+    "cases": 752,
+    "exact": 145,
+    "pointer": 220,
+    "missing": 0,
+    "ready": 90,
+    "child_predicates": 11
+   },
+   "a5_semantic": {
+    "path": "40_OPS\\dmp\\A5_SEMANTIC_r4.json",
+    "sha256": "b692c5f526645dd1cd284de931c29bc470904c2850ab84b8fbb8067ccf177745",
+    "verdict": "PASS_SEMANTIC",
+    "checks": {
+     "h1_rows": 81,
+     "h1_with_exact_class": 42,
+     "h1_each_has_acceptance": true,
+     "pointer_not_counted": true,
+     "ready_owner_present": true,
+     "ready_req_exact": true,
+     "ready_has_oracle": true,
+     "joins_carry_full_key": true,
+     "eleven_children": true,
+     "all_365": true,
+     "pointer_token_not_in_span": true
+    }
+   },
+   "draft_reconcile": {
+    "path": "60_CLOSEOUT\\B3_DRAFT_RECONCILE.md",
+    "sha256": "e08e2e20db4707982f0cf4cd72f93ea2588b3a2793504bb2c8c8fb9059b4ec72"
+   }
+  },
+  "scope": [
+   "B3_IN_MEMORY_JOIN_CHILD_ROUTE",
+   "B3_PRODUCT_CONSTRUCTION_READY_SUBSET"
+  ],
+  "r12_release": {
+   "released": true,
+   "basis": "draft reconcile complete; same-candidate A5 PASS_SEMANTIC; this signature is the new construction authorisation",
+   "limits": [
+    "product COMMIT only after the five preconditions",
+    "POINTER rows stay HOLD until the source supplies a value"
+   ]
+  },
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "ready": 90,
+   "pointer_hold": 220
+  }
+ },
+ "payload_sha256": "b06b298196d0eba1f0adf52f7a697214f94e2ce4e9bb8b2cc41a789ddf269613",
+ "signature_hex": "77794a3f9f4e14ea72215f1a64ef1c68637a955cac9b3e85514a27534c69e53a292265d6798e8043bd7e7c056bb54a7450cf7cd261890bd787a490e9b3859e03",
+ "window_id": "<OWNER_WINDOW_ID>",
+ "ops_used": 3,
+ "signed_at": "2026-12-01T22:56:42+0800"
+}

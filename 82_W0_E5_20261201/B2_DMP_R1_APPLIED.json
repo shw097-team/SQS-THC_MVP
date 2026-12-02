@@ -1,0 +1,3197 @@
+{
+ "schema": "SST.PH01.W0.E5.B2Applied/1",
+ "adopted_by": "A6-B2DMP-R1-20261201-02",
+ "a6_signed": true,
+ "a6_receipt": "40_OPS/dmp/A6-B2DMP-R1-20261201-02.signed.json",
+ "dmp_sha256": "c8642ffd0832e3bbd36f55bbb15e5cc93fce284daf0b771de726a0fa9a1f1220",
+ "holds": 164,
+ "verdicts": {
+  "HOLD_ORACLE_B2F05": 6,
+  "HOLD_UNCLASSIFIED": 34,
+  "PASS_DMP_COMPOSITE_PENDING_A6": 2,
+  "PASS_DMP_QLF_PENDING_A6": 68,
+  "PASS_REFUSAL_DMP_ROUTE_PENDING_A6": 54
+ },
+ "moved_to_pass": 124,
+ "rows": [
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-005__ROW_623",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REFERENCE_ONLY",
+   "mapped_to": "NOT_ADMITTED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 407,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-005",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REFERENCE_ONLY",
+    "carrier_cell": "REFERENCE_ONLY"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-006__ROW_624",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AS_ADAPTER",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 408,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-006",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-007__ROW_625",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AS_ADAPTER",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 409,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-007",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-008__ROW_626",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_INTERNAL_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 410,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-008",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-013__ROW_631",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_FOR_PROVIDER",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 415,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-013",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_FOR_PROVIDER",
+    "carrier_cell": "EVAL_ONLY_FOR_PROVIDER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-015__ROW_633",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 417,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-015",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED",
+    "carrier_cell": "BASE_REQUIRED"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-016__ROW_634",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_AS_FORMAT",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 418,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-016",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_AS_FORMAT",
+    "carrier_cell": "EVAL_ONLY_AS_FORMAT"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-019__ROW_637",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_WHEN_NEED",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 421,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-019",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_WHEN_NEED",
+    "carrier_cell": "EVAL_ONLY_WHEN_NEED"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-020__ROW_638",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_NATIVE_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 422,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-020",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-021__ROW_639",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "DEFER_UNTIL_GAP",
+   "mapped_to": "DEFERRED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 423,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-021",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "DEFER_UNTIL_GAP",
+    "carrier_cell": "DEFER_UNTIL_GAP"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-022__ROW_640",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_OPTIONAL",
+   "mapped_to": "OPTIONAL",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 424,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-022",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_OPTIONAL",
+    "carrier_cell": "EVAL_ONLY_OPTIONAL"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-023__ROW_641",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BLOCKED_REPO",
+   "mapped_to": "NOT_ADMITTED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 425,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-023",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BLOCKED_REPO",
+    "carrier_cell": "BLOCKED_REPO"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-024__ROW_642",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_LOGICAL",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 426,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-024",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_LOGICAL",
+    "carrier_cell": "BASE_REQUIRED_LOGICAL"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-025__ROW_643",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AS_STUDY_SURFACE",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 427,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-025",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AS_STUDY_SURFACE",
+    "carrier_cell": "BASE_REQUIRED_AS_STUDY_SURFACE"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-026__ROW_644",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_INTERNAL_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 428,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-026",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-027__ROW_645",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_WHEN_GAP",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 429,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-027",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_WHEN_GAP",
+    "carrier_cell": "EVAL_ONLY_WHEN_GAP"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-028__ROW_646",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_ALTERNATIVE",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 430,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-028",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_ALTERNATIVE",
+    "carrier_cell": "EVAL_ONLY_ALTERNATIVE"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-029__ROW_647",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_NATIVE_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 431,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-029",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-030__ROW_648",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_AFTER_BASELINE",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 432,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-030",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_AFTER_BASELINE",
+    "carrier_cell": "EVAL_ONLY_AFTER_BASELINE"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-035__ROW_653",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_COMPARATOR",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 437,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-035",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-036__ROW_654",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_COMPARATOR",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 438,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-036",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-037__ROW_655",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_COMPARATOR",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 439,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-037",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-038__ROW_656",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AUTHORITY",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 440,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-038",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AUTHORITY",
+    "carrier_cell": "BASE_REQUIRED_AUTHORITY"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-040__ROW_658",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_EXISTING_PROVIDER_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 442,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-040",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_EXISTING_PROVIDER_FIRST",
+    "carrier_cell": "REUSE_EXISTING_PROVIDER_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-041__ROW_659",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_CONDITIONAL",
+   "mapped_to": "CONDITIONAL",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 443,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-041",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_CONDITIONAL",
+    "carrier_cell": "EVAL_ONLY_CONDITIONAL"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-042__ROW_660",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_RESEARCH",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 444,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-042",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-043__ROW_661",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_RESEARCH",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 445,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-043",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-044__ROW_662",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_INTERNAL_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 446,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-044",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-045__ROW_663",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_ADAPTER",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 447,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-045",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_ADAPTER",
+    "carrier_cell": "EVAL_ONLY_ADAPTER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-047__ROW_665",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_UNTIL_REPO",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 449,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-047",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_UNTIL_REPO",
+    "carrier_cell": "EVAL_ONLY_UNTIL_REPO"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-049__ROW_667",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REFERENCE_STANDARD",
+   "mapped_to": "NOT_ADMITTED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 451,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-049",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REFERENCE_STANDARD",
+    "carrier_cell": "REFERENCE_STANDARD"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-052__ROW_670",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_STD_TEST_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 454,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-052",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_STD_TEST_FIRST",
+    "carrier_cell": "REUSE_STD_TEST_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-053__ROW_671",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "DEFER_UNTIL_REPO",
+   "mapped_to": "DEFERRED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 455,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-053",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "DEFER_UNTIL_REPO",
+    "carrier_cell": "DEFER_UNTIL_REPO"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-054__ROW_672",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "DEFER_BY_DEFAULT",
+   "mapped_to": "DEFERRED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 456,
+    "carrier_key": "R3-REGISTRY-Q1::TOOL_R2_TECH54::TECH-054",
+    "dimension": "Requiredness",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "DEFER_BY_DEFAULT",
+    "carrier_cell": "DEFER_BY_DEFAULT"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-005__ROW_1143",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REFERENCE_ONLY",
+   "mapped_to": "NOT_ADMITTED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 924,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-005",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REFERENCE_ONLY",
+    "carrier_cell": "REFERENCE_ONLY"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-006__ROW_1144",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AS_ADAPTER",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 925,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-006",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-007__ROW_1145",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AS_ADAPTER",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 926,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-007",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-008__ROW_1146",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_INTERNAL_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 927,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-008",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-013__ROW_1151",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_FOR_PROVIDER",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 932,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-013",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_FOR_PROVIDER",
+    "carrier_cell": "EVAL_ONLY_FOR_PROVIDER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-015__ROW_1153",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 934,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-015",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED",
+    "carrier_cell": "BASE_REQUIRED"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-016__ROW_1154",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_AS_FORMAT",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 935,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-016",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_AS_FORMAT",
+    "carrier_cell": "EVAL_ONLY_AS_FORMAT"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-019__ROW_1157",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_WHEN_NEED",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 938,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-019",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_WHEN_NEED",
+    "carrier_cell": "EVAL_ONLY_WHEN_NEED"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-020__ROW_1158",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_NATIVE_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 939,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-020",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-021__ROW_1159",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "DEFER_UNTIL_GAP",
+   "mapped_to": "DEFERRED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 940,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-021",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "DEFER_UNTIL_GAP",
+    "carrier_cell": "DEFER_UNTIL_GAP"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-022__ROW_1160",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_OPTIONAL",
+   "mapped_to": "OPTIONAL",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 941,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-022",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_OPTIONAL",
+    "carrier_cell": "EVAL_ONLY_OPTIONAL"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-023__ROW_1161",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BLOCKED_REPO",
+   "mapped_to": "NOT_ADMITTED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 942,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-023",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BLOCKED_REPO",
+    "carrier_cell": "BLOCKED_REPO"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-024__ROW_1162",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_LOGICAL",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 943,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-024",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_LOGICAL",
+    "carrier_cell": "BASE_REQUIRED_LOGICAL"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-025__ROW_1163",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AS_STUDY_SURFACE",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 944,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-025",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AS_STUDY_SURFACE",
+    "carrier_cell": "BASE_REQUIRED_AS_STUDY_SURFACE"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-026__ROW_1164",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_INTERNAL_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 945,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-026",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-027__ROW_1165",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_WHEN_GAP",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 946,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-027",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_WHEN_GAP",
+    "carrier_cell": "EVAL_ONLY_WHEN_GAP"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-028__ROW_1166",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_ALTERNATIVE",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 947,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-028",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_ALTERNATIVE",
+    "carrier_cell": "EVAL_ONLY_ALTERNATIVE"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-029__ROW_1167",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_NATIVE_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 948,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-029",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-030__ROW_1168",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_AFTER_BASELINE",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 949,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-030",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_AFTER_BASELINE",
+    "carrier_cell": "EVAL_ONLY_AFTER_BASELINE"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-035__ROW_1173",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_COMPARATOR",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 954,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-035",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-036__ROW_1174",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_COMPARATOR",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 955,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-036",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-037__ROW_1175",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_COMPARATOR",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 956,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-037",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-038__ROW_1176",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "BASE_REQUIRED_AUTHORITY",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 957,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-038",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "BASE_REQUIRED_AUTHORITY",
+    "carrier_cell": "BASE_REQUIRED_AUTHORITY"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-040__ROW_1178",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_EXISTING_PROVIDER_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 959,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-040",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_EXISTING_PROVIDER_FIRST",
+    "carrier_cell": "REUSE_EXISTING_PROVIDER_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-041__ROW_1179",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_CONDITIONAL",
+   "mapped_to": "CONDITIONAL",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 960,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-041",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_CONDITIONAL",
+    "carrier_cell": "EVAL_ONLY_CONDITIONAL"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-042__ROW_1180",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_RESEARCH",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 961,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-042",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-043__ROW_1181",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_RESEARCH",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 962,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-043",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-044__ROW_1182",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_INTERNAL_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 963,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-044",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-045__ROW_1183",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_ADAPTER",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 964,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-045",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_ADAPTER",
+    "carrier_cell": "EVAL_ONLY_ADAPTER"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-047__ROW_1185",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "EVAL_ONLY_UNTIL_REPO",
+   "mapped_to": "EVAL_ONLY",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 966,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-047",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "EVAL_ONLY_UNTIL_REPO",
+    "carrier_cell": "EVAL_ONLY_UNTIL_REPO"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-049__ROW_1187",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REFERENCE_STANDARD",
+   "mapped_to": "NOT_ADMITTED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 968,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-049",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REFERENCE_STANDARD",
+    "carrier_cell": "REFERENCE_STANDARD"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-052__ROW_1190",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "REUSE_STD_TEST_FIRST",
+   "mapped_to": "HARD",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 971,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-052",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "REUSE_STD_TEST_FIRST",
+    "carrier_cell": "REUSE_STD_TEST_FIRST"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-053__ROW_1191",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "DEFER_UNTIL_REPO",
+   "mapped_to": "DEFERRED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 972,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-053",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "DEFER_UNTIL_REPO",
+    "carrier_cell": "DEFER_UNTIL_REPO"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-054__ROW_1192",
+   "verdict": "PASS_DMP_QLF_PENDING_A6",
+   "rule": "DMP §1 Q1-Q3",
+   "token": "DEFER_BY_DEFAULT",
+   "mapped_to": "DEFERRED",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 973,
+    "carrier_key": "R3-REGISTRY-Q2::TOOL_R2_TECH54::TECH-054",
+    "dimension": "AdmissionDecision",
+    "carrier_requiredness": "UNKNOWN"
+   },
+   "actual": {
+    "unit_cell": "DEFER_BY_DEFAULT",
+    "carrier_cell": "DEFER_BY_DEFAULT"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-001",
+   "verdict": "HOLD_ORACLE_B2F05",
+   "rule": "DMP §2 N4",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1420,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "status": "ORACLE_HOLD (B2-F05)"
+   },
+   "first_fail": "ORACLE_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-002",
+   "verdict": "HOLD_ORACLE_B2F05",
+   "rule": "DMP §2 N4",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1438,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "status": "ORACLE_HOLD (B2-F05)"
+   },
+   "first_fail": "ORACLE_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-003",
+   "verdict": "HOLD_ORACLE_B2F05",
+   "rule": "DMP §2 N4",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1456,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "status": "ORACLE_HOLD (B2-F05)"
+   },
+   "first_fail": "ORACLE_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-004",
+   "verdict": "PASS_DMP_COMPOSITE_PENDING_A6",
+   "rule": "DMP §2 N5",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1474,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "unit": [
+     "DEFER_NOFIT / NOT_SELECTED"
+    ],
+    "carrier": "DEFER_NOFIT"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-005",
+   "verdict": "PASS_DMP_COMPOSITE_PENDING_A6",
+   "rule": "DMP §2 N5",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1492,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "unit": [
+     "REFERENCE_ONLY / NOT_SELECTED"
+    ],
+    "carrier": "REFERENCE_ONLY"
+   },
+   "first_fail": "NONE"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-006",
+   "verdict": "HOLD_ORACLE_B2F05",
+   "rule": "DMP §2 N4",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1510,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "status": "ORACLE_HOLD (B2-F05)"
+   },
+   "first_fail": "ORACLE_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-007",
+   "verdict": "HOLD_ORACLE_B2F05",
+   "rule": "DMP §2 N4",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1528,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "status": "ORACLE_HOLD (B2-F05)"
+   },
+   "first_fail": "ORACLE_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-008",
+   "verdict": "HOLD_ORACLE_B2F05",
+   "rule": "DMP §2 N4",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": 1546,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "status": "ORACLE_HOLD (B2-F05)"
+   },
+   "first_fail": "ORACLE_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-001__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-002__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-003__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-004__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness REFERENCE/EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'REFERENCE/EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-005__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-005__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-006__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-006__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-007__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-007__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-008__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-008__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-009__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-010__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-011__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-012__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-013__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-013__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-014__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness REFERENCE/EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'REFERENCE/EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-015__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-015__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-016__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-016__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-017__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-018__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-019__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-019__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-020__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-020__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-021__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-021__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-022__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-022__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-023__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-023__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-024__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-024__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-025__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-025__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-026__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-026__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-027__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-027__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-028__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-028__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-029__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-029__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-030__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-030__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-031__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-032__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-033__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-034__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-035__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-035__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-036__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-036__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-037__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-037__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-038__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-038__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-039__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness REFERENCE/EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'REFERENCE/EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-040__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-040__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-041__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-041__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-042__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-042__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-043__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-043__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-044__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-044__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-045__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-045__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-046__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-047__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-047__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-048__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-049__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-049__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-050__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-051__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness EVAL_ONLY -> OPTIONAL",
+     "guard": {
+      "decision": "DENY",
+      "first_fail": "ROUTE_REQUIREDNESS_DRIFT_DENY",
+      "detail": "the route states ['OPTIONAL'] while the tool row carries 'EVAL_ONLY'"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-052__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-052__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-053__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-053__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  },
+  {
+   "case_id": "B2.POS.TOOL_R2_TECH54__TECH-054__ROUTE",
+   "verdict": "HOLD_UNCLASSIFIED",
+   "rule": "—",
+   "oracle": {
+    "declared_first_fail": "NONE_IF_VALID",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "basis": ""
+   },
+   "first_fail": "UNCLASSIFIED"
+  },
+  {
+   "case_id": "B2.NEG.TOOL_R2_TECH54__TECH-054__ROUTE",
+   "verdict": "PASS_REFUSAL_DMP_ROUTE_PENDING_A6",
+   "rule": "DMP §3 R1-R3",
+   "oracle": {
+    "declared_first_fail": "TOOL_REQUIREDNESS_HOLD",
+    "carrier_line": null,
+    "carrier_key": null,
+    "dimension": null,
+    "carrier_requiredness": null
+   },
+   "actual": {
+    "route": {
+     "mutation": "route requiredness UNKNOWN -> OPTIONAL",
+     "guard": {
+      "decision": "HOLD",
+      "detail": "no derivable carrier value"
+     }
+    }
+   },
+   "first_fail": "TOOL_REQUIREDNESS_HOLD"
+  }
+ ],
+ "claim": "each PASS carries rule id, oracle (carrier line), actual and first_fail; 40 cases stay HOLD with named causes"
+}

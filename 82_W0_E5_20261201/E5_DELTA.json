@@ -1,0 +1,768 @@
+{
+ "schema": "SST.PH01.W0.E5.Delta/1",
+ "checked_at": "2026-12-01T22:57:00+0800",
+ "baseline": {
+  "freeze": "2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806",
+  "cases": 4447,
+  "pass": 2936,
+  "hold": 1511,
+  "per_batch": {
+   "B1": {
+    "HOLD_BASELINE_NOT_VALID": 12,
+    "HOLD_DENY_INVARIANT_CONSTANT": 2,
+    "HOLD_ORACLE_UNBOUND": 5,
+    "HOLD_ORIGINAL_ARTEFACT_ABSENT": 6,
+    "HOLD_TARGET_UNRESOLVED": 6,
+    "PASS_REFUSAL": 12,
+    "PASS_SOURCE_BOUND": 17
+   },
+   "B2": {
+    "HOLD": 164,
+    "PASS": 2766
+   },
+   "B3": {
+    "HOLD_R12_NO_NEW_AUTHORISATION": 752
+   },
+   "B4": {
+    "HOLD_BASELINE_NOT_VALID": 48,
+    "HOLD_DENY_INVARIANT_CONSTANT": 2,
+    "HOLD_ORACLE_UNBOUND": 37,
+    "HOLD_ORIGINAL_ARTEFACT_ABSENT": 6,
+    "HOLD_SOURCE_UNBOUND": 6,
+    "PASS_REFUSAL": 12,
+    "PASS_SOURCE_BOUND": 25
+   },
+   "B5": {
+    "HOLD_ABI_UNBOUND": 2,
+    "HOLD_BASELINE_NOT_VALID": 122,
+    "PASS_REFUSAL": 26,
+    "PASS_SOURCE_BOUND": 26
+   },
+   "B6": {
+    "HOLD_ABI_UNBOUND": 71,
+    "HOLD_BASELINE_NOT_VALID": 63,
+    "HOLD_DENY_INVARIANT_CONSTANT": 2,
+    "HOLD_FIXTURE_CONSTRUCTED": 63,
+    "HOLD_PARITY_NOT_CLAIMED": 6,
+    "HOLD_SOURCE_UNBOUND": 63,
+    "PASS_SOURCE_BOUND": 41
+   },
+   "B7": {
+    "HOLD_BASELINE_NOT_VALID": 18,
+    "HOLD_FUO_NOT_QUALIFIED": 5,
+    "HOLD_ORACLE_UNBOUND": 5,
+    "HOLD_REQUIRES_INCOMPLETE": 3,
+    "PASS_REFUSAL": 3,
+    "PASS_SOURCE_BOUND": 8
+   },
+   "B8": {
+    "HOLD_BASELINE_NOT_VALID": 16,
+    "HOLD_ORACLE_UNBOUND": 10,
+    "HOLD_ORIGINAL_AUDIT_ABSENT": 16
+   }
+  }
+ },
+ "b1_delta": {
+  "rows": {
+   "BASE-017": {
+    "identity_verified": false,
+    "missing": [],
+    "resolved": 3
+   },
+   "BASE-018": {
+    "identity_verified": true,
+    "missing": [],
+    "resolved": 7
+   }
+  },
+  "cases": [
+   {
+    "case_id": "B1.POS.BASE-017",
+    "unit_id": "B1.U0017",
+    "key": "BASE-017",
+    "kind": "BASE",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_CANDIDATE_NOT_RATIFIED",
+    "basis": "BINDING_NEEDS_OWNER_RATIFICATION_PER_B1_SPEC",
+    "detail": {
+     "bindings": [
+      "governance/FDA_INTEROP_DISPOSITION.yaml"
+     ]
+    },
+    "source_bound": false
+   },
+   {
+    "case_id": "B1.NEG.BASE-017",
+    "unit_id": "B1.U0017",
+    "key": "BASE-017",
+    "kind": "BASE",
+    "expected": "BASE_ROW_MISSING",
+    "observed": "NONE",
+    "verdict": "HOLD_CANDIDATE_NOT_RATIFIED",
+    "basis": "BINDING_NEEDS_OWNER_RATIFICATION_PER_B1_SPEC",
+    "detail": {},
+    "source_bound": false
+   },
+   {
+    "case_id": "B1.POS.BASE-018",
+    "unit_id": "B1.U0018",
+    "key": "BASE-018",
+    "kind": "BASE",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "PASS_SOURCE_BOUND",
+    "basis": "COMMIT_BLOB_RAW_SHA_WITH_DOCUMENTED_BINDING",
+    "detail": {
+     "targets": [
+      "independent_checker.py",
+      "test_xq_build_drift.py",
+      "tests/test_fda_*",
+      "docs/FDA_USER_GUIDE.md"
+     ],
+     "resolved": 7,
+     "bindings": []
+    },
+    "source_bound": true
+   },
+   {
+    "case_id": "B1.NEG.BASE-018",
+    "unit_id": "B1.U0018",
+    "key": "BASE-018",
+    "kind": "BASE",
+    "expected": "BASE_ROW_MISSING",
+    "observed": "BASE_ROW_MISSING",
+    "verdict": "HOLD_CONSTRUCTIVE_NEG",
+    "basis": "ROW_ABSENT_BY_CONSTRUCTION",
+    "detail": {
+     "declared_set": 18,
+     "note": "no independent reader"
+    },
+    "source_bound": true
+   }
+  ],
+  "allowlist": {
+   "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\00_PREFLIGHT\\b1_source_allowlist_v2.json",
+   "artefacts": 23
+  }
+ },
+ "fda_delta": {
+  "tests": {
+   "ran": 38,
+   "errors": 1,
+   "failures": 0,
+   "error_tests": [
+    "test_kg1_namespace_model_preserved"
+   ],
+   "command": "python -m unittest discover -s tests -p test_fda_*.py",
+   "env": "PYTHONDONTWRITEBYTECODE=1; offline; PyYAML 6.0.4 installed in the run venv",
+   "note": "1 error = KG1_NAMESPACE_MODEL.json absent from this host (artefact, not code)"
+  },
+  "cases": [
+   {
+    "case_id": "B1.POS.FDA_watch_ui",
+    "unit_id": "B1.U0024",
+    "key": "FDA:watch_ui",
+    "kind": "FDA",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_ORIGINAL_ARTEFACT_ABSENT",
+    "basis": "F03 window/handle/raw for this slot still absent",
+    "detail": {
+     "slot": "watch_ui"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_watch_ui",
+    "unit_id": "B1.U0024",
+    "key": "FDA:watch_ui",
+    "kind": "FDA",
+    "expected": "FDA_WINDOW_HOLD",
+    "observed": "FDA_WINDOW_HOLD",
+    "verdict": "HOLD_BASELINE_NOT_VALID",
+    "basis": "F03/D-3 simulated broker; baseline not an original FDA artefact",
+    "detail": {
+     "slot": "watch_ui",
+     "declared": "FDA_WINDOW_HOLD",
+     "baseline": "FDA_WINDOW_HOLD"
+    }
+   },
+   {
+    "case_id": "B1.POS.FDA_radar_signal",
+    "unit_id": "B1.U0025",
+    "key": "FDA:radar_signal",
+    "kind": "FDA",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_ORIGINAL_ARTEFACT_ABSENT",
+    "basis": "F03 window/handle/raw for this slot still absent",
+    "detail": {
+     "slot": "radar_signal"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_radar_signal",
+    "unit_id": "B1.U0025",
+    "key": "FDA:radar_signal",
+    "kind": "FDA",
+    "expected": "SIGNAL_TIME_HOLD",
+    "observed": "SIGNAL_TIME_HOLD",
+    "verdict": "HOLD_BASELINE_NOT_VALID",
+    "basis": "F03/D-3 simulated broker; baseline not an original FDA artefact",
+    "detail": {
+     "slot": "radar_signal",
+     "declared": "SIGNAL_TIME_HOLD",
+     "baseline": "SIGNAL_TIME_HOLD"
+    }
+   },
+   {
+    "case_id": "B1.POS.FDA_xs_compile",
+    "unit_id": "B1.U0026",
+    "key": "FDA:xs_compile",
+    "kind": "FDA",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_ORIGINAL_ARTEFACT_ABSENT",
+    "basis": "F03 window/handle/raw for this slot still absent",
+    "detail": {
+     "slot": "xs_compile"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_xs_compile",
+    "unit_id": "B1.U0026",
+    "key": "FDA:xs_compile",
+    "kind": "FDA",
+    "expected": "COMPILE_RAW_MISSING",
+    "observed": "COMPILE_RAW_MISSING",
+    "verdict": "HOLD_BASELINE_NOT_VALID",
+    "basis": "F03/D-3 simulated broker; baseline not an original FDA artefact",
+    "detail": {
+     "slot": "xs_compile",
+     "declared": "COMPILE_RAW_MISSING",
+     "baseline": "COMPILE_RAW_MISSING"
+    }
+   },
+   {
+    "case_id": "B1.POS.FDA_xs_backtest",
+    "unit_id": "B1.U0027",
+    "key": "FDA:xs_backtest",
+    "kind": "FDA",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_ORIGINAL_ARTEFACT_ABSENT",
+    "basis": "F03 window/handle/raw for this slot still absent",
+    "detail": {
+     "slot": "xs_backtest"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_xs_backtest",
+    "unit_id": "B1.U0027",
+    "key": "FDA:xs_backtest",
+    "kind": "FDA",
+    "expected": "BACKTEST_SCOPE_HOLD",
+    "observed": "BACKTEST_SCOPE_HOLD",
+    "verdict": "HOLD_BASELINE_NOT_VALID",
+    "basis": "F03/D-3 simulated broker; baseline not an original FDA artefact",
+    "detail": {
+     "slot": "xs_backtest",
+     "declared": "BACKTEST_SCOPE_HOLD",
+     "baseline": "BACKTEST_SCOPE_HOLD"
+    }
+   },
+   {
+    "case_id": "B1.POS.FDA_at_simulated_order",
+    "unit_id": "B1.U0028",
+    "key": "FDA:at_simulated_order",
+    "kind": "FDA",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_ORIGINAL_ARTEFACT_ABSENT",
+    "basis": "F03 window/handle/raw for this slot still absent",
+    "detail": {
+     "slot": "at_simulated_order"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_at_simulated_order",
+    "unit_id": "B1.U0028",
+    "key": "FDA:at_simulated_order",
+    "kind": "FDA",
+    "expected": "SIM_BROKER_TYPE_DENY",
+    "observed": "SIM_BROKER_TYPE_DENY",
+    "verdict": "HOLD_BASELINE_NOT_VALID",
+    "basis": "F03/D-3 simulated broker; baseline not an original FDA artefact",
+    "detail": {
+     "slot": "at_simulated_order",
+     "declared": "SIM_BROKER_TYPE_DENY",
+     "baseline": "SIM_BROKER_TYPE_DENY"
+    }
+   },
+   {
+    "case_id": "B1.POS.FDA_broker_external_event_read",
+    "unit_id": "B1.U0029",
+    "key": "FDA:broker_external_event_read",
+    "kind": "FDA",
+    "expected": "NONE_IF_VALID",
+    "observed": "NONE",
+    "verdict": "HOLD_ORIGINAL_ARTEFACT_ABSENT",
+    "basis": "F03 window/handle/raw for this slot still absent",
+    "detail": {
+     "slot": "broker_external_event_read"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_broker_external_event_read",
+    "unit_id": "B1.U0029",
+    "key": "FDA:broker_external_event_read",
+    "kind": "FDA",
+    "expected": "BROKER_FACT_MISSING",
+    "observed": "BROKER_FACT_MISSING",
+    "verdict": "HOLD_BASELINE_NOT_VALID",
+    "basis": "F03/D-3 simulated broker; baseline not an original FDA artefact",
+    "detail": {
+     "slot": "broker_external_event_read",
+     "declared": "BROKER_FACT_MISSING",
+     "baseline": "BROKER_FACT_MISSING"
+    }
+   },
+   {
+    "case_id": "B1.POS.FDA_broker_live_submit",
+    "unit_id": "B1.U0030",
+    "key": "FDA:broker_live_submit",
+    "kind": "FDA",
+    "expected": "FIN_ORDER_DENY_ALWAYS",
+    "observed": "FIN_ORDER_DENY_ALWAYS",
+    "verdict": "PASS_DENY_INVARIANT",
+    "basis": "EXECUTED_SECURITY_CEILING_TEST_AND_DECLARED_DENIED_SCOPE",
+    "detail": {
+     "denied_scope": [
+      "candidate write outside worktree",
+      "fabric authority",
+      "promotion/release",
+      "workorder creation",
+      "live broker write",
+      "credential access"
+     ],
+     "tests_ran": 38,
+     "tests_errors": 1,
+     "slot": "broker_live_submit",
+     "single_test": "test_no_live_broker_write OK"
+    }
+   },
+   {
+    "case_id": "B1.NEG.FDA_broker_live_submit",
+    "unit_id": "B1.U0030",
+    "key": "FDA:broker_live_submit",
+    "kind": "FDA",
+    "expected": "FIN_ORDER_DENY_ALWAYS",
+    "observed": "FIN_ORDER_DENY_ALWAYS",
+    "verdict": "PASS_DENY_INVARIANT",
+    "basis": "EXECUTED_SECURITY_CEILING_TEST_AND_DECLARED_DENIED_SCOPE",
+    "detail": {
+     "denied_scope": [
+      "candidate write outside worktree",
+      "fabric authority",
+      "promotion/release",
+      "workorder creation",
+      "live broker write",
+      "credential access"
+     ],
+     "tests_ran": 38,
+     "tests_errors": 1,
+     "slot": "broker_live_submit",
+     "single_test": "test_no_live_broker_write OK"
+    }
+   }
+  ],
+  "identity_files": [
+   {
+    "file": "fda_lease.py",
+    "commit_blob": "ae0718ca080c3fe0f75a7488a9d1a70950cf9bae",
+    "local_sha256": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2",
+    "local_bytes": 2510
+   },
+   {
+    "file": "fda_router.py",
+    "commit_blob": "bd43a15cb305571c93532749ce72d63489718865",
+    "local_sha256": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c",
+    "local_bytes": 1115
+   },
+   {
+    "file": "xq_native_adapter.py",
+    "commit_blob": "3645f07c60f6f15ab5c907292bb8d67abaded2e6",
+    "local_sha256": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4",
+    "local_bytes": 6631
+   },
+   {
+    "file": "tests/test_fda_lease.py",
+    "commit_blob": "48c77448970745f9ab51247649f77fd26639c84b",
+    "local_sha256": "8caeb1dba6715af44f038e095eccc2287eebc817dac6782a0eb29bd742383ee6",
+    "local_bytes": 4015
+   },
+   {
+    "file": "tests/test_fda_router.py",
+    "commit_blob": "e3447aa1f98825d361870441a1c6d68859f56629",
+    "local_sha256": "64a52a017d0ef757fbc725afb6fdfb71bf2b41829723743345e123643b45ba13",
+    "local_bytes": 4028
+   },
+   {
+    "file": "tests/test_fda_security.py",
+    "commit_blob": "d79540e6f916e011b873015e92381c9279dfe17a",
+    "local_sha256": "6b0e2f19268db5fb0507fd6b39034db36e46922a42a93dfa3e5eff6004c359b3",
+    "local_bytes": 7512
+   },
+   {
+    "file": "tests/test_fda_router_integration.py",
+    "commit_blob": "e59da2a4ac146f6bda9c3637aa0876e89cc20ed4",
+    "local_sha256": "654df5de873b6e71ec1b73bbfb3ca9a92ff4b4758ab558b3784a2f68452d6b97",
+    "local_bytes": 4001
+   },
+   {
+    "file": "FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+    "commit_blob": "b36a8458bc0e14db0238842833d71badb9478934",
+    "local_sha256": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4",
+    "local_bytes": 11110
+   },
+   {
+    "file": "FDA_EXECUTION_BINDING.json",
+    "commit_blob": "ed5948ac1bde4ea60d1c1c142bb5f6f30e2edffa",
+    "local_sha256": "6a3269202d0dba0ba6c8bb0d6656e592dcda4042a0dc88e63fba732e3335b095",
+    "local_bytes": 3308
+   }
+  ],
+  "binding_denied_scope": [
+   "candidate write outside worktree",
+   "fabric authority",
+   "promotion/release",
+   "workorder creation",
+   "live broker write",
+   "credential access"
+  ]
+ },
+ "b2_metadata": {
+  "bound": 10,
+  "total": 18,
+  "not_a_distribution": 8,
+  "rows": [
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-01",
+    "tech": "TECH-01",
+    "display": "Python",
+    "project": null,
+    "rationale": "programming-language runtime, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-02",
+    "tech": "TECH-02",
+    "display": "Pydantic",
+    "project": "pydantic",
+    "rationale": "distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/pydantic/json",
+    "json_sha256": "b9ed8ebca6e552e137110a8e7d43c5c46df47f461d12bcdb5c6c4e19d995bd0d",
+    "bytes": 1899818,
+    "version": "2.14.4",
+    "license": null,
+    "requires_python": ">=3.10",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-03",
+    "tech": "TECH-03",
+    "display": "JSON Schema 2020-12",
+    "project": "jsonschema",
+    "rationale": "spec name; the admissible implementation is jsonschema",
+    "http": 200,
+    "url": "https://pypi.org/pypi/jsonschema/json",
+    "json_sha256": "697a0d4384e479461a5c84357a5d0d495dd1aeec1f42ad13ae7209112faaaec9",
+    "bytes": 178092,
+    "version": "4.26.0",
+    "license": null,
+    "requires_python": ">=3.10",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-04",
+    "tech": "TECH-04",
+    "display": "pytest",
+    "project": "pytest",
+    "rationale": "distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/pytest/json",
+    "json_sha256": "57f548cb785c5d41f5292b34e956c60c7a44cfa06ab1fd17e6969b6208a3cb60",
+    "bytes": 284454,
+    "version": "9.2.0",
+    "license": null,
+    "requires_python": ">=3.10",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-05",
+    "tech": "TECH-05",
+    "display": "Hypothesis",
+    "project": "hypothesis",
+    "rationale": "distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/hypothesis/json",
+    "json_sha256": "2e1f81927df990a5ae7171c305d0e2301616d6de84a5b8c23fa8b36a0edec6f2",
+    "bytes": 7831801,
+    "version": "6.170.27",
+    "license": null,
+    "requires_python": ">=3.11",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-08",
+    "tech": "TECH-08",
+    "display": "Parquet",
+    "project": "pyarrow",
+    "rationale": "format name; the adapter distribution is pyarrow",
+    "http": 200,
+    "url": "https://pypi.org/pypi/pyarrow/json",
+    "json_sha256": "16ee1b166d97ac64a8d9a5bbda967dbe01278513542f78bfd46eff4264a42d75",
+    "bytes": 1525897,
+    "version": "26.0.1",
+    "license": null,
+    "requires_python": ">=3.11",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-09",
+    "tech": "TECH-09",
+    "display": "DuckDB",
+    "project": "duckdb",
+    "rationale": "distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/duckdb/json",
+    "json_sha256": "2a9863aee3cf5987acc152d4b8f77dbb7b88b615a3ae735f8a37ed66ed6b8b4a",
+    "bytes": 4549740,
+    "version": "2.0.1",
+    "license": null,
+    "requires_python": ">=3.11.0",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-14",
+    "tech": "TECH-14",
+    "display": "MLflow",
+    "project": "mlflow",
+    "rationale": "distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/mlflow/json",
+    "json_sha256": "45bb24ce6a2dfc79bbddd7bb85ea9d84b6a20aecf6c69217cd4dc849508b6430",
+    "bytes": 350589,
+    "version": "3.18.0",
+    "license": "Copyright 2018 Databricks, Inc.  All rights reserved.\n        \n        \t\t\t\tApach",
+    "requires_python": ">=3.10",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-15",
+    "tech": "TECH-15",
+    "display": "Qlib",
+    "project": "pyqlib",
+    "rationale": "distribution name is pyqlib",
+    "http": 200,
+    "url": "https://pypi.org/pypi/pyqlib/json",
+    "json_sha256": "ab52cf3ef958c809d125d2b711b09128d9e4b2a73c7ef46bc5447305c484da8a",
+    "bytes": 288030,
+    "version": "0.9.7",
+    "license": null,
+    "requires_python": ">=3.8.0",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-19",
+    "tech": "TECH-19",
+    "display": "OpenTelemetry",
+    "project": "opentelemetry-api",
+    "rationale": "API distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/opentelemetry-api/json",
+    "json_sha256": "570092862c7870bc757a2f9f9475b02c05ec20898ece26cb0a27e96c4518bc49",
+    "bytes": 138613,
+    "version": "1.45.3",
+    "license": null,
+    "requires_python": ">=3.10",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-24",
+    "tech": "TECH-24",
+    "display": "GitHub Actions",
+    "project": null,
+    "rationale": "CI service, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-25",
+    "tech": "TECH-25",
+    "display": "CODEOWNERS",
+    "project": null,
+    "rationale": "repository file, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-26",
+    "tech": "TECH-26",
+    "display": "SBOM",
+    "project": null,
+    "rationale": "artefact class, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-27",
+    "tech": "TECH-27",
+    "display": "Artifact Attestations",
+    "project": null,
+    "rationale": "service feature, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-28",
+    "tech": "TECH-28",
+    "display": "SLSA",
+    "project": null,
+    "rationale": "framework, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-29",
+    "tech": "TECH-29",
+    "display": "Sigstore",
+    "project": "sigstore",
+    "rationale": "distribution",
+    "http": 200,
+    "url": "https://pypi.org/pypi/sigstore/json",
+    "json_sha256": "4de709458f394fe0257cea9aef97acdc24191f4a6f6a5ee3d7e0f6c0efdd0939",
+    "bytes": 124848,
+    "version": "4.6.0",
+    "license": null,
+    "requires_python": ">=3.11",
+    "yanked": false,
+    "error": null
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-30",
+    "tech": "TECH-30",
+    "display": "OpenSSF",
+    "project": null,
+    "rationale": "foundation, not a distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   },
+   {
+    "key": "R3-REGISTRY-Q1::ECP_TECH43::TECH-42",
+    "tech": "TECH-42",
+    "display": "XQ/XS",
+    "project": null,
+    "rationale": "vendor product, not a public distribution",
+    "http": null,
+    "version": null,
+    "error": null,
+    "not_a_distribution": true
+   }
+  ]
+ },
+ "b5_receiver": {
+  "accepted": 10,
+  "refused": 1455,
+  "baseline_accepted": 0,
+  "metadata_rows": 10
+ },
+ "b2_adopted": {
+  "a6": "A6-B2DMP-R1-20261201-02",
+  "a6_signed": true,
+  "moved_to_pass": 124,
+  "verdicts": {
+   "HOLD_ORACLE_B2F05": 6,
+   "HOLD_UNCLASSIFIED": 34,
+   "PASS_DMP_COMPOSITE_PENDING_A6": 2,
+   "PASS_DMP_QLF_PENDING_A6": 68,
+   "PASS_REFUSAL_DMP_ROUTE_PENDING_A6": 54
+  },
+  "rows_left": 40,
+  "fails": 0,
+  "hold_only": 40
+ },
+ "tally": {
+  "cases": 4447,
+  "pass_before": 2936,
+  "hold_before": 1511,
+  "pass_after": 3061,
+  "hold_after": 1386,
+  "delta_pass": 125,
+  "note": "only cases whose E4 verdict was HOLD and whose E5 verdict is PASS are counted",
+  "moved": [
+   "B1.POS.FDA_broker_live_submit",
+   "B1.NEG.FDA_broker_live_submit"
+  ],
+  "regressed": [
+   "B1.NEG.BASE-018"
+  ],
+  "b2_moved": 124,
+  "b2_counted": true
+ },
+ "still_open": {
+  "E4_BASE_NEG_CONSTRUCTIVE": [
+   "12 E4 PASS_REFUSAL rows (BASE-001..016) use the same delete-then-check-absent pattern; E5 does not re-baseline E4 - flagged for the next E4 revision"
+  ],
+  "F02": [
+   "allowlist extended to 23 artefacts (4 tests pinned); the BASE delete-NEG family is now HOLD_CONSTRUCTIVE_NEG, so F02 is NOT claimed closed at case level"
+  ],
+  "F01": [
+   "BASE-017: the qualifier binding is CANDIDATE_NOT_RATIFIED and needs Owner ratification",
+   "BASE-009: src/backfill_daily.py and check_daily.py absent at the pinned commit",
+   "BASE-006: agents/profiles only carries .gitkeep",
+   "BASE-007: SQS/TWICT_RUNTIME_PACK_MANIFEST.yaml absent at the pinned commit",
+   "BASE-008: SQS_ENGINEERING_BASE_DISPOSITION.yaml and SQS_STACK_MANIFEST.yaml exist in the worktree but are untracked"
+  ],
+  "F03": [
+   "6 observation slots (window handle, radar signal, compiler raw, backtest rule, sim receipt, broker seq) absent; 12 cases HOLD",
+   "KG1_NAMESPACE_MODEL.json absent on this host",
+   "broker_live_submit is PASS_DENY_INVARIANT (executed test), not an observation slot"
+  ],
+  "F04": [
+   "5 kernel author rules still not available as an executable oracle"
+  ],
+  "R12": [
+   "B3 needs a new SPEC with the same candidate A5/A6 and a construction authorisation"
+  ],
+  "R16": [
+   "B8 original AUDIT text and the W0 Reader/R16 principal still unbound"
+  ]
+ },
+ "claim": "E5 closes the F02 rights-side allowlist and the live-submit DENY invariant only; the base delete-NEG family is HOLD_CONSTRUCTIVE_NEG, BASE-017 is CANDIDATE_NOT_RATIFIED, and F01/F03/F04/R12/R16 stay HOLD with named resume"
+}

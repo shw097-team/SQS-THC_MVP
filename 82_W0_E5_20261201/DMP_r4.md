@@ -23,10 +23,10 @@
 | BEHAVIOR_ROUTE | 73 | 19 | 54 | 21 |
 | PROTECTED | 11 | 0 | 11 | 0 |
 | RECOVERY | 2 | 1 | 1 | 0 |
-| AUTHORITY_SEAM | 5 | 5 | 0 | 0 |
+| AUTHORITY_SEAM | 5 | 0 | 5 | 0 |
 
-合計 365：EXACT 150、POINTER 215、MISSING 0；
-**Ready（EXACT＋owner＋oracle＋cases）＝119**。POINTER 與缺欄不入 Ready，保留原分母。
+合計 365：EXACT 145、POINTER 220、MISSING 0；
+**Ready（EXACT＋owner＋oracle＋cases）＝90**。POINTER 與缺欄不入 Ready，保留原分母。
 
 ## 3｜B2→B3 join（full key）
 
@@ -413,17 +413,17 @@
 | B3.U0358 | PROTECTED | `PROTECTED:CH-04` | 原 Requiredness 仍依原 Owner | 原 Requiredness 仍依原 Owner | BY_ORIGINAL_OWNER (POINTER) | PH01 | NOT_IN_PAYLOAD | 七 Primary Kind 適用性、效益/成本與具名產品成功門。原 `CH-0 | 2 |
 | B3.U0359 | RECOVERY | `F14.MIN_STOP` | 原 Host/Repo Reader | 原 Host/Repo Reader | BY_ORIGINAL_CLAUSE (POINTER) | PH01 | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
 | B3.U0360 | RECOVERY | `F14.FULL_DURABLE` | 原 OPS/WorldReader | 原 OPS/WorldReader | HARD (EXACT_TOKEN) | PH02 | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
-| B3.U0361 | AUTHORITY_SEAM | `SEAM:S1 Source/Intent/Profile` | 原 FHS/SBL OriginalReader | SQS SourceCapsule；OriginalID+Scope+S | READ (EXACT_TOKEN) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
-| B3.U0362 | AUTHORITY_SEAM | `SEAM:S2 PI→PD/ECP/TQAEP` | 原 Canonical Writer | SQS Plan Consumer；Intent/Manifest/Pr | DRAFT→原 PIPD (EXACT_TOKEN) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
-| B3.U0363 | AUTHORITY_SEAM | `SEAM:S3 Plan/Policy→HGK` | 原 HGK Issuer WorkID/Grant/PolicyEpoch/WriteS | NOT_IN_PAYLOAD | DEV/OPS (EXACT_TOKEN) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
-| B3.U0364 | AUTHORITY_SEAM | `SEAM:S4 Work→Hermes/Codex→World` | 真 Host/TaskID/OperationID/WorldRaw | reconcile，跨庫各別 ACK/compensation | | Effect (EXACT_TOKEN) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
-| B3.U0365 | AUTHORITY_SEAM | `SEAM:S5 Raw/Oracle→Checker/Publisher` | 原 R16/R18／ConsumerEvidence | NOT_IN_PAYLOAD | 獨立驗收/Release (EXACT_TOKEN) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
+| B3.U0361 | AUTHORITY_SEAM | `SEAM:S1 Source/Intent/Profile` | 原 FHS/SBL OriginalReader | SQS SourceCapsule；OriginalID+Scope+S | BY_ORIGINAL_OWNER (POINTER) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
+| B3.U0362 | AUTHORITY_SEAM | `SEAM:S2 PI→PD/ECP/TQAEP` | 原 Canonical Writer | SQS Plan Consumer；Intent/Manifest/Pr | BY_ORIGINAL_OWNER (POINTER) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
+| B3.U0363 | AUTHORITY_SEAM | `SEAM:S3 Plan/Policy→HGK` | 原 HGK Issuer WorkID/Grant/PolicyEpoch/WriteS | NOT_IN_PAYLOAD | BY_ORIGINAL_OWNER (POINTER) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
+| B3.U0364 | AUTHORITY_SEAM | `SEAM:S4 Work→Hermes/Codex→World` | 真 Host/TaskID/OperationID/WorldRaw | reconcile，跨庫各別 ACK/compensation | | BY_ORIGINAL_OWNER (POINTER) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
+| B3.U0365 | AUTHORITY_SEAM | `SEAM:S5 Raw/Oracle→Checker/Publisher` | 原 R16/R18／ConsumerEvidence | NOT_IN_PAYLOAD | BY_ORIGINAL_OWNER (POINTER) | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | NOT_IN_PAYLOAD | 2 |
 
 ## 6｜真 Ready 分區（不預設數量）
 
-- **Ready**：119 案（逐 unit 見 §5 的 EXACT＋owner）。
-- **Typed missing**：246 案，逐案欄位見 `A5_SEMANTIC_r4.json` 的 `typed_missing`；
-  其中 POINTER 215 案需原 Owner 給 Requiredness 值（不是本 DMP 可自填）。
+- **Ready**：90 案（逐 unit 見 §5 的 EXACT＋owner）。
+- **Typed missing**：275 案，逐案欄位見 `A5_SEMANTIC_r4.json` 的 `typed_missing`；
+  其中 POINTER 220 案需原 Owner 給 Requiredness 值（不是本 DMP 可自填）。
 - **未決不阻斷**：Ready 先做 in-memory 首切片；其餘保 HOLD／Resume。
 
 ## 7｜A5

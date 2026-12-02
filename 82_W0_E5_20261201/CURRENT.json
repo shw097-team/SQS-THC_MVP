@@ -2,46 +2,82 @@
  "wave": "82_W0_E5_20261201",
  "label": "SST-PLP-PH01-W0-E5",
  "status": "W0_PARTIAL",
+ "status_basis": "30_VERIFY/verdict_e5_r6.json (ACCEPT_NON_INFLATION, blocking 0)",
  "baseline_freeze": "2c96874cfed8554bbec56b795e37e6113f4d2630b133d80065daaf8dd5749806",
- "e5_freeze": "d22271b588b91f52142180578456fc9adf33409b534c7341d42de47e45fe367d",
+ "e5_freeze": "b759b4137f0d57653fdd033cadb95b59a92da3d4593c5ddc5f3df940e0cca87a",
+ "e5_freeze_members": 32,
+ "cases": 4447,
+ "pass": 3061,
+ "hold": 1386,
+ "delta_pass": 125,
+ "b2_counted": true,
  "b2_adopted": {
-  "a6": "A6-B2DMP-R1-20261201-01",
-  "moved_to_pass": 122,
+  "a6": "A6-B2DMP-R1-20261201-02",
+  "a6_signed": true,
+  "moved_to_pass": 124,
   "verdicts": {
-   "FAIL_QLF": 2,
    "HOLD_ORACLE_B2F05": 6,
    "HOLD_UNCLASSIFIED": 34,
-   "PASS_DMP_COMPOSITE": 2,
-   "PASS_DMP_QLF": 66,
-   "PASS_REFUSAL_DMP_ROUTE": 54
+   "PASS_DMP_COMPOSITE_PENDING_A6": 2,
+   "PASS_DMP_QLF_PENDING_A6": 68,
+   "PASS_REFUSAL_DMP_ROUTE_PENDING_A6": 54
   },
-  "holds_after": 42
+  "rows_left": 40,
+  "fails": 0,
+  "hold_only": 40
  },
- "b2_a6": "A6-B2DMP-R1-20261201-01",
- "cases": 4447,
- "pass": 3060,
- "hold": 1387,
- "delta_pass": 124,
+ "verdict": "ACCEPT_NON_INFLATION",
+ "a6": {
+  "b2": "A6-B2DMP-R1-20261201-02",
+  "b3": "A6-B3DMP-R4-20261201-03",
+  "signed": true,
+  "signed_by": "OWNER via owner key passphrase envelope; signatures verified against the enrolled public key (fingerprint 412b351937be72a1)",
+  "note": "window ids are redacted in the public projection"
+ },
+ "b3": {
+  "r12": "RELEASED by A6-B3DMP-R4-20261201-03",
+  "dmp_r4_sha256": "b57002cb81217e11883debc99f6b5c19228ed03a1872b2816e3260a27c53deb5",
+  "a5": "PASS_SEMANTIC",
+  "exact": 145,
+  "pointer": 220,
+  "ready": 90,
+  "slice": {
+   "units": 90,
+   "verdicts": {
+    "PASS_IN_MEMORY_JOIN": 90
+   },
+   "claim_ceiling": "IN_MEMORY_ONLY; no product file written; no COMMIT"
+  },
+  "product_commits": 0
+ },
  "product_commits": 0,
- "b3": "R-12 HOLD",
  "fin_order": "DENY",
  "closed": [
-  "F02 allowlist 23",
-  "BASE-017 qualifier binding",
-  "BASE-018 identity",
-  "FDA live_submit DENY invariant (executed test)",
-  "F06 pypi metadata 10/18 -> B5 receiver 10/1465"
+  "F02 rights-side allowlist (23 artefacts, 4 FDA tests pinned)",
+  "BASE-018 identity (POS PASS; NEG is HOLD_CONSTRUCTIVE_NEG)",
+  "FDA live_submit DENY invariant (executed test + declared denied_scope)",
+  "F06 pypi metadata bound 10, B5 receiver 10/1,465",
+  "B2 requiredness/route bounded adoption (124 units, A6 signed)",
+  "B3 draft reconcile + DMP_r4 A5 PASS_SEMANTIC (Owner-signed A6)"
  ],
  "still_open": {
+  "E4_BASE_NEG_CONSTRUCTIVE": [
+   "12 E4 PASS_REFUSAL rows (BASE-001..016) use the same delete-then-check-absent pattern; E5 does not re-baseline E4 - flagged for the next E4 revision"
+  ],
+  "F02": [
+   "allowlist extended to 23 artefacts (4 tests pinned); the BASE delete-NEG family is now HOLD_CONSTRUCTIVE_NEG, so F02 is NOT claimed closed at case level"
+  ],
   "F01": [
    "BASE-017: the qualifier binding is CANDIDATE_NOT_RATIFIED and needs Owner ratification",
    "BASE-009: src/backfill_daily.py and check_daily.py absent at the pinned commit",
    "BASE-006: agents/profiles only carries .gitkeep",
-   "BASE-007/008: two YAML files exist in the worktree but are untracked (no commit identity)"
+   "BASE-007: SQS/TWICT_RUNTIME_PACK_MANIFEST.yaml absent at the pinned commit",
+   "BASE-008: SQS_ENGINEERING_BASE_DISPOSITION.yaml and SQS_STACK_MANIFEST.yaml exist in the worktree but are untracked"
   ],
   "F03": [
-   "7 slot artefacts (window handle, radar signal, compiler raw, backtest rule, sim receipt, broker seq) absent",
-   "KG1_NAMESPACE_MODEL.json absent on this host"
+   "6 observation slots (window handle, radar signal, compiler raw, backtest rule, sim receipt, broker seq) absent; 12 cases HOLD",
+   "KG1_NAMESPACE_MODEL.json absent on this host",
+   "broker_live_submit is PASS_DENY_INVARIANT (executed test), not an observation slot"
   ],
   "F04": [
    "5 kernel author rules still not available as an executable oracle"
@@ -53,5 +89,15 @@
    "B8 original AUDIT text and the W0 Reader/R16 principal still unbound"
   ]
  },
- "verdict": "HOLD_CANDIDATE_NOT_RATIFIED"
+ "superseded_in_this_folder": [
+  "A5_MECHANICAL_r2.json",
+  "A5_MECHANICAL_r3.json",
+  "A6_RECEIPT.json",
+  "B2_APPLIED_SUMMARY.json",
+  "DMP_r1.md",
+  "DMP_r2.md",
+  "DMP_r3.md",
+  "E5_ADDENDUM.md"
+ ],
+ "manifest": "MANIFEST.json (MAIN/SUPERSEDED/EVIDENCE/WORKING per file)"
 }
