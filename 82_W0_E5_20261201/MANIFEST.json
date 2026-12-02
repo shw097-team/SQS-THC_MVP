@@ -1,10 +1,10 @@
 {
  "schema": "SST.PH01.W0.E5.Manifest/1",
- "generated_at": "2026-12-02T11:26:33+0800",
+ "generated_at": "2026-12-02T11:29:52+0800",
  "root": "SST_PLP_PH01_W0_B1-MP_E5_20261201",
  "counts": {
+  "WORKING": 21,
   "MAIN": 20,
-  "WORKING": 14,
   "SUPERSEDED": 22,
   "EVIDENCE": 12
  },
@@ -115,19 +115,19 @@
    "path": "30_VERIFY/E5_DELTA.json",
    "status": "MAIN",
    "bytes": 22211,
-   "sha256": "702e7f18f8c5e33c50285162f04b5bd42a3c513457ecbee9f56bc1d3a2fe71c4"
+   "sha256": "11872e0c98b2906816a02af97fe7cac1cd54d0fb465d6bdc18d46a3e1e8fe06a"
   },
   {
    "path": "30_VERIFY/E5_FREEZE.json",
    "status": "MAIN",
-   "bytes": 5586,
-   "sha256": "403df70ab5ad72e7fecee3113b8c3a1fc6586e798e0da6b4b36036485840b62e"
+   "bytes": 5732,
+   "sha256": "59a6250741c16f2245e03367b0803f3937eac311a5f9062828872b9b3f68c35f"
   },
   {
    "path": "30_VERIFY/E5_FREEZE.tsv",
    "status": "MAIN",
-   "bytes": 3230,
-   "sha256": "b759b4137f0d57653fdd033cadb95b59a92da3d4593c5ddc5f3df940e0cca87a"
+   "bytes": 3319,
+   "sha256": "53be1324fabba4a56cc8ca267ef4a5d630bd33ad1bc86c2bfabe178351f0358b"
   },
   {
    "path": "30_VERIFY/verdict_e5_r6.json",
@@ -151,7 +151,7 @@
    "path": "40_OPS/b2_metadata.json",
    "status": "MAIN",
    "bytes": 7046,
-   "sha256": "4cc86e64582e560c9d40ed0ab07de49f892e0f149bee859268beaaef5ed52a91"
+   "sha256": "8cb13cea834884f22caa8f8173308023a1ccf1fc9e35a3f70bbc6ed53a3c57d0"
   },
   {
    "path": "40_OPS/dmp/A5_SEMANTIC_r4.json",
@@ -340,6 +340,24 @@
    "sha256": "f8ad936a6d30201bee3cd58b5fef21d14591650313e58b94f27f84eda5ade1cf"
   },
   {
+   "path": "10_CODE/e5/__pycache__/b1_delta.cpython-314.pyc",
+   "status": "WORKING",
+   "bytes": 10364,
+   "sha256": "659a31149a5f5e007a61e0942bacbe444814eaeae295f31e94aecc1fae631468"
+  },
+  {
+   "path": "10_CODE/e5/__pycache__/b2_meta_e5.cpython-314.pyc",
+   "status": "WORKING",
+   "bytes": 6949,
+   "sha256": "b1d2d5965aadd483fb35ccbf90cde799bf3f3bf8ca7b9ec78f91bbc3d08eeedc"
+  },
+  {
+   "path": "10_CODE/e5/__pycache__/fda_delta.cpython-314.pyc",
+   "status": "WORKING",
+   "bytes": 8710,
+   "sha256": "0e0f59d49d55aae7569d6c2d7508b5999019baaea6ab43680a9d3ab1fc70eba8"
+  },
+  {
    "path": "10_CODE/e5/b1_delta.py",
    "status": "WORKING",
    "bytes": 7400,
@@ -384,8 +402,8 @@
   {
    "path": "10_CODE/e5/e5_run.py",
    "status": "WORKING",
-   "bytes": 9789,
-   "sha256": "557d98a293d65b7cbbc0537b1046ca6c093a0157c2fe9e9322ae9c99886d9947"
+   "bytes": 9859,
+   "sha256": "60d8ff9e8a137ff9acd941693c62bc3ccdfdbd35a23ca3b9efb66240605e4fcd"
   },
   {
    "path": "10_CODE/e5/fda_delta.py",
@@ -406,10 +424,22 @@
    "sha256": "4b2ac6b4b4035aad877f80ac24a37a1c41839e63d66f228c5315c72358a85510"
   },
   {
+   "path": "10_CODE/e5/publish_promote.py",
+   "status": "WORKING",
+   "bytes": 8998,
+   "sha256": "82b100307594195103e6750c484b3012ab8b7998f0a2d7e04f4fa6c83123cef4"
+  },
+  {
    "path": "10_CODE/e5/sign_a6.py",
    "status": "WORKING",
    "bytes": 6468,
    "sha256": "7a2e0267898414be5f34a39b779bf7a7fdf7c19e8780731013397755eb4dd2fd"
+  },
+  {
+   "path": "10_CODE/e5/verify_remote.py",
+   "status": "WORKING",
+   "bytes": 1955,
+   "sha256": "af02112ca56563f83675738b652f762f233faf333f5d696408a356d75fd07518"
   },
   {
    "path": "40_OPS/dmp/b2_hold_census.json",
@@ -418,10 +448,22 @@
    "sha256": "6dd86ad4e2b1ef8c82d8586caa75bed3b9042a903dd7308372a67f88378fb798"
   },
   {
+   "path": "50_PUBLISH/PUBLISH_PROMOTE.json",
+   "status": "WORKING",
+   "bytes": 831,
+   "sha256": "418823de51cf7677f08281fa440dae20a8f25fbce67dc2fbe05ed001a1aebf71"
+  },
+  {
    "path": "50_PUBLISH/PUBLISH_RECORD.json",
    "status": "WORKING",
    "bytes": 265,
    "sha256": "29be15d1c9b51b4d82ebd8120b80037b5bd6ad745728331145f914f8c18bf6d3"
+  },
+  {
+   "path": "MANIFEST_E5.json",
+   "status": "WORKING",
+   "bytes": 12774,
+   "sha256": "58fdd7c232164686af4cbebbd14f573d6352928250305caaf41c07250b9e4bb2"
   }
  ]
 }
