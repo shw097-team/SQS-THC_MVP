@@ -1,0 +1,43 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-e279778521c1",
+  "issued_at": "2026-12-02T20:48:12+0800",
+  "a6_id": "A6-B2DMP-R1-REPIN-20260812-01",
+  "kind": "A6_02_APPLIED_REPIN",
+  "candidates": {
+   "payload": {
+    "path": "30_VERIFY/B2_DMP_R1_APPLIED.json",
+    "sha256": "3f4f8bc93ed36d4a8908e56c6d21bcb103a9c8b79777283977481dade8a9ee49",
+    "bytes": 87073,
+    "note": "payload is written once and never rewritten; adoption facts live only in this detached receipt"
+   },
+   "row_digest_sha256": "7b0082015d7fc13d42a8c80503a21c81d35ddeb1e0107fc83d0a61a792f08841"
+  },
+  "scope": [
+   "A6_02_ROW_DIGEST_REPIN"
+  ],
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "moved_to_pass": 124,
+   "hold": 40,
+   "rows": 164
+  },
+  "limits": [
+   "this re-pin covers the row digest of the applied payload, not a new product effect",
+   "the whole-file pin 6c6b2d47 can never match after signing and is withdrawn as a criterion"
+  ]
+ },
+ "payload_sha256": "66eb83dc758d20839d1c9201e41809b6fe0d9c7e30669a0848667a525cc2759b",
+ "signature_hex": "a3c129966c1bee93df1b5c47449c9a79fb98b50acbe9248ed87a3df833098ff6af11da903f03e2eb9af6e8d946f65e2f2dc5587fd71a9b4ec22d030da87c950f",
+ "window_id": "WIN-e279778521c1",
+ "ops_used": 2,
+ "signed_at": "2026-12-02T20:48:12+0800"
+}

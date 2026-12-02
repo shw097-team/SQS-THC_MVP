@@ -1,7 +1,7 @@
 {
  "wave": "84_W0_B1-MP_E8_20261202",
- "round": 4,
- "files": 39,
+ "round": 5,
+ "files": 42,
  "members": [
   {
    "path": "10_CODE/e8_b3.py",
@@ -79,9 +79,19 @@
    "sha256": "7429b67dc85d57d39b4361cb74b84ddcd6789ecbd5cf8b2d4804aff2179aa0ed"
   },
   {
+   "path": "40_OPS/A6-B2DMP-R1-REPIN-20260812-01.signed.json",
+   "bytes": 1429,
+   "sha256": "bee4548b3789690da9245480d56f17889d5818be61e594c7f99e36fd88e5710e"
+  },
+  {
    "path": "40_OPS/A6-B3COMMIT-V2-20260812-01.signed.json",
    "bytes": 1347,
    "sha256": "1912cf9d05047fdabf6aea372cc85a36ae0177fa3b64345447579ebb2823f785"
+  },
+  {
+   "path": "40_OPS/A6-B4COMMIT-V4-20260812-01.signed.json",
+   "bytes": 1345,
+   "sha256": "4dcf8da49e1a0b6bf1022f06586e52a0d1084ee95f7ca347b8a941033a1627be"
   },
   {
    "path": "40_OPS/A6-B5COMMIT-V5-20260812-01.signed.json",
@@ -145,8 +155,8 @@
   },
   {
    "path": "60_CLOSEOUT/PRODUCTS.json",
-   "bytes": 3547,
-   "sha256": "36db2af3ca2104ca89c43c28b93b20ef10e55e9950249466885440fb1ea528e0"
+   "bytes": 3901,
+   "sha256": "ceb9c5f287de8824a2e271360d8951dfcf719f3c751f9d0f3a6657aafec71b09"
   },
   {
    "path": "60_CLOSEOUT/STATUS_E8.md",
@@ -177,6 +187,11 @@
    "path": "60_CLOSEOUT/candidates/WheelAdmissionPlan.draft.v5.md",
    "bytes": 88864,
    "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
+  },
+  {
+   "path": "products/BrownfieldFitGap.draft.v4.md",
+   "bytes": 45938,
+   "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80"
   },
   {
    "path": "products/FHSConsumerExitEdge.draft.v2.md",
