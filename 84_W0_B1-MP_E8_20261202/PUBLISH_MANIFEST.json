@@ -1,0 +1,111 @@
+{
+ "wave": "84_W0_B1-MP_E8_20261202",
+ "files": 21,
+ "members": [
+  {
+   "path": "10_CODE/e8_commit.py",
+   "bytes": 7171,
+   "sha256": "87d8d5753ddb3a6a943f5eba33f3f766f5c801b4b1def0ebb4c04b3bded65836"
+  },
+  {
+   "path": "10_CODE/e8produce.py",
+   "bytes": 29239,
+   "sha256": "9c569af9d3a7b01e3bb2536dbfafc429e0c66b68db7bbf8f70698233a0f5c68c"
+  },
+  {
+   "path": "10_CODE/repro_defects.py",
+   "bytes": 10501,
+   "sha256": "29a8a89882bfa3ad8e61bbf58ce924aaf4a82d5612e379f25cce7955d6f37439"
+  },
+  {
+   "path": "30_VERIFY/B2_TOOLREADSET_v2.json",
+   "bytes": 2397140,
+   "sha256": "ab625ccde456fb56e3877e50ddd2f72a73c4b758cc3c3c5742fcab2a199934ca"
+  },
+  {
+   "path": "30_VERIFY/B3_PREDICATES_v2.json",
+   "bytes": 39330,
+   "sha256": "aa4c6e278ce1a4b38b6ddd3a61bb6614cc0a27e30e94af131080f0305797127c"
+  },
+  {
+   "path": "30_VERIFY/B8_READBACK_COMMITTED.json",
+   "bytes": 966,
+   "sha256": "4eefd0bc8d2379e3c88c2322cffaf34ef6e4744e91090847a6119915a47398ec"
+  },
+  {
+   "path": "30_VERIFY/B8_READBACK_v2.json",
+   "bytes": 1025,
+   "sha256": "9693e48d05c373e029db5d01b1f6df4048a92d4e9efce6cb44d91eb6b510c427"
+  },
+  {
+   "path": "30_VERIFY/CURRENT_E8.json",
+   "bytes": 2352,
+   "sha256": "fd6a5eeabc579d9bf207a01ed369302aeb88cdf658f8eda9ef1b67a3a5acc99d"
+  },
+  {
+   "path": "30_VERIFY/E8_PRODUCE.json",
+   "bytes": 192236,
+   "sha256": "60f30c12b64fae6e84c8da43ec2147628e982f709a50521266872db8cfbd1e65"
+  },
+  {
+   "path": "30_VERIFY/REPRO_DEFECTS.json",
+   "bytes": 3414,
+   "sha256": "7429b67dc85d57d39b4361cb74b84ddcd6789ecbd5cf8b2d4804aff2179aa0ed"
+  },
+  {
+   "path": "40_OPS/A6-B5COMMIT-V5-20260812-01.signed.json",
+   "bytes": 1351,
+   "sha256": "467f6d647711b65aa43b6e2baf59c6fb9dc5d89136a11ce6bdf822c35f861c81"
+  },
+  {
+   "path": "40_OPS/A6-B6COMMIT-V2-20260812-01.signed.json",
+   "bytes": 1353,
+   "sha256": "98843794361f9324f945589c30f1ac123ec4f7f871cc098e3d9031aeef7d152b"
+  },
+  {
+   "path": "40_OPS/A6-B7COMMIT-V2-20260812-01.signed.json",
+   "bytes": 1331,
+   "sha256": "d3feb4e57ff9d39573aeac374285208a3f8f973a7e6be408c50e9746a9fb4f31"
+  },
+  {
+   "path": "60_CLOSEOUT/PRODUCTS.json",
+   "bytes": 3191,
+   "sha256": "e88c40aabcc07dd59b45a351211c4b75f56931553e87662c260ca0ce3a2228d4"
+  },
+  {
+   "path": "60_CLOSEOUT/STATUS_E8.md",
+   "bytes": 6407,
+   "sha256": "63c67181f231cb802f15959a3aaba642185128d0e203c476e5d36a0a6e651dae"
+  },
+  {
+   "path": "60_CLOSEOUT/candidates/FHSConsumerExitEdge.draft.v2.md",
+   "bytes": 116222,
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6"
+  },
+  {
+   "path": "60_CLOSEOUT/candidates/W0Handoff-TT.draft.v2.md",
+   "bytes": 117227,
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+  },
+  {
+   "path": "60_CLOSEOUT/candidates/WheelAdmissionPlan.draft.v5.md",
+   "bytes": 88864,
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
+  },
+  {
+   "path": "products/FHSConsumerExitEdge.draft.v2.md",
+   "bytes": 116222,
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6"
+  },
+  {
+   "path": "products/W0Handoff-TT.draft.v2.md",
+   "bytes": 117227,
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+  },
+  {
+   "path": "products/WheelAdmissionPlan.draft.v5.md",
+   "bytes": 88864,
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
+  }
+ ]
+}

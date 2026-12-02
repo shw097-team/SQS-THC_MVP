@@ -1,0 +1,42 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-9f602c891b23",
+  "issued_at": "2026-12-02T19:45:37+0800",
+  "a6_id": "A6-B6COMMIT-V2-20260812-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/FHSConsumerExitEdge.draft.v2.md",
+    "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+    "bytes": 116222
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/FHSConsumerExitEdge.draft.v2.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 119
+  },
+  "supersedes": "FHSConsumerExitEdge.draft.md",
+  "version_note": "machine payload complete; predecessors stay LastGood"
+ },
+ "payload_sha256": "a7826f58f60f1766df680efb35f5923fad883d5ea2f7691f552d39c870e354ed",
+ "signature_hex": "a64c650fa9d63e4d39e15c263392f7520747a920b102f76fe320ad182c0c93a14f387713e2026e1ac75d60aec47261109720bee3cfa7cfd70045e9f3f7e99d0d",
+ "window_id": "WIN-9f602c891b23",
+ "ops_used": 2,
+ "signed_at": "2026-12-02T19:45:37+0800"
+}

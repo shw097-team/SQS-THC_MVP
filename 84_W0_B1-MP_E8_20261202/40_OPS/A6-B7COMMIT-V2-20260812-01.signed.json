@@ -1,0 +1,42 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-9f602c891b23",
+  "issued_at": "2026-12-02T19:45:37+0800",
+  "a6_id": "A6-B7COMMIT-V2-20260812-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/W0Handoff-TT.draft.v2.md",
+    "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
+    "bytes": 117227
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/W0Handoff-TT.draft.v2.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 21
+  },
+  "supersedes": "W0Handoff-TT.draft.md",
+  "version_note": "machine payload complete; predecessors stay LastGood"
+ },
+ "payload_sha256": "ab39732c47862f46bb72ca0ffed7ef605f9d7e05d7d395cef90a6345f78b4d36",
+ "signature_hex": "e3bb290b5100d4abc96939c4dc209b4dc1b2a67b9027b9469daf2e40ea75b86dc0ad084828b8bbc3663a3d6be3f4caf6477705eed3f115f0fab2bba1b0235005",
+ "window_id": "WIN-9f602c891b23",
+ "ops_used": 3,
+ "signed_at": "2026-12-02T19:45:37+0800"
+}

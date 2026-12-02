@@ -1,0 +1,39 @@
+{
+ "W0Handoff-TT.draft.v2.md": {
+  "units_in_body": 21,
+  "expected_units": 21,
+  "missing_units": [],
+  "missing_count": 0,
+  "field_mismatches": [],
+  "mismatch_count": 0,
+  "verdict": "PASS",
+  "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+ },
+ "WheelAdmissionPlan.draft.v5.md": {
+  "units": 85,
+  "parse": "OK",
+  "all_detail_objects": true,
+  "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
+ },
+ "FHSConsumerExitEdge.draft.v2.md": {
+  "units": 119,
+  "parse": "OK",
+  "all_detail_objects": true,
+  "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6"
+ },
+ "committed_body_mutation": {
+  "units_in_body": 21,
+  "expected_units": 21,
+  "missing_units": [],
+  "missing_count": 0,
+  "field_mismatches": [
+   {
+    "unit": "B7.U0003",
+    "found": "DELETED",
+    "expected": "KEEP_SEAM"
+   }
+  ],
+  "mismatch_count": 1,
+  "verdict": "FAIL"
+ }
+}

@@ -1,0 +1,1471 @@
+{
+ "schema": "SST.PH01.W0.E8.B3Predicates/2",
+ "a6_scope": "A6-B3DMP-R4-20261201-03 (90 units / 202 cases, counted_in_global=false)",
+ "before": {
+  "shipped_predicates": {
+   "PASS": 202,
+   "FAIL": 0,
+   "HOLD": 0
+  },
+  "note": "reproduced: 6/6 single mutations undetected by the shipped predicates"
+ },
+ "after": {
+  "hardened_predicates": {
+   "HOLD_ORACLE_UNBOUND": 11,
+   "PASS": 191
+  },
+  "per_kind": {
+   "CHILD": {
+    "HOLD_ORACLE_UNBOUND": 11,
+    "PASS": 33
+   },
+   "H1_ROUTE": {
+    "PASS": 22
+   },
+   "CHILD_ROUTE": {
+    "PASS": 136
+   }
+  }
+ },
+ "path_rebinds": 11,
+ "cases": 202,
+ "rows": [
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-01",
+   "unit_id": "B3.U0001",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-01.DELETE_CHILD",
+   "unit_id": "B3.U0001",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-01.DELETE_NEG",
+   "unit_id": "B3.U0001",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-01.FIELD_original_id",
+   "unit_id": "B3.U0001",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-01",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-01",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-02",
+   "unit_id": "B3.U0002",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-02.DELETE_CHILD",
+   "unit_id": "B3.U0002",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-02.DELETE_NEG",
+   "unit_id": "B3.U0002",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-02.FIELD_source_sha256",
+   "unit_id": "B3.U0002",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-02",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-02",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-03",
+   "unit_id": "B3.U0003",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-03.DELETE_CHILD",
+   "unit_id": "B3.U0003",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-03.DELETE_NEG",
+   "unit_id": "B3.U0003",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-03.FIELD_clause_span",
+   "unit_id": "B3.U0003",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-03",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-03",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-04",
+   "unit_id": "B3.U0004",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-04.DELETE_CHILD",
+   "unit_id": "B3.U0004",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-04.DELETE_NEG",
+   "unit_id": "B3.U0004",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-04.FIELD_parent",
+   "unit_id": "B3.U0004",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-04",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-04",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-05",
+   "unit_id": "B3.U0005",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-05.DELETE_CHILD",
+   "unit_id": "B3.U0005",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-05.DELETE_NEG",
+   "unit_id": "B3.U0005",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-05.FIELD_child",
+   "unit_id": "B3.U0005",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-05",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-05",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-06",
+   "unit_id": "B3.U0006",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-06.DELETE_CHILD",
+   "unit_id": "B3.U0006",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-06.DELETE_NEG",
+   "unit_id": "B3.U0006",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-06.FIELD_polarity",
+   "unit_id": "B3.U0006",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-06",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-06",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-07",
+   "unit_id": "B3.U0007",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-07.DELETE_CHILD",
+   "unit_id": "B3.U0007",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-07.DELETE_NEG",
+   "unit_id": "B3.U0007",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-07.FIELD_requiredness",
+   "unit_id": "B3.U0007",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-07",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-07",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-08",
+   "unit_id": "B3.U0008",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-08.DELETE_CHILD",
+   "unit_id": "B3.U0008",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-08.DELETE_NEG",
+   "unit_id": "B3.U0008",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-08.FIELD_owner",
+   "unit_id": "B3.U0008",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-08",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-08",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-09",
+   "unit_id": "B3.U0009",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-09.DELETE_CHILD",
+   "unit_id": "B3.U0009",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-09.DELETE_NEG",
+   "unit_id": "B3.U0009",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-09.FIELD_oracle",
+   "unit_id": "B3.U0009",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-09",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-09",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-10",
+   "unit_id": "B3.U0010",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-10.DELETE_CHILD",
+   "unit_id": "B3.U0010",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-10.DELETE_NEG",
+   "unit_id": "B3.U0010",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-10.FIELD_case",
+   "unit_id": "B3.U0010",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-10",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-01::AUTHOR-SPLIT-10",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-02",
+   "unit_id": "B3.U0011",
+   "expected": "NONE_IF_VALID",
+   "actual": "ORACLE_UNBOUND",
+   "verdict": "HOLD_ORACLE_UNBOUND",
+   "source_resolution": "PATH_REBOUND_BY_SHA",
+   "source_path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\PHASE 01-04\\藍圖\\實質正文\\SST_PLP_PH01_藍圖_2026-11-23_r2.md"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-02.DELETE_CHILD",
+   "unit_id": "B3.U0011",
+   "expected": "AUTHOR:TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-02.DELETE_NEG",
+   "unit_id": "B3.U0011",
+   "expected": "AUTHOR:NEG_MISSING",
+   "actual": "AUTHOR:NEG_MISSING",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-02.FIELD_draft",
+   "unit_id": "B3.U0011",
+   "expected": "AUTHOR:CHILD_RULE_HOLD:REQ-12::AUTHOR-SPLIT-02",
+   "actual": "AUTHOR:CHILD_RULE_HOLD:REQ-12::AUTHOR-SPLIT-02",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.PLP-00",
+   "unit_id": "B3.U0104",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.PLP-00",
+   "unit_id": "B3.U0104",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.PLP-01",
+   "unit_id": "B3.U0105",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.PLP-01",
+   "unit_id": "B3.U0105",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.PLP-05",
+   "unit_id": "B3.U0109",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.PLP-05",
+   "unit_id": "B3.U0109",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.PLP-06",
+   "unit_id": "B3.U0110",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.PLP-06",
+   "unit_id": "B3.U0110",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.PLP-07",
+   "unit_id": "B3.U0111",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.PLP-07",
+   "unit_id": "B3.U0111",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.CH-00",
+   "unit_id": "B3.U0123",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.CH-00",
+   "unit_id": "B3.U0123",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.CH-01",
+   "unit_id": "B3.U0124",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.CH-01",
+   "unit_id": "B3.U0124",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.CH-02",
+   "unit_id": "B3.U0125",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.CH-02",
+   "unit_id": "B3.U0125",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.CH-03",
+   "unit_id": "B3.U0126",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.CH-03",
+   "unit_id": "B3.U0126",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.CH-04",
+   "unit_id": "B3.U0127",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.CH-04",
+   "unit_id": "B3.U0127",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.CH-05",
+   "unit_id": "B3.U0128",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.CH-05",
+   "unit_id": "B3.U0128",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0185",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0185",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0186",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0186",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0187",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0187",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0188",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0188",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0189",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0189",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0190",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0190",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-07__GLOBAL_ROUTE",
+   "unit_id": "B3.U0191",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-07__GLOBAL_ROUTE",
+   "unit_id": "B3.U0191",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-08__GLOBAL_ROUTE",
+   "unit_id": "B3.U0192",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-08__GLOBAL_ROUTE",
+   "unit_id": "B3.U0192",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-09__GLOBAL_ROUTE",
+   "unit_id": "B3.U0193",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-09__GLOBAL_ROUTE",
+   "unit_id": "B3.U0193",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-01__AUTHOR-SPLIT-10__GLOBAL_ROUTE",
+   "unit_id": "B3.U0194",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-01__AUTHOR-SPLIT-10__GLOBAL_ROUTE",
+   "unit_id": "B3.U0194",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-02__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0195",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-02__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0195",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-02__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0196",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-02__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0196",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-02__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0197",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-02__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0197",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-02__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0198",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-02__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0198",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-03__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0199",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-03__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0199",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-03__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0200",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-03__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0200",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0201",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0201",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0202",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0202",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0203",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0203",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0204",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0204",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0205",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0205",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0206",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0206",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-07__GLOBAL_ROUTE",
+   "unit_id": "B3.U0207",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-07__GLOBAL_ROUTE",
+   "unit_id": "B3.U0207",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-08__GLOBAL_ROUTE",
+   "unit_id": "B3.U0208",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-08__GLOBAL_ROUTE",
+   "unit_id": "B3.U0208",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-09__GLOBAL_ROUTE",
+   "unit_id": "B3.U0209",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-09__GLOBAL_ROUTE",
+   "unit_id": "B3.U0209",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-04__AUTHOR-SPLIT-10__GLOBAL_ROUTE",
+   "unit_id": "B3.U0210",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-04__AUTHOR-SPLIT-10__GLOBAL_ROUTE",
+   "unit_id": "B3.U0210",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-05__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0211",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-05__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0211",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-05__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0212",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-05__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0212",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-05__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0213",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-05__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0213",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-06__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0214",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-06__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0214",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-06__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0215",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-06__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0215",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-06__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0216",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-06__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0216",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-06__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0217",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-06__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0217",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-06__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0218",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-06__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0218",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-06__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0219",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-06__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0219",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-10__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0232",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-10__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0232",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-10__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0233",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-10__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0233",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-10__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0234",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-10__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0234",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-10__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0235",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-10__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0235",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-10__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0236",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-10__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0236",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-10__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0237",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-10__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0237",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-11__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0238",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-11__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0238",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-11__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0239",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-11__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0239",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-11__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0240",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-11__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0240",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-11__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0241",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-11__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0241",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-11__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0242",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-11__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0242",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0243",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0243",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0244",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0244",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0245",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0245",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0246",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0246",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0247",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0247",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0248",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-06__GLOBAL_ROUTE",
+   "unit_id": "B3.U0248",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-12__AUTHOR-SPLIT-07__GLOBAL_ROUTE",
+   "unit_id": "B3.U0249",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-12__AUTHOR-SPLIT-07__GLOBAL_ROUTE",
+   "unit_id": "B3.U0249",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-14__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0256",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-14__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0256",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-14__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0257",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-14__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0257",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-14__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0258",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-14__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0258",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-14__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0259",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-14__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0259",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-15__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0260",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-15__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0260",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-15__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0261",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-15__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0261",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-15__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0262",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-15__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0262",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-16__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0263",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-16__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0263",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-16__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0264",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-16__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0264",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-16__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0265",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-16__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0265",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-16__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0266",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-16__AUTHOR-SPLIT-04__GLOBAL_ROUTE",
+   "unit_id": "B3.U0266",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-16__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0267",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-16__AUTHOR-SPLIT-05__GLOBAL_ROUTE",
+   "unit_id": "B3.U0267",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-18__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0272",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-18__AUTHOR-SPLIT-01__GLOBAL_ROUTE",
+   "unit_id": "B3.U0272",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-18__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0273",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-18__AUTHOR-SPLIT-02__GLOBAL_ROUTE",
+   "unit_id": "B3.U0273",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.POS.REQ-18__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0274",
+   "expected": "NONE_IF_VALID",
+   "actual": "NONE",
+   "verdict": "PASS"
+  },
+  {
+   "case_id": "B3.NEG.REQ-18__AUTHOR-SPLIT-03__GLOBAL_ROUTE",
+   "unit_id": "B3.U0274",
+   "expected": "TRACE_ORPHAN",
+   "actual": "AUTHOR:TRACE_ORPHAN",
+   "verdict": "PASS"
+  }
+ ],
+ "claim": "re-grade only; ORACLE_UNBOUND/SOURCE_UNBOUND are typed HOLD, not acceptance"
+}

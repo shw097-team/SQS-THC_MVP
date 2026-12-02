@@ -1,0 +1,150 @@
+{
+ "schema": "SST.PH01.W0.E8.Repro/1",
+ "at": "2026-12-02T19:39:09+08:00",
+ "subject": "independent reproduction of named R83 defects (shipped code + shipped artefacts)",
+ "claim": "reproduction only; no product effect, no COMMIT, no acceptance",
+ "B2": {
+  "entries": 1465,
+  "unique_tool_key": 1447,
+  "duplicate_groups": 18,
+  "rows_lost_if_keyed_by_tool_key": 18,
+  "requiredness_empty": 54,
+  "requiredness_missing_reason_kept": 0,
+  "counts_block_claims": {
+   "requiredness": 54
+  },
+  "cells_truncated_at_120": 433,
+  "verdict": "FAIL_KEY_COLLISION/FAIL_MISSING_DROPPED"
+ },
+ "B3": {
+  "cases": [
+   {
+    "field": "source_sha256",
+    "mutation": "sha256 := 64 hex of zeros (not the source bytes)",
+    "shipped_verdict": true,
+    "expected_verdict": false,
+    "discriminates": false
+   },
+   {
+    "field": "owner",
+    "mutation": "owner := 'B3.FAKE'",
+    "shipped_verdict": true,
+    "expected_verdict": false,
+    "discriminates": false
+   },
+   {
+    "field": "oracle",
+    "mutation": "oracle := 'x'",
+    "shipped_verdict": true,
+    "expected_verdict": false,
+    "discriminates": false
+   },
+   {
+    "field": "case",
+    "mutation": "case_ids := 4 unrelated ids",
+    "shipped_verdict": true,
+    "expected_verdict": false,
+    "discriminates": false
+   },
+   {
+    "field": "clause_span",
+    "mutation": "span := any other L-range literal",
+    "shipped_verdict": true,
+    "expected_verdict": false,
+    "discriminates": false
+   },
+   {
+    "field": "join",
+    "mutation": "base appears in an unrelated span",
+    "shipped_verdict": true,
+    "expected_verdict": false,
+    "discriminates": false
+   }
+  ],
+  "undetected_mutations": 6,
+  "total": 6,
+  "verdict": "FAIL_NO_DISCRIMINATION"
+ },
+ "B5": {
+  "file": "WheelAdmissionPlan.draft.v4.md",
+  "rows": 85,
+  "json_ok": 0,
+  "max_len": 140,
+  "rows_at_140": 5,
+  "top_errors": [
+   [
+    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    80
+   ],
+   [
+    "JSONDecodeError: Unterminated string starting at: line 1 column 133 (char 132",
+    3
+   ],
+   [
+    "JSONDecodeError: Unterminated string starting at: line 1 column 124 (char 123",
+    1
+   ]
+  ],
+  "verdict": "FAIL_CONSUMABLE"
+ },
+ "B8": {
+  "mutations_applied": 7,
+  "shipped_harness_on_clean": {
+   "b8": {
+    "verdict": "PASS",
+    "controls": {
+     "source_authority": "PASS",
+     "control_schema": "PASS"
+    },
+    "audit": "16 HOLD_ORIGINAL_AUDIT_ABSENT"
+   },
+   "exit": 0,
+   "b7_reads_b6": true
+  },
+  "shipped_harness_on_mutated": {
+   "b8": {
+    "verdict": "PASS",
+    "controls": {
+     "source_authority": "PASS",
+     "control_schema": "PASS"
+    },
+    "audit": "16 HOLD_ORIGINAL_AUDIT_ABSENT"
+   },
+   "exit": 0,
+   "b7_reads_b6": true
+  },
+  "independent_reader_clean": {
+   "mismatches": 0,
+   "sample": [],
+   "verdict": "PASS"
+  },
+  "independent_reader_mutated": {
+   "mismatches": 7,
+   "sample": [
+    {
+     "unit": "B7.U0001",
+     "found": "HACKED_WRONG",
+     "expected": "KEEP"
+    },
+    {
+     "unit": "B7.U0008",
+     "found": "DELETED",
+     "expected": "KEEP_READONLY"
+    },
+    {
+     "unit": "B7.U0009",
+     "found": "DELETED",
+     "expected": "KEEP_READONLY"
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  "verdict": "FAIL_BODY_MUTATION_UNDETECTED"
+ },
+ "summary": {
+  "B2": "FAIL_KEY_COLLISION/FAIL_MISSING_DROPPED",
+  "B3": "FAIL_NO_DISCRIMINATION",
+  "B5": "FAIL_CONSUMABLE",
+  "B8": "FAIL_BODY_MUTATION_UNDETECTED"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": "SST.PH01.W0.E8.Current/1",
+ "wave": "SST_PLP_PH01_W0_B1-MP_E8_20261202",
+ "status": "W0_PARTIAL",
+ "at": "2026-12-02",
+ "products_current": {
+  "WheelAdmissionPlan.draft.v5.md": {
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+   "bytes": 88864
+  },
+  "FHSConsumerExitEdge.draft.v2.md": {
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "bytes": 116222
+  },
+  "W0Handoff-TT.draft.v2.md": {
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
+   "bytes": 117227
+  }
+ },
+ "evidence": {
+  "REPRO_DEFECTS.json": {
+   "sha256": "7429b67dc85d57d39b4361cb74b84ddcd6789ecbd5cf8b2d4804aff2179aa0ed",
+   "bytes": 3414
+  },
+  "E8_PRODUCE.json": {
+   "sha256": "60f30c12b64fae6e84c8da43ec2147628e982f709a50521266872db8cfbd1e65",
+   "bytes": 192236
+  },
+  "B2_TOOLREADSET_v2.json": {
+   "sha256": "ab625ccde456fb56e3877e50ddd2f72a73c4b758cc3c3c5742fcab2a199934ca",
+   "bytes": 2397140
+  },
+  "B3_PREDICATES_v2.json": {
+   "sha256": "aa4c6e278ce1a4b38b6ddd3a61bb6614cc0a27e30e94af131080f0305797127c",
+   "bytes": 39330
+  },
+  "B8_READBACK_v2.json": {
+   "sha256": "9693e48d05c373e029db5d01b1f6df4048a92d4e9efce6cb44d91eb6b510c427",
+   "bytes": 1025
+  },
+  "B8_READBACK_COMMITTED.json": {
+   "sha256": "4eefd0bc8d2379e3c88c2322cffaf34ef6e4744e91090847a6119915a47398ec",
+   "bytes": 966
+  }
+ },
+ "a6": {
+  "A6-B5COMMIT-V5-20260812-01.signed.json": {
+   "sha256": "467f6d647711b65aa43b6e2baf59c6fb9dc5d89136a11ce6bdf822c35f861c81",
+   "bytes": 1351
+  },
+  "A6-B6COMMIT-V2-20260812-01.signed.json": {
+   "sha256": "98843794361f9324f945589c30f1ac123ec4f7f871cc098e3d9031aeef7d152b",
+   "bytes": 1353
+  },
+  "A6-B7COMMIT-V2-20260812-01.signed.json": {
+   "sha256": "d3feb4e57ff9d39573aeac374285208a3f8f973a7e6be408c50e9746a9fb4f31",
+   "bytes": 1331
+  }
+ },
+ "global_tally": {
+  "total": 4447,
+  "pass": 3059,
+  "hold": 1388,
+  "fail": 0,
+  "note": "unchanged: this wave did not re-grade the 4,447 cases; B3 202-case slice is counted_in_global=false"
+ },
+ "b3_slice": {
+  "cases": 202,
+  "pass": 191,
+  "hold_oracle_unbound": 11,
+  "fail": 0,
+  "a6": "A6-B3DMP-R4-20261201-03"
+ },
+ "w0_seven": "NOT_ALL_MET",
+ "w1": "NOT_ADMITTED",
+ "fin_order": "DENY",
+ "claim": "E8 wave: 3 product COMMITs + reproduced-and-repaired defects; no R16, no W0 COMPLETE, no W1"
+}

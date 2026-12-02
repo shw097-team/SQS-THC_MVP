@@ -1,0 +1,96 @@
+{
+ "schema": "SST.PH01.W0.PRODUCTS/1",
+ "wave": "83_W0_B1-MP_MIN_CLOSEOUT_20261202",
+ "current": [
+  {
+   "name": "SourceChildLedger.draft.md",
+   "sha256": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3",
+   "status": "CURRENT"
+  },
+  {
+   "name": "BrownfieldFitGap.draft.v3.md",
+   "sha256": "87a81b9b06f979d48c98383a676b6c9d8c64f38e6bc3558e9a07a09f9ba8bc05",
+   "status": "CURRENT"
+  },
+  {
+   "name": "WheelAdmissionPlan.draft.v5.md",
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+   "status": "CURRENT",
+   "a6": "A6-B5COMMIT-V5-20260812-01",
+   "supersedes": "WheelAdmissionPlan.draft.v4.md"
+  },
+  {
+   "name": "FHSConsumerExitEdge.draft.v2.md",
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "status": "CURRENT",
+   "a6": "A6-B6COMMIT-V2-20260812-01",
+   "supersedes": "FHSConsumerExitEdge.draft.md"
+  },
+  {
+   "name": "W0Handoff-TT.draft.v2.md",
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
+   "status": "CURRENT",
+   "a6": "A6-B7COMMIT-V2-20260812-01",
+   "supersedes": "W0Handoff-TT.draft.md"
+  }
+ ],
+ "last_good": [
+  {
+   "name": "BrownfieldFitGap.draft.md",
+   "sha256": "702b4e40a29247a1e963e5f9ce69d607f1ef7dab3cd7cfe73b3e814051d3d513",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.md"
+  },
+  {
+   "name": "BrownfieldFitGap.draft.v2.md",
+   "sha256": "63935d386c7e0d7b5488babc0f0072902f4131a51e029cafa002c53652d80687",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.v2.md"
+  },
+  {
+   "name": "WheelAdmissionPlan.draft.md",
+   "sha256": "f748cda28b642bba0ca5830d71415c08c434eb7e4dab19006c0657219b01bab0",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.md"
+  },
+  {
+   "name": "WheelAdmissionPlan.draft.v2.md",
+   "sha256": "14d8975558afed9e6e3576b52da4ac305bd716e5de8348e376678d1765765842",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v2.md"
+  },
+  {
+   "name": "WheelAdmissionPlan.draft.v3.md",
+   "sha256": "aa3b11356f3b5bec7f963ec0429f2a7de5bcad335289f697c2d9a1d4fcb5516b",
+   "status": "LAST_GOOD",
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v3.md"
+  }
+ ],
+ "policy": "products/ holds only current; superseded versions move to 90_SUPERSEDED/products/",
+ "history": [
+  {
+   "at": "2026-12-02T19:45:37+0800",
+   "wave": "E8_20261202",
+   "action": "CURRENT_POINTER",
+   "name": "WheelAdmissionPlan.draft.v5.md",
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+   "a6": "A6-B5COMMIT-V5-20260812-01"
+  },
+  {
+   "at": "2026-12-02T19:45:37+0800",
+   "wave": "E8_20261202",
+   "action": "CURRENT_POINTER",
+   "name": "FHSConsumerExitEdge.draft.v2.md",
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6",
+   "a6": "A6-B6COMMIT-V2-20260812-01"
+  },
+  {
+   "at": "2026-12-02T19:45:37+0800",
+   "wave": "E8_20261202",
+   "action": "CURRENT_POINTER",
+   "name": "W0Handoff-TT.draft.v2.md",
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008",
+   "a6": "A6-B7COMMIT-V2-20260812-01"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-9f602c891b23",
+  "issued_at": "2026-12-02T19:45:37+0800",
+  "a6_id": "A6-B5COMMIT-V5-20260812-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/WheelAdmissionPlan.draft.v5.md",
+    "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a",
+    "bytes": 88864
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/WheelAdmissionPlan.draft.v5.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 85
+  },
+  "supersedes": "WheelAdmissionPlan.draft.v4.md",
+  "version_note": "machine payload complete; predecessors stay LastGood"
+ },
+ "payload_sha256": "43be97fb723616552aa26c08eae9896a794d8ea6114d48a3dab27a49c45475a7",
+ "signature_hex": "66460d9fe8ce1d48447b0e175ed57f889ac401965bfcf49d3d944f3c7a720dbe53d011323e3a17249bdc6bbc17b13727f975d9d93494286061ba84d23a711109",
+ "window_id": "WIN-9f602c891b23",
+ "ops_used": 1,
+ "signed_at": "2026-12-02T19:45:37+0800"
+}

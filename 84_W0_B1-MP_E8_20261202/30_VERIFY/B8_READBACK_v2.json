@@ -1,0 +1,54 @@
+{
+ "schema": "SST.PH01.W0.E8.B8Readback/2",
+ "reader": "parses the persisted machine payload; Expected derives from the original B7 units",
+ "clean": {
+  "b7": {
+   "units_in_body": 21,
+   "expected_units": 21,
+   "missing_units": [],
+   "missing_count": 0,
+   "field_mismatches": [],
+   "mismatch_count": 0,
+   "verdict": "PASS"
+  }
+ },
+ "mutated": {
+  "b7": {
+   "units_in_body": 21,
+   "expected_units": 21,
+   "missing_units": [],
+   "missing_count": 0,
+   "field_mismatches": [
+    {
+     "unit": "B7.U0001",
+     "found": "HACKED_WRONG",
+     "expected": "KEEP"
+    }
+   ],
+   "mismatch_count": 1,
+   "verdict": "FAIL"
+  }
+ },
+ "structural": {
+  "B5": {
+   "units": 85,
+   "declared": 85,
+   "has_detail": true,
+   "parse": "OK"
+  },
+  "B6": {
+   "units": 119,
+   "declared": 119,
+   "detail_full": true,
+   "parse": "OK"
+  },
+  "B7": {
+   "units": 21,
+   "hold_entries": 385,
+   "aggregate_only": false
+  }
+ },
+ "control_literal_pass_count": 0,
+ "verdict": "PASS",
+ "claim": "reader evidence only; not an acceptance"
+}
