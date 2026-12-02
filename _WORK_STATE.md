@@ -1,3 +1,17 @@
+# _WORK_STATE｜SST_PLP_PH01 W0（2026-12-02 更新）
+
+## 0｜最新波次 83（主用狀態）
+
+| 批 | 狀態 | 受檢對象 | 交付 |
+|---|---|---|---|
+| W0 B1-MP 收斂 | **`W0_PARTIAL`**（3059 PASS／1388 HOLD／0 FAIL） | 五個產品 COMMIT：B3 `4f51b7d2…`、B4 v3 `87a81b9b…`、B5 v4 `6fe5989e…`、B6 `c92eba4d…`、B7 `014ee5ba…` | `83_W0_B1-MP_MIN_CLOSEOUT_20261202` |
+| W1 | `NOT_ADMITTED` | —（W0 未接受，不得提前） | — |
+
+- 全鏈讀回：`83_…/30_VERIFY/E2E_FULL.json`（B7 讀 B6、B8 讀 B7，B8 PASS）。
+- 主用產品只放 `products/`；被取代版本在 `products/_superseded/`；證據在 `30_VERIFY/`；具權收據在 `40_OPS/`。
+- 未閉合：R16 獨立 Reader、B8 16 AUDIT 原文、B6 117 條物理鏈、W1 准入。
+- 82 波 `PASS 3061／HOLD 1386` 已被本波 3059／1388 取代（兩列 Q1 原 raw 截斷，非產品缺陷）。
+
 # _WORK_STATE｜SST_PLP_PH01 W0（2026-11-28 +08:00）
 
 > 本檔是**主用狀態指標**。任何「已接受」的對象都必須在此指向其固定 commit 與受檢 manifest；

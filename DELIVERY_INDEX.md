@@ -13,6 +13,7 @@
 | `80_W0_B1-MP_20261130/` | B1-MP 文件採納（r2 CODEX FINAL） | `DOCUMENT_ADOPTED_BOUNDED`（非產品 Grant） | `CURRENT.json` |
 | `81_W0_E4_20261201/` | E4 全量實跑與分離核 | `W0_PARTIAL`；`ACCEPT_NON_INFLATION`；產品 COMMIT 0 | `CURRENT.json`；freeze `2c96874c…` |
 | `82_W0_E5_20261201/` | E5 定向解阻、B2 受界採納、B3 施工授權與首切片 | `W0_PARTIAL`；`ACCEPT_NON_INFLATION`；PASS 3061／HOLD 1386；產品 COMMIT 0 | `CURRENT.json`；freeze `b759b413…`；`MANIFEST.json` |
+| `83_W0_B1-MP_MIN_CLOSEOUT_20261202/` | 最小收斂結案：B3/B4/B5/B6/B7 五個產品 COMMIT、全鏈讀回 | `W0_PARTIAL`；PASS 3059／HOLD 1388／FAIL 0；產品 COMMIT **5**；B8 PASS；W1 `NOT_ADMITTED` | `CURRENT.json`；`products/PRODUCTS.json`；`SESSION_HANDOVER.md` |
 ## 讀取規則
 
 1. 先讀該子樹 `CURRENT.json`：`status`、`status_basis`（判定原文路徑）、`active_chain`。

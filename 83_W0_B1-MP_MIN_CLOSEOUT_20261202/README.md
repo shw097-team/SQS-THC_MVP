@@ -8,9 +8,11 @@ Status: `W0_PARTIAL` (3059 PASS / 1388 HOLD / 0 FAIL); W1 `NOT_ADMITTED`.
 
 ## Layout
 
-- `products/` — five current product drafts (+ LastGood versions)
+- `products/` — five current products (`PRODUCTS.json`); superseded in `products/_superseded/`
 - `10_CODE/` — generators, performers, E2E harness
 - `30_VERIFY/` — ledgers, readbacks, CURRENT
 - `40_OPS/` — signed A6 grants and receipts
 - `60_CLOSEOUT/` — CLOSEOUT / HANDOFF / T1 decision
 - `SHA256SUMS` — per-file hashes
+
+- `SESSION_HANDOVER.md` — resume instructions for the next session
