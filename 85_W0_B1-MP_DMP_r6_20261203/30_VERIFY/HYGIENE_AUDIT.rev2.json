@@ -1,0 +1,132 @@
+{
+ "schema": "SST.PH01.W0.HYGIENE_AUDIT/1",
+ "claim": "engineering hygiene audit of this session's artefacts; placement and lifecycle only, no acceptance",
+ "at": "2026-12-03T01:00:00+08:00",
+ "window_id": "WIN-098188a241a2",
+ "promotion": {
+  "question": "did every passed item leave the candidate layer?",
+  "committed_products": [
+   {
+    "bid": "B5",
+    "current": "WheelAdmissionPlan.draft.v6.md",
+    "a6": "A6-B5COMMIT-V6-20261203-01"
+   },
+   {
+    "bid": "B6",
+    "current": "FHSConsumerExitEdge.draft.v3.md",
+    "a6": "A6-B6COMMIT-V3-20261203-01"
+   },
+   {
+    "bid": "B7",
+    "current": "W0Handoff-TT.draft.v5.md",
+    "a6": "A6-B7COMMIT-V5-20261203-01"
+   }
+  ],
+  "still_in_candidate_layer": "none — the four files under 60_CLOSEOUT/candidates/ are the A6-pinned preimages and must stay there; each is byte-identical to a committed product",
+  "verdict": "PROMOTED"
+ },
+ "a6_preimage": {
+  "all_present": true,
+  "all_sha_match": true,
+  "count": 4
+ },
+ "manifest_vs_directory": {
+  "local": {
+   "current": 5,
+   "all_present": true,
+   "all_sha_match": true,
+   "rows": [
+    {
+     "name": "SourceChildLedger.draft.v2.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "BrownfieldFitGap.draft.v4.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "WheelAdmissionPlan.draft.v6.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "FHSConsumerExitEdge.draft.v3.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "W0Handoff-TT.draft.v5.md",
+     "present": true,
+     "sha_match": true
+    }
+   ],
+   "products_dir_count": 5
+  },
+  "published": {
+   "current": 5,
+   "all_present": true,
+   "all_sha_match": true,
+   "rows": [
+    {
+     "name": "SourceChildLedger.draft.v2.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "BrownfieldFitGap.draft.v4.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "WheelAdmissionPlan.draft.v6.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "FHSConsumerExitEdge.draft.v3.md",
+     "present": true,
+     "sha_match": true
+    },
+    {
+     "name": "W0Handoff-TT.draft.v5.md",
+     "present": true,
+     "sha_match": true
+    }
+   ],
+   "products_dir_count": 5
+  },
+  "finding": "before this pass the published 85 wave declared 5 CURRENT but its products/ held 3; B3 v2 and B4 v4 were copied in, so manifest and directory now agree 5/5"
+ },
+ "quarantine": {
+  "moved_to": "90_SUPERSEDED/30_VERIFY",
+  "count": 10,
+  "rule": "highest reproducible rev stays live; superseded revisions are kept (never deleted) because they record the checker's own evolution and its former mistakes",
+  "additionally": "SELFTEST_B7_V3.json (first run, 12/13, arm A02 failed on the refs key-case hole)"
+ },
+ "deleted": {
+  "paths": [
+   "90_STAGE (5 duplicate product copies, pure scratch)",
+   "10_CODE/__pycache__ (3 build artefacts)"
+  ],
+  "rule": "only pure duplicates and build output are deleted; every evidence artefact is retained"
+ },
+ "wrongly_in_discard_layer": "none found",
+ "wrongly_in_candidate_layer": "none found",
+ "verdict": "HYGIENE_OK",
+ "supersedes": "HYGIENE_AUDIT.json",
+ "supersede_reason": "quarantine count corrected 9 -> 10: SELFTEST_B7_V3.json (the first 12/13 run, failed arm A02) was still in the live layer; also records that seven already-superseded receipts were removed from the published live layer, where the first publish had carried them.",
+ "published_layer_cleanup": {
+  "removed_from_published_live": [
+   "A5_STRUCT_CANDIDATES.json",
+   "B7_EXACT_SET.json",
+   "B7_EXACT_SET_CAND.json",
+   "B7_EXACT_SET_CAND2.json",
+   "B7_EXACT_SET_V2_POST.json",
+   "SELFTEST_B7.json",
+   "SELFTEST_B7.rev2.json"
+  ],
+  "reason": "the round-1 publish predated the quarantine, so the published live layer still carried superseded receipts"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema": "SST.PH01.W0.PUBLISH_RECEIPT/1",
+ "claim": "publication record only; not an acceptance",
+ "at": "2026-12-03T01:02:00+08:00",
+ "window_id": "WIN-098188a241a2",
+ "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+ "branch": "main",
+ "push": {
+  "from_commit": "547010c95d50200926b31b494b6fe22513a6e9ba",
+  "to_commit": "3f0571340f77e96e2775a984d0756a00403a8ed7",
+  "fast_forward": true,
+  "force": false,
+  "files_changed": 17,
+  "purpose": "make the published wave tree self-contained (5/5 products), quarantine superseded verify receipts, ship hygiene audit + closeout + handoff"
+ },
+ "remote_readback": {
+  "method": "GitHub contents API anonymous at the pushed commit, base64-decoded and re-hashed",
+  "verified": [
+   "products/SourceChildLedger.draft.v2.md 565274 B OK",
+   "products/BrownfieldFitGap.draft.v4.md 45938 B OK",
+   "60_CLOSEOUT/HANDOFF_DMP_r6.md 7812 B OK",
+   "30_VERIFY/HYGIENE_AUDIT.json 3070 B OK",
+   "30_VERIFY/90_SUPERSEDED/STATUS_SUPERSEDED.md 441 B OK"
+  ],
+  "published_products_count": 5,
+  "manifest_vs_directory": "5 declared CURRENT / 5 present / 5 sha256 match"
+ },
+ "not_published": [
+  "K 私有規格",
+  "window.token、owner key、PAT 副本",
+  "受限原始來源與金融資料"
+ ],
+ "receipt_self_reference": "this receipt is local-only and rides the NEXT increment; it cannot live in the commit it describes"
+}
