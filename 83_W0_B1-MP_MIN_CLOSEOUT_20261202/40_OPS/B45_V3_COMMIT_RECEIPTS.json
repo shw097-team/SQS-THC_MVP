@@ -1,0 +1,18 @@
+[
+ {
+  "name": "BrownfieldFitGap.draft.v3.md",
+  "a6": "A6-B4COMMIT-V3-20261202-01",
+  "sha256": "87a81b9b06f979d48c98383a676b6c9d8c64f38e6bc3558e9a07a09f9ba8bc05",
+  "bytes": 7935,
+  "readback": true,
+  "ops_used": 1
+ },
+ {
+  "name": "WheelAdmissionPlan.draft.v3.md",
+  "a6": "A6-B5COMMIT-V3-20261202-01",
+  "sha256": "aa3b11356f3b5bec7f963ec0429f2a7de5bcad335289f697c2d9a1d4fcb5516b",
+  "bytes": 10872,
+  "readback": true,
+  "ops_used": 2
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "b6": {
+  "product_digest": "c6aef78a9ed173e0c42dcf7fb3c419d6dd09d455f333e4f1759176e35249bc13",
+  "recomputed": "c6aef78a9ed173e0c42dcf7fb3c419d6dd09d455f333e4f1759176e35249bc13",
+  "match": true,
+  "units": 119
+ },
+ "b7": {
+  "product_digest": "6ad347e5e3316cc583789ff2ef5cfbedf0b2c281a64c374ceec205c93fcb4cf1",
+  "recomputed": "6ad347e5e3316cc583789ff2ef5cfbedf0b2c281a64c374ceec205c93fcb4cf1",
+  "match": true,
+  "units": 21
+ },
+ "b8": {
+  "verdict": "PASS",
+  "controls": {
+   "source_authority": "PASS",
+   "control_schema": "PASS"
+  },
+  "audit": "16 HOLD_ORIGINAL_AUDIT_ABSENT"
+ },
+ "consumers": {
+  "B7_reads_B6": true,
+  "B8_reads_B7": true
+ }
+}

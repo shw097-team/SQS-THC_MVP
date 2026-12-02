@@ -1,0 +1,49 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-6405e56ea5be",
+  "issued_at": "2026-12-02T14:42:13+0800",
+  "a6_id": "A6-B6COMMIT-20261202-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT\\candidates\\FHSConsumerExitEdge.draft.md",
+    "sha256": "c92eba4d23a534b7816be1c1a657fd1ab61f8ecf51f9ecb7bcf6f8fa968c9ed8"
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/FHSConsumerExitEdge.draft.md"
+  ],
+  "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 119,
+   "DEFER_FUTURE_EFFECT": 7,
+   "KEEP": 1,
+   "DEFER": 1,
+   "HOLD": 13,
+   "EXIT_PLANNED": 2,
+   "DESIGN_ROUTE_ONLY": 18,
+   "PORT_DESIGN_ONLY": 8,
+   "FIELD_IDENTITY_KEPT": 63,
+   "COMPAT_PLANNED": 6
+  },
+  "version_note": "full allowed set; plan/draft, no OFF/parity claim"
+ },
+ "payload_sha256": "85179d30a3988080b74a62417c23b760b8d031ae1a83b1c11ef76e3830f0d410",
+ "signature_hex": "ba317ed08039c959e416e962aa5871e38adad3d1e5a15ba605269c83ffbba4ca0c9488fad357a961b3ee523f28fdc318e55513102dd63c244f6408e105bfcf04",
+ "window_id": "WIN-6405e56ea5be",
+ "ops_used": 1,
+ "signed_at": "2026-12-02T14:42:13+0800"
+}

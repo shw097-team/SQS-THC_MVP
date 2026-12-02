@@ -1,0 +1,229 @@
+{
+ "schema": "SST.PH01.W0.B1.RepoReadSet/1",
+ "subject": {
+  "project": "SST_PLP_PH01",
+  "wave": "W0",
+  "mp": "B1-MP",
+  "bid": 1
+ },
+ "effect": "SOURCE_READ",
+ "write_set": [],
+ "root": "~/FHS\\Fabric\\FABRIC\\fabric-desktop-automation",
+ "repo_toplevel": "~/FHS/Fabric",
+ "commit": "765df6289cfb7730aa56efbd522d76df6ec9809a",
+ "head": "765df6289cfb7730aa56efbd522d76df6ec9809a",
+ "commit_is_head": true,
+ "entries": [
+  {
+   "path": "FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+   "rel": "FABRIC/fabric-desktop-automation/FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+   "blob": "b36a8458bc0e14db0238842833d71badb9478934",
+   "raw_sha256": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4",
+   "bytes": 11110,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "fda_router.py",
+   "rel": "FABRIC/fabric-desktop-automation/fda_router.py",
+   "blob": "bd43a15cb305571c93532749ce72d63489718865",
+   "raw_sha256": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c",
+   "bytes": 1115,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "fda_lease.py",
+   "rel": "FABRIC/fabric-desktop-automation/fda_lease.py",
+   "blob": "ae0718ca080c3fe0f75a7488a9d1a70950cf9bae",
+   "raw_sha256": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2",
+   "bytes": 2510,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "xq_native_adapter.py",
+   "rel": "FABRIC/fabric-desktop-automation/xq_native_adapter.py",
+   "blob": "3645f07c60f6f15ab5c907292bb8d67abaded2e6",
+   "raw_sha256": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4",
+   "bytes": 6631,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "FDA_EXECUTION_BINDING.json",
+   "rel": "FABRIC/fabric-desktop-automation/FDA_EXECUTION_BINDING.json",
+   "blob": "ed5948ac1bde4ea60d1c1c142bb5f6f30e2edffa",
+   "raw_sha256": "6a3269202d0dba0ba6c8bb0d6656e592dcda4042a0dc88e63fba732e3335b095",
+   "bytes": 3308,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "FDA_ASSET_REGISTRY.json",
+   "rel": "FABRIC/fabric-desktop-automation/FDA_ASSET_REGISTRY.json",
+   "blob": "23f3ecef391ac1142ca773dc7e3208755223edfc",
+   "raw_sha256": "960c31939f094d6b23e441728bc55d784b3899bbfbb81a9b76038031b7d96dde",
+   "bytes": 4072,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "TEAM.md",
+   "rel": "FABRIC/fabric-desktop-automation/TEAM.md",
+   "blob": "fd65053fbb98ba45b131b71732f81cae83e32544",
+   "raw_sha256": "1936a4651ef549cce50f5ecec9a45a712c7bf92adab0ffd12afa12ff3d43a311",
+   "bytes": 5768,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "AGENTS.md",
+   "rel": "FABRIC/fabric-desktop-automation/AGENTS.md",
+   "blob": "3910598ffed74e17410da7562e943e505ae93568",
+   "raw_sha256": "b5257a3e5d06c5781911c4ffbed19bdccc82c763158053842ddc89dcbe6f9e1a",
+   "bytes": 3651,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "README.md",
+   "rel": "FABRIC/fabric-desktop-automation/README.md",
+   "blob": "5878605d6b119c491aab9d5d4d2560fb269d5892",
+   "raw_sha256": "aa3084bac9c01af17868582b04c3405b673a7e16947f9c0cbf3f972eef2a20a9",
+   "bytes": 4410,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "docs/FDA_USER_GUIDE.md",
+   "rel": "FABRIC/fabric-desktop-automation/docs/FDA_USER_GUIDE.md",
+   "blob": "5c14dd54c3c84a080d8a91b25fbeb1bee774b1f3",
+   "raw_sha256": "21a3d22b26e499b1bad10dc7fb0235402b460c3138e0fd719e7791d120815ee5",
+   "bytes": 22327,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "governance/FDA_INTEROP_DISPOSITION.yaml",
+   "rel": "FABRIC/fabric-desktop-automation/governance/FDA_INTEROP_DISPOSITION.yaml",
+   "blob": "573b5acd2bdaf688d8ebfc86fb82d7f6f2a1f937",
+   "raw_sha256": "9fac4d255030443f8031a5bfe62d8e204698cf664ada2b06a65986f347c7ee5e",
+   "bytes": 3487,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+   "rel": "FABRIC/fabric-desktop-automation/governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+   "blob": "72f86124a9976f46a0e7c3edbab5077cc8e704d6",
+   "raw_sha256": "6e1c808e278592f2b4d75c6296b4b81d9e227a2f21e188c9594b18085bbf0f8f",
+   "bytes": 2995,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "FDA_DIRECTORY_TREE.txt",
+   "rel": "FABRIC/fabric-desktop-automation/FDA_DIRECTORY_TREE.txt",
+   "blob": "fd74590352f8f49a263f6775e414d8c353e455b7",
+   "raw_sha256": "b3b108fa5b154ab16bcda89f8ae8b79d34aca843857d95248f00d56f04c994e0",
+   "bytes": 2110,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "FDA_FOLDER_REORGANIZATION_RECEIPT.json",
+   "rel": "FABRIC/fabric-desktop-automation/FDA_FOLDER_REORGANIZATION_RECEIPT.json",
+   "blob": "0e981bba76793f05ca1f2a6a55424d648848fb2c",
+   "raw_sha256": "b78987a5022b95ad30af868c7b996a238f44356c728585151dbecf219862082b",
+   "bytes": 751,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "independent_checker.py",
+   "rel": "FABRIC/fabric-desktop-automation/independent_checker.py",
+   "blob": "5ca727fadbccd437e89a20e708dafaafc6a7d21f",
+   "raw_sha256": "9009713fd70392d64b84dcf0c1319adb5cfef51d260cd196c831c960f1bbe22e",
+   "bytes": 12617,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "test_xq_build_drift.py",
+   "rel": "FABRIC/fabric-desktop-automation/test_xq_build_drift.py",
+   "blob": "95ed64c7fd8c4f3290110db848d791c48368cbae",
+   "raw_sha256": "cf234c66e389900b517d437a6d2ec4d69977104876fc4ab898a6f4df1aaf8eb9",
+   "bytes": 3215,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "tests/test_fda_lease.py",
+   "rel": "FABRIC/fabric-desktop-automation/tests/test_fda_lease.py",
+   "blob": "48c77448970745f9ab51247649f77fd26639c84b",
+   "raw_sha256": "8caeb1dba6715af44f038e095eccc2287eebc817dac6782a0eb29bd742383ee6",
+   "bytes": 4015,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "tests/test_fda_router.py",
+   "rel": "FABRIC/fabric-desktop-automation/tests/test_fda_router.py",
+   "blob": "e3447aa1f98825d361870441a1c6d68859f56629",
+   "raw_sha256": "64a52a017d0ef757fbc725afb6fdfb71bf2b41829723743345e123643b45ba13",
+   "bytes": 4028,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "tests/test_fda_security.py",
+   "rel": "FABRIC/fabric-desktop-automation/tests/test_fda_security.py",
+   "blob": "d79540e6f916e011b873015e92381c9279dfe17a",
+   "raw_sha256": "6b0e2f19268db5fb0507fd6b39034db36e46922a42a93dfa3e5eff6004c359b3",
+   "bytes": 7512,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "tests/test_fda_router_integration.py",
+   "rel": "FABRIC/fabric-desktop-automation/tests/test_fda_router_integration.py",
+   "blob": "e59da2a4ac146f6bda9c3637aa0876e89cc20ed4",
+   "raw_sha256": "654df5de873b6e71ec1b73bbfb3ca9a92ff4b4758ab558b3784a2f68452d6b97",
+   "bytes": 4001,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "governance/FDA_ROUTE_CHECK.yaml",
+   "rel": "FABRIC/fabric-desktop-automation/governance/FDA_ROUTE_CHECK.yaml",
+   "blob": "5551063e29204ab3efaf9a598c135d51b716b14e",
+   "raw_sha256": "05256d982f8634fe25a5cf6d6e85685ca8fdcd54163c913a4cb689f6d922a909",
+   "bytes": 2188,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "governance/FDA_XQ_PAPER_FIXTURE_MANIFEST.yaml",
+   "rel": "FABRIC/fabric-desktop-automation/governance/FDA_XQ_PAPER_FIXTURE_MANIFEST.yaml",
+   "blob": "94ef6d8ea5fa1780f861da62ad92c790964f6cf7",
+   "raw_sha256": "6a108d3a8c25221541c1eb9ac72d192412a9f0690d219f8dab0acf0694a4a2cf",
+   "bytes": 1848,
+   "missing": false,
+   "sha_match": true
+  },
+  {
+   "path": "WO_FDA_XQ_002.yaml",
+   "rel": "FABRIC/fabric-desktop-automation/WO_FDA_XQ_002.yaml",
+   "blob": "c9b835a6d862a2d32191c304ff25bdf77c90819d",
+   "raw_sha256": "6c80ff03511753175a627b501ae5a72fa9e5195bc3830d438e88a6bf979b3c87",
+   "bytes": 1588,
+   "missing": false,
+   "sha_match": true
+  }
+ ],
+ "count": 23,
+ "missing": [],
+ "sha_mismatch": [],
+ "claim": "RepoReadSet for B4.JOIN; no checkout, no write, no world effect"
+}

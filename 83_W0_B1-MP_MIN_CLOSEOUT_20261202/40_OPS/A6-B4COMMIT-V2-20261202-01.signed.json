@@ -1,0 +1,44 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-3e170849e36c",
+  "issued_at": "2026-12-02T14:04:26+0800",
+  "a6_id": "A6-B4COMMIT-V2-20261202-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT\\candidates\\BrownfieldFitGap.draft.v2.md",
+    "sha256": "63935d386c7e0d7b5488babc0f0072902f4131a51e029cafa002c53652d80687"
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/BrownfieldFitGap.draft.v2.md"
+  ],
+  "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 59,
+   "KEEP": 15,
+   "HOLD": 32,
+   "ADAPT": 5,
+   "DEFER": 7
+  },
+  "version_note": "v2; v1 remains LastGood; no overwrite"
+ },
+ "payload_sha256": "3e387a10c9a5943ce893ff9a5bc7cb12198d5552cda4bc5ad757edea3fe0b8da",
+ "signature_hex": "d6afdd7aac278194c62f112ce970b4d63a23b0a8ff079848d3599638fd8b6944a36f0f895951fade1fe11d09f95e9a84c1c02e33879cbb7766a0c2470a387c05",
+ "window_id": "WIN-3e170849e36c",
+ "ops_used": 1,
+ "signed_at": "2026-12-02T14:04:26+0800"
+}

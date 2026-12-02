@@ -1,0 +1,130 @@
+{
+ "schema": "SST.PH01.W0.E5MC.E2E/1",
+ "b4": [
+  {
+   "ref": "BASE-001",
+   "kind": "BASE",
+   "decision": "KEEP",
+   "edge_ref": "EXIT.startup.CORE",
+   "authority_seam": "Kernel Owner / R02",
+   "physical_status": "SOURCE_PRESENT",
+   "source": {
+    "repo": "SQS-THC",
+    "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+    "path": "src/kernel/fsdt/__init__.py",
+    "blob": "c21ec7b7af3e3b24590a6bfb901702ad251503b3",
+    "raw_sha256": "27d9bfc69d4b1ee8cdc7ac8f375b4d2ff2c252ffde07a2e70bf5d947d91ea24a"
+   },
+   "digest": "27d9bfc69d4b1ee8cdc7ac8f375b4d2ff2c252ffde07a2e70bf5d947d91ea24a",
+   "hold_set": []
+  },
+  {
+   "ref": "REQ-06::AUTHOR-SPLIT-01",
+   "kind": "CHILD",
+   "decision": "KEEP",
+   "edge_ref": "EXIT.startup.CORE",
+   "authority_seam": "B3 atom / Original Source",
+   "physical_status": "ATOM_READY",
+   "digest": null,
+   "hold_set": []
+  }
+ ],
+ "b5": {
+  "slot": "CONTRACT-ABI",
+  "pin": {
+   "jsonschema": "4.26.0",
+   "json_schema": "Draft 2020-12"
+  },
+  "license": "MIT (jsonschema); Pydantic MIT",
+  "lock": "ABSENT",
+  "abi": "UNBOUND: canonical $id/OriginalReader absent",
+  "parity_expectation": "shadow dual readback of schema validation",
+  "enable": false,
+  "provider_off": "N/A (offline)",
+  "last_good": "pre-slice",
+  "undo": "none (nothing installed)"
+ },
+ "b6": {
+  "edge_ref": "EXIT.startup.CORE",
+  "root": "startup",
+  "consumer": "B7,E04,E05,E08",
+  "physical_status": "UNKNOWN (OldSymbol unbound)",
+  "join": {
+   "b4_edge_ref": "EXIT.startup.CORE",
+   "b5_slot": "CONTRACT-ABI",
+   "abi": "UNBOUND: canonical $id/OriginalReader absent",
+   "parity": "shadow dual readback of schema validation"
+  },
+  "exit_plan": {
+   "old": "FHS generic startup",
+   "new": "Hermes Native Direct -> read/DRAFT",
+   "decision": "EXIT_PLANNED",
+   "cutover": "NOT_EXECUTED"
+  },
+  "port": {
+   "required": false,
+   "reason": "startup core needs no Shared port"
+  },
+  "sqs_only": {
+   "verified": true,
+   "basis": "B1/B2/B3 reads used local files only; no provider call"
+  },
+  "parity_lines": [
+   "- **OldSymbol**：UNBOUND: 產品 RepoRoot/HEAD/config/import/alias/runtime trace 未提供；來源只規定語義路由",
+   "- **NewSymbol**：DESIGN_SEMANTIC_ROUTE_ONLY: 真 CLI/Callable 由同 Scope 原 Reader 綁定",
+   "- **Parity POS**：FHS_GENERAL_OFF/GENIE_OFF 下同輸入合法 READ/DRAFT 能產同內容，且不產世界寫入",
+   "- **Parity NEG／FirstFail**：hidden HGK wrapper 成啟動必經，或將退出等同取得 DEV Permit → FHS_HARD_EDGE_HOLD"
+  ],
+  "digest": "c0614f92b9598b3dca2b1bed92b9dd29c8d8ba3f8a2469e5c9ede4f957e831f6"
+ },
+ "b7": {
+  "tt_id": "TT-SLICE-001",
+  "scope": "SQS-THC-PH01-E00",
+  "version": 1,
+  "input_refs": {
+   "b3": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3",
+   "b4": "702b4e40a29247a1e963e5f9ce69d607f1ef7dab3cd7cfe73b3e814051d3d513",
+   "b5": "f748cda28b642bba0ca5830d71415c08c434eb7e4dab19006c0657219b01bab0",
+   "b6": "c0614f92b9598b3dca2b1bed92b9dd29c8d8ba3f8a2469e5c9ede4f957e831f6"
+  },
+  "expected_set": [
+   "SourceChildLedger",
+   "BrownfieldFitGap",
+   "FHSConsumerExitEdge::EXIT.startup.CORE",
+   "WheelAdmissionPlan::CONTRACT-ABI"
+  ],
+  "hold_set": [
+   "B3:220 POINTER",
+   "B3:55 EXACT_NOT_READY",
+   "B5:54 ROUTE requiredness",
+   "B6:ABI_UNBOUND"
+  ],
+  "effect": "SOURCE_READ",
+  "fin_order": "DENY",
+  "digest": "d0d423c5d04a792ad4218822e3943b5cab4c3a44c85583eceb1f3bb1c633949a"
+ },
+ "b8": {
+  "positive": {
+   "expected": "d0d423c5d04a792ad4218822e3943b5cab4c3a44c85583eceb1f3bb1c633949a",
+   "actual": "d0d423c5d04a792ad4218822e3943b5cab4c3a44c85583eceb1f3bb1c633949a",
+   "first_fail": null,
+   "verdict": "PASS"
+  },
+  "neg_digest": {
+   "mutation": "version changed",
+   "expected_first_fail": "EVIDENCE_TUPLE_MISMATCH",
+   "actual_first_fail": "EVIDENCE_TUPLE_MISMATCH"
+  },
+  "neg_hold": {
+   "mutation": "hold_set removed",
+   "expected_first_fail": "TUPLE_MISMATCH",
+   "actual_first_fail": "TUPLE_MISMATCH"
+  }
+ },
+ "receivers": {
+  "B6": "ACCEPT",
+  "B7": "ACCEPT",
+  "B8": "PASS"
+ },
+ "claim": "single real slice; no COMMIT, no world effect"
+}

@@ -1,0 +1,300 @@
+{
+ "schema": "SUBAGENT.B4FABRIC/1",
+ "generated_at": "2026-12-02T14:20:25+08:00",
+ "commit": "765df6289cfb7730aa56efbd522d76df6ec9809a",
+ "rows": [
+  {
+   "unit_id": "B4.U0021",
+   "key": "BASE-012",
+   "refs": [
+    {
+     "raw": "FABRIC/fabric-desktop-automation/TEAM.md",
+     "rel": "TEAM.md",
+     "allowlisted": true,
+     "allowlist_sha": "1936a4651ef549cce50f5ecec9a45a712c7bf92adab0ffd12afa12ff3d43a311",
+     "exists": true,
+     "blob": "fd65053fbb98ba45b131b71732f81cae83e32544",
+     "file_sha": "1936a4651ef549cce50f5ecec9a45a712c7bf92adab0ffd12afa12ff3d43a311"
+    },
+    {
+     "raw": "AGENTS.md",
+     "rel": "AGENTS.md",
+     "allowlisted": true,
+     "allowlist_sha": "b5257a3e5d06c5781911c4ffbed19bdccc82c763158053842ddc89dcbe6f9e1a",
+     "exists": true,
+     "blob": "3910598ffed74e17410da7562e943e505ae93568",
+     "file_sha": "b5257a3e5d06c5781911c4ffbed19bdccc82c763158053842ddc89dcbe6f9e1a"
+    },
+    {
+     "raw": "README.md",
+     "rel": "README.md",
+     "allowlisted": true,
+     "allowlist_sha": "aa3084bac9c01af17868582b04c3405b673a7e16947f9c0cbf3f972eef2a20a9",
+     "exists": true,
+     "blob": "5878605d6b119c491aab9d5d4d2560fb269d5892",
+     "file_sha": "aa3084bac9c01af17868582b04c3405b673a7e16947f9c0cbf3f972eef2a20a9"
+    }
+   ],
+   "present_count": 3,
+   "missing_count": 0
+  },
+  {
+   "unit_id": "B4.U0022",
+   "key": "BASE-013",
+   "refs": [
+    {
+     "raw": "FABRIC/fabric-desktop-automation/FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+     "rel": "FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+     "allowlisted": true,
+     "allowlist_sha": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4",
+     "exists": true,
+     "blob": "b36a8458bc0e14db0238842833d71badb9478934",
+     "file_sha": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4"
+    }
+   ],
+   "present_count": 1,
+   "missing_count": 0
+  },
+  {
+   "unit_id": "B4.U0023",
+   "key": "BASE-014",
+   "refs": [
+    {
+     "raw": "FABRIC/fabric-desktop-automation/fda_router.py",
+     "rel": "fda_router.py",
+     "allowlisted": true,
+     "allowlist_sha": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c",
+     "exists": true,
+     "blob": "bd43a15cb305571c93532749ce72d63489718865",
+     "file_sha": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c"
+    }
+   ],
+   "present_count": 1,
+   "missing_count": 0
+  },
+  {
+   "unit_id": "B4.U0024",
+   "key": "BASE-015",
+   "refs": [
+    {
+     "raw": "FABRIC/fabric-desktop-automation/fda_lease.py",
+     "rel": "fda_lease.py",
+     "allowlisted": true,
+     "allowlist_sha": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2",
+     "exists": true,
+     "blob": "ae0718ca080c3fe0f75a7488a9d1a70950cf9bae",
+     "file_sha": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2"
+    }
+   ],
+   "present_count": 1,
+   "missing_count": 0
+  },
+  {
+   "unit_id": "B4.U0025",
+   "key": "BASE-016",
+   "refs": [
+    {
+     "raw": "FABRIC/fabric-desktop-automation/xq_native_adapter.py",
+     "rel": "xq_native_adapter.py",
+     "allowlisted": true,
+     "allowlist_sha": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4",
+     "exists": true,
+     "blob": "3645f07c60f6f15ab5c907292bb8d67abaded2e6",
+     "file_sha": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4"
+    }
+   ],
+   "present_count": 1,
+   "missing_count": 0
+  },
+  {
+   "unit_id": "B4.U0026",
+   "key": "BASE-017",
+   "refs": [
+    {
+     "raw": "FDA_EXECUTION_BINDING.json",
+     "rel": "FDA_EXECUTION_BINDING.json",
+     "allowlisted": true,
+     "allowlist_sha": "6a3269202d0dba0ba6c8bb0d6656e592dcda4042a0dc88e63fba732e3335b095",
+     "exists": true,
+     "blob": "ed5948ac1bde4ea60d1c1c142bb5f6f30e2edffa",
+     "file_sha": "6a3269202d0dba0ba6c8bb0d6656e592dcda4042a0dc88e63fba732e3335b095"
+    },
+    {
+     "raw": "governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+     "rel": "governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+     "allowlisted": true,
+     "allowlist_sha": "6e1c808e278592f2b4d75c6296b4b81d9e227a2f21e188c9594b18085bbf0f8f",
+     "exists": true,
+     "blob": "72f86124a9976f46a0e7c3edbab5077cc8e704d6",
+     "file_sha": "6e1c808e278592f2b4d75c6296b4b81d9e227a2f21e188c9594b18085bbf0f8f"
+    },
+    {
+     "raw": "FDA_INTEROP_DISPOSITION.yaml",
+     "rel": "FDA_INTEROP_DISPOSITION.yaml",
+     "allowlisted": false,
+     "allowlist_sha": null,
+     "exists": false,
+     "blob": null,
+     "file_sha": null
+    }
+   ],
+   "present_count": 2,
+   "missing_count": 1
+  },
+  {
+   "unit_id": "B4.U0027",
+   "key": "BASE-018",
+   "refs": [
+    {
+     "raw": "independent_checker.py",
+     "rel": "independent_checker.py",
+     "allowlisted": true,
+     "allowlist_sha": "9009713fd70392d64b84dcf0c1319adb5cfef51d260cd196c831c960f1bbe22e",
+     "exists": true,
+     "blob": "5ca727fadbccd437e89a20e708dafaafc6a7d21f",
+     "file_sha": "9009713fd70392d64b84dcf0c1319adb5cfef51d260cd196c831c960f1bbe22e"
+    },
+    {
+     "raw": "test_xq_build_drift.py",
+     "rel": "test_xq_build_drift.py",
+     "allowlisted": true,
+     "allowlist_sha": "cf234c66e389900b517d437a6d2ec4d69977104876fc4ab898a6f4df1aaf8eb9",
+     "exists": true,
+     "blob": "95ed64c7fd8c4f3290110db848d791c48368cbae",
+     "file_sha": "cf234c66e389900b517d437a6d2ec4d69977104876fc4ab898a6f4df1aaf8eb9"
+    },
+    {
+     "raw": "tests/test_fda_*",
+     "rel": "tests/test_fda_lease.py",
+     "allowlisted": true,
+     "allowlist_sha": "8caeb1dba6715af44f038e095eccc2287eebc817dac6782a0eb29bd742383ee6",
+     "exists": true,
+     "blob": "48c77448970745f9ab51247649f77fd26639c84b",
+     "file_sha": "8caeb1dba6715af44f038e095eccc2287eebc817dac6782a0eb29bd742383ee6"
+    },
+    {
+     "raw": "tests/test_fda_*",
+     "rel": "tests/test_fda_router.py",
+     "allowlisted": true,
+     "allowlist_sha": "64a52a017d0ef757fbc725afb6fdfb71bf2b41829723743345e123643b45ba13",
+     "exists": true,
+     "blob": "e3447aa1f98825d361870441a1c6d68859f56629",
+     "file_sha": "64a52a017d0ef757fbc725afb6fdfb71bf2b41829723743345e123643b45ba13"
+    },
+    {
+     "raw": "tests/test_fda_*",
+     "rel": "tests/test_fda_router_integration.py",
+     "allowlisted": true,
+     "allowlist_sha": "654df5de873b6e71ec1b73bbfb3ca9a92ff4b4758ab558b3784a2f68452d6b97",
+     "exists": true,
+     "blob": "e59da2a4ac146f6bda9c3637aa0876e89cc20ed4",
+     "file_sha": "654df5de873b6e71ec1b73bbfb3ca9a92ff4b4758ab558b3784a2f68452d6b97"
+    },
+    {
+     "raw": "tests/test_fda_*",
+     "rel": "tests/test_fda_security.py",
+     "allowlisted": true,
+     "allowlist_sha": "6b0e2f19268db5fb0507fd6b39034db36e46922a42a93dfa3e5eff6004c359b3",
+     "exists": true,
+     "blob": "d79540e6f916e011b873015e92381c9279dfe17a",
+     "file_sha": "6b0e2f19268db5fb0507fd6b39034db36e46922a42a93dfa3e5eff6004c359b3"
+    },
+    {
+     "raw": "docs/FDA_USER_GUIDE.md",
+     "rel": "docs/FDA_USER_GUIDE.md",
+     "allowlisted": true,
+     "allowlist_sha": "21a3d22b26e499b1bad10dc7fb0235402b460c3138e0fd719e7791d120815ee5",
+     "exists": true,
+     "blob": "5c14dd54c3c84a080d8a91b25fbeb1bee774b1f3",
+     "file_sha": "21a3d22b26e499b1bad10dc7fb0235402b460c3138e0fd719e7791d120815ee5"
+    }
+   ],
+   "present_count": 7,
+   "missing_count": 0
+  }
+ ],
+ "totals": {
+  "units": 7,
+  "refs": 17,
+  "present": 16,
+  "missing": 1,
+  "allowlisted": 16,
+  "allowlisted_present": 16,
+  "sha256_match_allowlist": 16,
+  "distinct_allowlist_artefacts_hit": 16,
+  "excluded_citations": 7,
+  "glob_expansions": {
+   "tests/test_fda_*": [
+    "tests/test_fda_lease.py",
+    "tests/test_fda_router.py",
+    "tests/test_fda_router_integration.py",
+    "tests/test_fda_security.py"
+   ]
+  },
+  "repo_toplevel": "~/FHS/Fabric",
+  "repo_prefix": "FABRIC/fabric-desktop-automation/",
+  "commit": "765df6289cfb7730aa56efbd522d76df6ec9809a",
+  "allowlist": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_20261201\\00_PREFLIGHT\\b1_source_allowlist_v2.json",
+  "declared_vs_actual_notes": [
+   {
+    "unit_id": "B4.U0026",
+    "key": "BASE-017",
+    "declared": "FDA_INTEROP_DISPOSITION.yaml",
+    "status": "NOT_FOUND_AT_DECLARED_PATH",
+    "observed_allowlist_path": "governance/FDA_INTEROP_DISPOSITION.yaml",
+    "note": "declared bare name does not resolve at repo subdir root; identical payload exists only at governance/ (allowlist sha 9fac4d25...). Not re-pathed per no-guess rule; counted missing."
+   }
+  ],
+  "method": {
+   "refs_extracted_from": "B4 source_payload strings containing .yaml/.py/.json/.md",
+   "prefix_stripped": "FABRIC/fabric-desktop-automation/",
+   "existence_check": "git cat-file -e <commit>:<prefix><rel>, git rev-parse, git show | sha256",
+   "glob_rule": "wildcard refs resolved with git ls-tree -r at commit (deterministic, not guessed)",
+   "external_citations_excluded": "strings with :Lnnn anchors outside FABRIC (SWOF spec doc) listed in excluded_citations"
+  }
+ },
+ "excluded_citations": [
+  {
+   "unit_id": "B4.U0021",
+   "key": "BASE-012",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L385",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  },
+  {
+   "unit_id": "B4.U0022",
+   "key": "BASE-013",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L386",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  },
+  {
+   "unit_id": "B4.U0023",
+   "key": "BASE-014",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L387",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  },
+  {
+   "unit_id": "B4.U0024",
+   "key": "BASE-015",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L388",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  },
+  {
+   "unit_id": "B4.U0025",
+   "key": "BASE-016",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L389",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  },
+  {
+   "unit_id": "B4.U0026",
+   "key": "BASE-017",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L390",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  },
+  {
+   "unit_id": "B4.U0027",
+   "key": "BASE-018",
+   "raw": "SWOF_SQS-THC_PIPD-LS-PKG_指定整合工具開源方法論工作流架構PROMPT_SKILLS_AGENTS多工流水線研究技術方案_r2(1).md:L391",
+   "reason": "EXTERNAL_SPEC_CITATION_NOT_FABRIC"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "schema": "SST.PH01.W0.E5MC.E2E/2",
+ "edges": [
+  {
+   "edge_ref": "EXIT.startup.CORE",
+   "physical_status": "UNKNOWN (OldSymbol unbound)",
+   "join": {
+    "b4_edge_ref": "EXIT.startup.CORE",
+    "b5_slot": "CONTRACT-ABI",
+    "b5_abi": "UNBOUND",
+    "b5_parity": "shadow dual readback"
+   },
+   "exit_plan": {
+    "decision": "EXIT_PLANNED",
+    "cutover": "NOT_EXECUTED"
+   },
+   "port": {
+    "required": false
+   },
+   "sqs_only": {
+    "verified": true,
+    "basis": "local reads only; B1 FABRIC 23 + SQS 5 kernel files; no provider call"
+   },
+   "parity_lines": [
+    "- **Parity POS**：FHS_GENERAL_OFF/GENIE_OFF 下同輸入合法 READ/DRAFT 能產同內容，且不產世界寫入",
+    "- **Parity NEG／FirstFail**：hidden HGK wrapper 成啟動必經，或將退出等同取得 DEV Permit → FHS_HARD_EDGE_HOLD"
+   ],
+   "digest": "c5f5257476b79e24913d378bf62e2860e83898f11fa0a75fb9eaeac155fcafaf"
+  },
+  {
+   "edge_ref": "EXIT.build.REPO",
+   "physical_status": "REPO_READ_VERIFIED @ SQS 9a70501a",
+   "join": {
+    "b4_edge_ref": "EXIT.build.REPO",
+    "b5_slot": "FHS-EXIT",
+    "b5_abi": "UNBOUND",
+    "b5_parity": "shadow dual readback"
+   },
+   "exit_plan": {
+    "decision": "EXIT_PLANNED",
+    "cutover": "NOT_EXECUTED"
+   },
+   "port": {
+    "required": false
+   },
+   "sqs_only": {
+    "verified": true,
+    "basis": "local reads only; B1 FABRIC 23 + SQS 5 kernel files; no provider call"
+   },
+   "parity_lines": [
+    "- **Parity POS**：同 HEAD/Toolchain 下 old/new bounded diff、測試輸出與 Undo 範圍一致",
+    "- **Parity NEG／FirstFail**：移除 build 名稱卻遺失 ACL/preimage → BUILD_WRITER_UNBOUND"
+   ],
+   "digest": "680127585244067073716941cc43fb5230db79d44069a1369b4803b71a18bfa4"
+  }
+ ],
+ "b7": {
+  "tt_id": "TT-SLICE-002",
+  "scope": "SQS-THC-PH01-E00",
+  "version": 2,
+  "input_refs": {
+   "b3": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3",
+   "b4": "87a81b9b06f979d48c98383a676b6c9d8c64f38e6bc3558e9a07a09f9ba8bc05",
+   "b5": "6fe5989edc740d8c25d24b0dcfa508742b55b6338055dd74896cd6e409086939",
+   "b6": "f674960727891ee66e0ad37240f8f5434f51e595d8e5300bd6204371b1e93c56",
+   "b1_repo": "765df6289cfb7730aa56efbd522d76df6ec9809a"
+  },
+  "expected_set": [
+   "SourceChildLedger",
+   "BrownfieldFitGap",
+   "FHSConsumerExitEdge",
+   "WheelAdmissionPlan",
+   "EXIT.startup.CORE",
+   "EXIT.build.REPO"
+  ],
+  "hold_set": [
+   "B3:220 POINTER",
+   "B3:55 EXACT",
+   "B5:54 ROUTE",
+   "B6:ABI_UNBOUND",
+   "B6:18 remaining edges"
+  ],
+  "effect": "SOURCE_READ",
+  "fin_order": "DENY",
+  "digest": "8e6efc3ca095019d01faa8f3a07c4c03e2268cf29329e12575909d6e30299885"
+ },
+ "b8": {
+  "positive": {
+   "expected": "8e6efc3ca095019d01faa8f3a07c4c03e2268cf29329e12575909d6e30299885",
+   "actual": "8e6efc3ca095019d01faa8f3a07c4c03e2268cf29329e12575909d6e30299885",
+   "verdict": "PASS"
+  },
+  "neg_version": {
+   "mutation": "version",
+   "first_fail": "EVIDENCE_TUPLE_MISMATCH"
+  },
+  "neg_hold": {
+   "mutation": "hold_set",
+   "first_fail": "TUPLE_MISMATCH"
+  }
+ },
+ "receivers": {
+  "B6": "ACCEPT",
+  "B7": "ACCEPT",
+  "B8": "PASS"
+ },
+ "claim": "two-edge slice; no COMMIT"
+}

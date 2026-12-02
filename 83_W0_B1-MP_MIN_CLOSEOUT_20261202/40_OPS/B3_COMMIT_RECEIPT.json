@@ -1,0 +1,48 @@
+{
+ "schema": "SST.PH01.W0.B3.COMMIT/1",
+ "a6": "A6-B3COMMIT-20261202-01",
+ "window_id": "WIN-fbf0c1b236dc",
+ "ops_used": 1,
+ "payload_sha256": "00be441ecafecc96f2cfec58820f43d6c0ab6232a5f526057dabc95e4f442af0",
+ "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+ "write_set": [
+  "products/SourceChildLedger.draft.md"
+ ],
+ "preimage": "ABSENT",
+ "exclusive_create": true,
+ "bytes": 53268,
+ "sha256": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3",
+ "rows": 365,
+ "counts": {
+  "total": 365,
+  "READY_VERIFIED": 90,
+  "POINTER_HOLD": 220,
+  "EXACT_NOT_READY": 55
+ },
+ "verified_cases": 202,
+ "readback_rows": true,
+ "consumer": {
+  "B4": {
+   "receiver": "B4.JOIN",
+   "accepted": 0,
+   "refused": 90,
+   "first_fail": "REQUIRES_MISSING:B1.RepoReadSet",
+   "basis": "B1 RepoReadSet not produced (B1 product WriteSet=[]); B4 JOIN cannot be satisfied"
+  },
+  "B5": {
+   "receiver": "B5.JOIN",
+   "accepted": 0,
+   "refused": 90,
+   "first_fail": "REQUIRES_MISSING:B2.ToolReadSet",
+   "basis": "B2 ToolReadSet product not produced; only DMP rows exist"
+  },
+  "B7": {
+   "receiver": "B7.JOIN",
+   "accepted": 0,
+   "refused": 90,
+   "first_fail": "REQUIRES_INCOMPLETE:four_outcomes",
+   "basis": "B4/B5/B6 outcomes absent; B7 Handoff-TT cannot be formed"
+  }
+ },
+ "claim": "single product draft under A6-03 + this grant; no world effect"
+}

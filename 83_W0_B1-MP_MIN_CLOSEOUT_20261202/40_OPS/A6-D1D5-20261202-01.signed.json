@@ -1,0 +1,67 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-fbf0c1b236dc",
+  "issued_at": "2026-12-02T12:33:55+0800",
+  "a6_id": "A6-D1D5-20261202-01",
+  "kind": "D1_D5_DESIGN_ADOPTION",
+  "candidates": {
+   "plan": {
+    "path": "SST_PLP_PH01_W0_B0-B8\\SST_PH01_W0_B1-MP_全量阻斷清查_成熟技術替代_必要性取捨暨最小收斂結案工程_方案.md",
+    "sha256": "c190243db19355b7e560243991049b0d809302a9fc0c147b96d1f1a3f4eb27f2"
+   },
+   "a5": {
+    "path": "40_OPS/A5_D1_D5_STRUCTURAL.json",
+    "sha256": "3001515b5076d0ce69abc4e15c2aaa7f2f3985f1cfd3e718586a2c2e75f9f1b0",
+    "verdict": "PASS_STRUCTURAL"
+   }
+  },
+  "scope": [
+   "D1_TYPED_SOURCE_LOCATOR",
+   "D2_B3_CURRENT_SCOPE_ONLY",
+   "D3_NATIVE_THIN_IMPLEMENTATION",
+   "D4_FHS_SHARED_CURRENT_BOUNDARY",
+   "D5_AUDIT_REPLACEMENT_NOT_CURRENT"
+  ],
+  "included": [
+   "D1 B2 non-Q source_locator (80 keys) and B3/B5 consumption contract",
+   "D2 92 DOC historical trace + current necessary semantics; 220 POINTER stays HOLD",
+   "D3 FDA slots / profiles / five kernels thinnest native realisation; current effects only",
+   "D4 B6 20 edges / 8 ports / 63 fields / 126 NEG / 6 compat identities kept; current SQS_ONLY boundary",
+   "D5 16 AUDIT replaced by necessary audit with pytest/unittest; unresolved items stay HOLD"
+  ],
+  "excluded": [
+   "product A6",
+   "R16",
+   "any world effect",
+   "the five product COMMITs",
+   "F01 binding ratification",
+   "F03/F04 oracle values not supplied",
+   "wholesale re-attribution of 73 ABI / 57 ORACLE cases to D3"
+  ],
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "affected_b3_cases": 752,
+   "ready": 90,
+   "pointer_hold": 220,
+   "exact_not_ready": 55,
+   "b2_non_q": 80
+  },
+  "limits": [
+   "design adoption only; each product effect still needs its own A5/R16 and grant",
+   "POINTER rows stay HOLD until the source supplies a value"
+  ]
+ },
+ "payload_sha256": "e9792e0b525609b68fd5df828900a414419d8b784d235a7edc24e9b9969fcdcf",
+ "signature_hex": "9651c15d2ad2590c60911546199fe4ac7066357dcb7339f98e9e75ad4838bdc5ca77e9b6794d118152652981c527412f2da9e35edc2646def037125442d11203",
+ "window_id": "WIN-fbf0c1b236dc",
+ "ops_used": 2,
+ "signed_at": "2026-12-02T12:33:55+0800"
+}

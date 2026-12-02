@@ -1,0 +1,733 @@
+{
+ "schema": "SST.PH01.W0.B4.Join/1",
+ "b1_commit": "765df6289cfb7730aa56efbd522d76df6ec9809a",
+ "repo_entries": 23,
+ "envelope_accepted": 23,
+ "envelope_refused": 0,
+ "b3_units": 90,
+ "fit_accepted": 0,
+ "fit_hold": 90,
+ "rows": [
+  {
+   "unit_id": "B3.U0001",
+   "key": "REQ-01::AUTHOR-SPLIT-01",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0002",
+   "key": "REQ-01::AUTHOR-SPLIT-02",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0003",
+   "key": "REQ-01::AUTHOR-SPLIT-03",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0004",
+   "key": "REQ-01::AUTHOR-SPLIT-04",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0005",
+   "key": "REQ-01::AUTHOR-SPLIT-05",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0006",
+   "key": "REQ-01::AUTHOR-SPLIT-06",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0007",
+   "key": "REQ-01::AUTHOR-SPLIT-07",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0008",
+   "key": "REQ-01::AUTHOR-SPLIT-08",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0009",
+   "key": "REQ-01::AUTHOR-SPLIT-09",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0010",
+   "key": "REQ-01::AUTHOR-SPLIT-10",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0011",
+   "key": "REQ-12::AUTHOR-SPLIT-02",
+   "kind": "CHILD",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0104",
+   "key": "PLP-00",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0105",
+   "key": "PLP-01",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0109",
+   "key": "PLP-05",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0110",
+   "key": "PLP-06",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0111",
+   "key": "PLP-07",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0123",
+   "key": "CH-00",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0124",
+   "key": "CH-01",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0125",
+   "key": "CH-02",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0126",
+   "key": "CH-03",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0127",
+   "key": "CH-04",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0128",
+   "key": "CH-05",
+   "kind": "H1_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0185",
+   "key": "REQ-01::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0186",
+   "key": "REQ-01::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0187",
+   "key": "REQ-01::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0188",
+   "key": "REQ-01::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0189",
+   "key": "REQ-01::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0190",
+   "key": "REQ-01::AUTHOR-SPLIT-06::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0191",
+   "key": "REQ-01::AUTHOR-SPLIT-07::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0192",
+   "key": "REQ-01::AUTHOR-SPLIT-08::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0193",
+   "key": "REQ-01::AUTHOR-SPLIT-09::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0194",
+   "key": "REQ-01::AUTHOR-SPLIT-10::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0195",
+   "key": "REQ-02::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0196",
+   "key": "REQ-02::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0197",
+   "key": "REQ-02::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0198",
+   "key": "REQ-02::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0199",
+   "key": "REQ-03::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0200",
+   "key": "REQ-03::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0201",
+   "key": "REQ-04::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0202",
+   "key": "REQ-04::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0203",
+   "key": "REQ-04::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0204",
+   "key": "REQ-04::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0205",
+   "key": "REQ-04::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0206",
+   "key": "REQ-04::AUTHOR-SPLIT-06::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0207",
+   "key": "REQ-04::AUTHOR-SPLIT-07::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0208",
+   "key": "REQ-04::AUTHOR-SPLIT-08::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0209",
+   "key": "REQ-04::AUTHOR-SPLIT-09::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0210",
+   "key": "REQ-04::AUTHOR-SPLIT-10::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0211",
+   "key": "REQ-05::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0212",
+   "key": "REQ-05::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0213",
+   "key": "REQ-05::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0214",
+   "key": "REQ-06::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0215",
+   "key": "REQ-06::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0216",
+   "key": "REQ-06::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0217",
+   "key": "REQ-06::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0218",
+   "key": "REQ-06::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0219",
+   "key": "REQ-06::AUTHOR-SPLIT-06::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0232",
+   "key": "REQ-10::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0233",
+   "key": "REQ-10::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0234",
+   "key": "REQ-10::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0235",
+   "key": "REQ-10::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0236",
+   "key": "REQ-10::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0237",
+   "key": "REQ-10::AUTHOR-SPLIT-06::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0238",
+   "key": "REQ-11::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0239",
+   "key": "REQ-11::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0240",
+   "key": "REQ-11::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0241",
+   "key": "REQ-11::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0242",
+   "key": "REQ-11::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0243",
+   "key": "REQ-12::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0244",
+   "key": "REQ-12::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0245",
+   "key": "REQ-12::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0246",
+   "key": "REQ-12::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0247",
+   "key": "REQ-12::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0248",
+   "key": "REQ-12::AUTHOR-SPLIT-06::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0249",
+   "key": "REQ-12::AUTHOR-SPLIT-07::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0256",
+   "key": "REQ-14::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0257",
+   "key": "REQ-14::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0258",
+   "key": "REQ-14::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0259",
+   "key": "REQ-14::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0260",
+   "key": "REQ-15::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0261",
+   "key": "REQ-15::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0262",
+   "key": "REQ-15::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0263",
+   "key": "REQ-16::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0264",
+   "key": "REQ-16::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0265",
+   "key": "REQ-16::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0266",
+   "key": "REQ-16::AUTHOR-SPLIT-04::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0267",
+   "key": "REQ-16::AUTHOR-SPLIT-05::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0272",
+   "key": "REQ-18::AUTHOR-SPLIT-01::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0273",
+   "key": "REQ-18::AUTHOR-SPLIT-02::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  },
+  {
+   "unit_id": "B3.U0274",
+   "key": "REQ-18::AUTHOR-SPLIT-03::GLOBAL_ROUTE",
+   "kind": "CHILD_ROUTE",
+   "join": "ACCEPTED_REPO_READSET",
+   "fit": "HOLD_NO_ASSET_MAPPING",
+   "reason": "B4 unit-to-FABRIC-asset mapping not provided by the active SPEC; FIT cannot be decided"
+  }
+ ],
+ "claim": "JOIN accepted; FIT held for missing per-unit asset mapping; no COMMIT"
+}

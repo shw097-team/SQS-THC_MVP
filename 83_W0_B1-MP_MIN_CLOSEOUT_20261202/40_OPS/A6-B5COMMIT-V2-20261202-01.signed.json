@@ -1,0 +1,44 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-3e170849e36c",
+  "issued_at": "2026-12-02T14:04:26+0800",
+  "a6_id": "A6-B5COMMIT-V2-20261202-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT\\candidates\\WheelAdmissionPlan.draft.v2.md",
+    "sha256": "14d8975558afed9e6e3576b52da4ac305bd716e5de8348e376678d1765765842"
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/WheelAdmissionPlan.draft.v2.md"
+  ],
+  "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 85,
+   "JOIN_ACCEPTED_B3": 3,
+   "JOIN_ACCEPTED": 26,
+   "HOLD_MISSING_REQUIREDNESS": 54,
+   "WHEEL_DECISION_FORMED": 2
+  },
+  "version_note": "v2; v1 remains LastGood; no overwrite"
+ },
+ "payload_sha256": "993d35ba3630591f71b42a0a7e3af1e70615483b9dbff984e6acbbd09be60c1d",
+ "signature_hex": "d093124bdfb52f3401bbe44e3efcd18a4e40c010e8880011e89af9595364e150ff91e83de0f9106bb2676c7fbd0ff1ff01926544f86f8bd2b0a03c829fcb810b",
+ "window_id": "WIN-3e170849e36c",
+ "ops_used": 2,
+ "signed_at": "2026-12-02T14:04:26+0800"
+}

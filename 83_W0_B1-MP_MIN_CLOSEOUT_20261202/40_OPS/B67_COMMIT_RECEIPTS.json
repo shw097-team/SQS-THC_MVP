@@ -1,0 +1,18 @@
+[
+ {
+  "name": "FHSConsumerExitEdge.draft.md",
+  "a6": "A6-B6COMMIT-20261202-01",
+  "sha256": "c92eba4d23a534b7816be1c1a657fd1ab61f8ecf51f9ecb7bcf6f8fa968c9ed8",
+  "bytes": 11894,
+  "readback": true,
+  "ops_used": 1
+ },
+ {
+  "name": "W0Handoff-TT.draft.md",
+  "a6": "A6-B7COMMIT-20261202-01",
+  "sha256": "014ee5badd6591efedf3fdd78033546a9b385d0b43c64f9f59e68905d21b59ac",
+  "bytes": 1913,
+  "readback": true,
+  "ops_used": 2
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-6405e56ea5be",
+  "issued_at": "2026-12-02T14:42:13+0800",
+  "a6_id": "A6-B7COMMIT-20261202-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT\\candidates\\W0Handoff-TT.draft.md",
+    "sha256": "014ee5badd6591efedf3fdd78033546a9b385d0b43c64f9f59e68905d21b59ac"
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/W0Handoff-TT.draft.md"
+  ],
+  "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 21,
+   "KEEP": 1,
+   "DEFER": 1,
+   "KEEP_SEAM": 5,
+   "KEEP_READONLY": 6,
+   "EXPECTED_NOT_OBSERVED": 5,
+   "DRAFTED": 3
+  },
+  "version_note": "full allowed set; plan/draft, no OFF/parity claim"
+ },
+ "payload_sha256": "fc8c96925581313c16b9a6f2ba6f224ae7fd9f30d294a5fd7ba65c24a950ef20",
+ "signature_hex": "3940e3f965b0976e9b82fae426cdcd7a94825fd5c8f01bbafdc38a0b482ebc1dc3cec220f2b6395bbf9483c580e1246a324a9665c32fe8d820672d7a29e41d01",
+ "window_id": "WIN-6405e56ea5be",
+ "ops_used": 2,
+ "signed_at": "2026-12-02T14:42:13+0800"
+}

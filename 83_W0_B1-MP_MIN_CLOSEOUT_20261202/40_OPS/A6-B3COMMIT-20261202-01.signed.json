@@ -1,0 +1,59 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-fbf0c1b236dc",
+  "issued_at": "2026-12-02T12:32:36+0800",
+  "a6_id": "A6-B3COMMIT-20261202-01",
+  "kind": "B3_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "dmp_r4": {
+    "path": "40_OPS\\dmp\\SST_PLP_PH01_W0_B1-DMP_r4.md",
+    "sha256": "b57002cb81217e11883debc99f6b5c19228ed03a1872b2816e3260a27c53deb5"
+   },
+   "a5_semantic": {
+    "path": "40_OPS\\dmp\\A5_SEMANTIC_r4.json",
+    "sha256": "b692c5f526645dd1cd284de931c29bc470904c2850ab84b8fbb8067ccf177745",
+    "verdict": "PASS_SEMANTIC",
+    "ready": 90
+   },
+   "ledger_rows": {
+    "count": 365,
+    "sha256": "47a00be727ffefd027cc6507376dba3c4b3dd0209c22d2f62537c8f0ee87e67a",
+    "verified": 90,
+    "pointer_hold": 220,
+    "exact_not_ready": 55
+   }
+  },
+  "scope": [
+   "B3_LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/SourceChildLedger.draft.md"
+  ],
+  "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "total": 365,
+   "READY_VERIFIED": 90,
+   "POINTER_HOLD": 220,
+   "EXACT_NOT_READY": 55
+  },
+  "limits": [
+   "single file; no overwrite; postimage+readback required",
+   "POINTER rows stay HOLD until the source supplies a value"
+  ]
+ },
+ "payload_sha256": "00be441ecafecc96f2cfec58820f43d6c0ab6232a5f526057dabc95e4f442af0",
+ "signature_hex": "a848fbc5d69f445ed743e5f63ade6745bea59f2b531227a32612cc447c0631ff91168d3757a91616ed53b9d5dc11d1c7b960d9212b82b10736183e8bd5ba4609",
+ "window_id": "WIN-fbf0c1b236dc",
+ "ops_used": 1,
+ "signed_at": "2026-12-02T12:32:36+0800"
+}

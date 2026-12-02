@@ -1,0 +1,443 @@
+{
+  "schema": "SUBAGENT.B2ROUTES/1",
+  "rows": [
+    {
+      "unit_id": "B2.U0027",
+      "key": "TOOL_R2_TECH54::TECH-001::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0028",
+      "key": "TOOL_R2_TECH54::TECH-002::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0029",
+      "key": "TOOL_R2_TECH54::TECH-003::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0030",
+      "key": "TOOL_R2_TECH54::TECH-004::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0031",
+      "key": "TOOL_R2_TECH54::TECH-005::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0032",
+      "key": "TOOL_R2_TECH54::TECH-006::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0033",
+      "key": "TOOL_R2_TECH54::TECH-007::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0034",
+      "key": "TOOL_R2_TECH54::TECH-008::ROUTE",
+      "class": "E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0035",
+      "key": "TOOL_R2_TECH54::TECH-009::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0036",
+      "key": "TOOL_R2_TECH54::TECH-010::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0037",
+      "key": "TOOL_R2_TECH54::TECH-011::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0038",
+      "key": "TOOL_R2_TECH54::TECH-012::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0039",
+      "key": "TOOL_R2_TECH54::TECH-013::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0040",
+      "key": "TOOL_R2_TECH54::TECH-014::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0041",
+      "key": "TOOL_R2_TECH54::TECH-015::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0042",
+      "key": "TOOL_R2_TECH54::TECH-016::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0043",
+      "key": "TOOL_R2_TECH54::TECH-017::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0044",
+      "key": "TOOL_R2_TECH54::TECH-018::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0045",
+      "key": "TOOL_R2_TECH54::TECH-019::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0046",
+      "key": "TOOL_R2_TECH54::TECH-020::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0047",
+      "key": "TOOL_R2_TECH54::TECH-021::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0048",
+      "key": "TOOL_R2_TECH54::TECH-022::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0049",
+      "key": "TOOL_R2_TECH54::TECH-023::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0050",
+      "key": "TOOL_R2_TECH54::TECH-024::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0051",
+      "key": "TOOL_R2_TECH54::TECH-025::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0052",
+      "key": "TOOL_R2_TECH54::TECH-026::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0053",
+      "key": "TOOL_R2_TECH54::TECH-027::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0054",
+      "key": "TOOL_R2_TECH54::TECH-028::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0055",
+      "key": "TOOL_R2_TECH54::TECH-029::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0056",
+      "key": "TOOL_R2_TECH54::TECH-030::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0057",
+      "key": "TOOL_R2_TECH54::TECH-031::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0058",
+      "key": "TOOL_R2_TECH54::TECH-032::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0059",
+      "key": "TOOL_R2_TECH54::TECH-033::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0060",
+      "key": "TOOL_R2_TECH54::TECH-034::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0061",
+      "key": "TOOL_R2_TECH54::TECH-035::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0062",
+      "key": "TOOL_R2_TECH54::TECH-036::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0063",
+      "key": "TOOL_R2_TECH54::TECH-037::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0064",
+      "key": "TOOL_R2_TECH54::TECH-038::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0065",
+      "key": "TOOL_R2_TECH54::TECH-039::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0066",
+      "key": "TOOL_R2_TECH54::TECH-040::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0067",
+      "key": "TOOL_R2_TECH54::TECH-041::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0068",
+      "key": "TOOL_R2_TECH54::TECH-042::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0069",
+      "key": "TOOL_R2_TECH54::TECH-043::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0070",
+      "key": "TOOL_R2_TECH54::TECH-044::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0071",
+      "key": "TOOL_R2_TECH54::TECH-045::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0072",
+      "key": "TOOL_R2_TECH54::TECH-046::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0073",
+      "key": "TOOL_R2_TECH54::TECH-047::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0074",
+      "key": "TOOL_R2_TECH54::TECH-048::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0075",
+      "key": "TOOL_R2_TECH54::TECH-049::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0076",
+      "key": "TOOL_R2_TECH54::TECH-050::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0077",
+      "key": "TOOL_R2_TECH54::TECH-051::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0078",
+      "key": "TOOL_R2_TECH54::TECH-052::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0079",
+      "key": "TOOL_R2_TECH54::TECH-053::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    },
+    {
+      "unit_id": "B2.U0080",
+      "key": "TOOL_R2_TECH54::TECH-054::ROUTE",
+      "class": "NON_E00",
+      "input_rule": "本波只保存具名原TECH54功能、處置與原Consumer；非E00項按原EWI後延，不按尾碼與Q台帳join。",
+      "requiredness_from_rule": "",
+      "route_suffix": true
+    }
+  ],
+  "counts": {
+    "total": 54,
+    "e00": 8,
+    "non_e00": 46,
+    "with_requiredness": 0
+  }
+}

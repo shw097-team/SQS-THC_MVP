@@ -1,0 +1,23 @@
+{
+ "B4": {
+  "receiver": "B4.JOIN",
+  "accepted": 0,
+  "refused": 90,
+  "first_fail": "REQUIRES_MISSING:B1.RepoReadSet",
+  "basis": "B1 RepoReadSet not produced (B1 product WriteSet=[]); B4 JOIN cannot be satisfied"
+ },
+ "B5": {
+  "receiver": "B5.JOIN",
+  "accepted": 0,
+  "refused": 90,
+  "first_fail": "REQUIRES_MISSING:B2.ToolReadSet",
+  "basis": "B2 ToolReadSet product not produced; only DMP rows exist"
+ },
+ "B7": {
+  "receiver": "B7.JOIN",
+  "accepted": 0,
+  "refused": 90,
+  "first_fail": "REQUIRES_INCOMPLETE:four_outcomes",
+  "basis": "B4/B5/B6 outcomes absent; B7 Handoff-TT cannot be formed"
+ }
+}

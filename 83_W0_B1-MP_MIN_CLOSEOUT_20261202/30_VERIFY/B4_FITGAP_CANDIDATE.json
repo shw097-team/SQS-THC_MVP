@@ -1,0 +1,681 @@
+{
+ "schema": "SST.PH01.W0.B4.FitGap/1",
+ "units": 59,
+ "counts": {
+  "ACCEPTED_B3_READY": 9,
+  "PRESENT": 6,
+  "HOLD_SOURCE_ABSENT": 24,
+  "HOLD_SEMANTIC": 20
+ },
+ "rows": [
+  {
+   "unit_id": "B4.U0001",
+   "key": "REQ-06::AUTHOR-SPLIT-01",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0002",
+   "key": "REQ-06::AUTHOR-SPLIT-02",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0003",
+   "key": "REQ-06::AUTHOR-SPLIT-03",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0004",
+   "key": "REQ-06::AUTHOR-SPLIT-04",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0005",
+   "key": "REQ-06::AUTHOR-SPLIT-05",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0006",
+   "key": "REQ-06::AUTHOR-SPLIT-06",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0007",
+   "key": "REQ-18::AUTHOR-SPLIT-01",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0008",
+   "key": "REQ-18::AUTHOR-SPLIT-02",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0009",
+   "key": "REQ-18::AUTHOR-SPLIT-03",
+   "kind": "CHILD",
+   "fit": "ACCEPTED_B3_READY",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0010",
+   "key": "BASE-001",
+   "kind": "BASE",
+   "repo": "SQS-THC",
+   "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+   "path": "src/kernel/fsdt/__init__.py",
+   "blob": "c21ec7b7af3e3b24590a6bfb901702ad251503b3",
+   "bytes": 8033,
+   "raw_sha256": "27d9bfc69d4b1ee8cdc7ac8f375b4d2ff2c252ffde07a2e70bf5d947d91ea24a",
+   "missing": false,
+   "fit": "PRESENT",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0011",
+   "key": "BASE-002",
+   "kind": "BASE",
+   "repo": "SQS-THC",
+   "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+   "path": "src/kernel/temporal/__init__.py",
+   "blob": "de8eeba8443fe8e2c62d960103e0e846210e7878",
+   "bytes": 5047,
+   "raw_sha256": "3f47a38291077981af6edb5188afff3d1797994de6d81944c5ff4fea96708a91",
+   "missing": false,
+   "fit": "PRESENT",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0012",
+   "key": "BASE-003",
+   "kind": "BASE",
+   "repo": "SQS-THC",
+   "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+   "path": "src/kernel/knowledge/__init__.py",
+   "blob": "c9476a27102bf69e5bef4a0bdc212b01c2e973b7",
+   "bytes": 6721,
+   "raw_sha256": "4a569e01854104998f8ee55cf4be5bcaf1ded91682ab18b1ca91c1ebd0efce23",
+   "missing": false,
+   "fit": "PRESENT",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0013",
+   "key": "BASE-004",
+   "kind": "BASE",
+   "repo": "SQS-THC",
+   "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+   "path": "src/kernel/harness/__init__.py",
+   "blob": "1be286eb1352e3539a64dd42b9828539a7f8eac5",
+   "bytes": 7252,
+   "raw_sha256": "47051e7339dd9045c0aa92ac8e0f0f9d31c161077f97be3401492942cb13546b",
+   "missing": false,
+   "fit": "PRESENT",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0014",
+   "key": "BASE-005",
+   "kind": "BASE",
+   "repo": "SQS-THC",
+   "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+   "path": "src/kernel/capability/__init__.py",
+   "blob": "43a3a23fc7c64a7bdffc5db8f7efc56edd502673",
+   "bytes": 4448,
+   "raw_sha256": "c83d96a97a1ea528014b3e29d976678c021b421b7b24b7b44888850bcb60e0b6",
+   "missing": false,
+   "fit": "PRESENT",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0015",
+   "key": "BASE-006",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0016",
+   "key": "BASE-007",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0017",
+   "key": "BASE-008",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0018",
+   "key": "BASE-009",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0019",
+   "key": "BASE-010",
+   "kind": "BASE",
+   "repo": "SQS-THC",
+   "commit": "9a70501ad4bbf315c675894a7a58c0f98bf18f47",
+   "path": "adapters/xq-read-watch.yaml",
+   "blob": "6750125803ddb868c704bfcfbfbed274797a395f",
+   "bytes": 850,
+   "raw_sha256": "84e3ac67d77ce76987e368a644e98be66ce1fe64e3e347d0acf1f7b6d721096a",
+   "missing": false,
+   "fit": "PRESENT",
+   "reason": null
+  },
+  {
+   "unit_id": "B4.U0020",
+   "key": "BASE-011",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0021",
+   "key": "BASE-012",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0022",
+   "key": "BASE-013",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0023",
+   "key": "BASE-014",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0024",
+   "key": "BASE-015",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0025",
+   "key": "BASE-016",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0026",
+   "key": "BASE-017",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0027",
+   "key": "BASE-018",
+   "kind": "BASE",
+   "repo": null,
+   "commit": null,
+   "path": null,
+   "blob": null,
+   "bytes": null,
+   "raw_sha256": null,
+   "missing": true,
+   "fit": "HOLD_SOURCE_ABSENT",
+   "reason": "declared base path absent at the pinned commit"
+  },
+  {
+   "unit_id": "B4.U0028",
+   "key": "KERNEL:fsdt",
+   "kind": "KERNEL",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "kernel source present; original ten-rule ABI oracle not supplied"
+  },
+  {
+   "unit_id": "B4.U0029",
+   "key": "KERNEL:temporal",
+   "kind": "KERNEL",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "kernel source present; original ten-rule ABI oracle not supplied"
+  },
+  {
+   "unit_id": "B4.U0030",
+   "key": "KERNEL:knowledge",
+   "kind": "KERNEL",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "kernel source present; original ten-rule ABI oracle not supplied"
+  },
+  {
+   "unit_id": "B4.U0031",
+   "key": "KERNEL:harness",
+   "kind": "KERNEL",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "kernel source present; original ten-rule ABI oracle not supplied"
+  },
+  {
+   "unit_id": "B4.U0032",
+   "key": "KERNEL:capability",
+   "kind": "KERNEL",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "kernel source present; original ten-rule ABI oracle not supplied"
+  },
+  {
+   "unit_id": "B4.U0033",
+   "key": "FDA:watch_ui",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0034",
+   "key": "FDA:radar_signal",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0035",
+   "key": "FDA:xs_compile",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0036",
+   "key": "FDA:xs_backtest",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0037",
+   "key": "FDA:at_simulated_order",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0038",
+   "key": "FDA:broker_external_event_read",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0039",
+   "key": "FDA:broker_live_submit",
+   "kind": "FDA",
+   "fit": "HOLD_SOURCE_ABSENT",
+   "source": {
+    "repo": null,
+    "commit": null,
+    "path": null,
+    "blob": null,
+    "bytes": null,
+    "raw_sha256": null,
+    "missing": true
+   },
+   "reason": "slot identity kept; true external artefact/Reader absent"
+  },
+  {
+   "unit_id": "B4.U0040",
+   "key": "PROTECTED:CH-53",
+   "kind": "PROTECTED",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "PROTECTED original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0041",
+   "key": "PROTECTED:PLP-05",
+   "kind": "PROTECTED",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "PROTECTED original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0042",
+   "key": "PROTECTED:PLP-06",
+   "kind": "PROTECTED",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "PROTECTED original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0043",
+   "key": "PROTECTED:CH-05",
+   "kind": "PROTECTED",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "PROTECTED original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0044",
+   "key": "PROTECTED:CH-09",
+   "kind": "PROTECTED",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "PROTECTED original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0045",
+   "key": "PROTECTED:CH-11",
+   "kind": "PROTECTED",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "PROTECTED original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0046",
+   "key": "F14.MIN_STOP",
+   "kind": "RECOVERY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "RECOVERY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0047",
+   "key": "F14.FULL_DURABLE",
+   "kind": "RECOVERY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "RECOVERY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0048",
+   "key": "SEAM:S1 Source/Intent/Profile",
+   "kind": "AUTHORITY_SEAM",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY_SEAM original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0049",
+   "key": "SEAM:S2 PI→PD/ECP/TQAEP",
+   "kind": "AUTHORITY_SEAM",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY_SEAM original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0050",
+   "key": "SEAM:S3 Plan/Policy→HGK",
+   "kind": "AUTHORITY_SEAM",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY_SEAM original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0051",
+   "key": "SEAM:S4 Work→Hermes/Codex→World",
+   "kind": "AUTHORITY_SEAM",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY_SEAM original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0052",
+   "key": "SEAM:S5 Raw/Oracle→Checker/Publisher",
+   "kind": "AUTHORITY_SEAM",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY_SEAM original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0053",
+   "key": "AUTHORITY:R00 Human OWNER",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0054",
+   "key": "AUTHORITY:Original Policy/Issuer",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0055",
+   "key": "AUTHORITY:Hermes/Codex runner",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0056",
+   "key": "AUTHORITY:R09",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0057",
+   "key": "AUTHORITY:R13",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0058",
+   "key": "AUTHORITY:R16",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  },
+  {
+   "unit_id": "B4.U0059",
+   "key": "AUTHORITY:R18",
+   "kind": "AUTHORITY",
+   "fit": "HOLD_SEMANTIC",
+   "reason": "AUTHORITY original writer/reader semantics not yet bound"
+  }
+ ],
+ "real_base_neg": {
+  "case": "B4.NEG.BASE-010.DELETE_TARGET",
+  "expected": "BASE_ROW_MISSING",
+  "actual": "BASE_ROW_MISSING",
+  "verdict": "PASS",
+  "basis": "target removed from the resolved entry; checker refuses"
+ },
+ "receivers": {
+  "B6": {
+   "accepted": 0,
+   "refused": 59,
+   "first_fail": "REQUIRES_MISSING:edge_ref/authority_seam/physical_status",
+   "basis": "B4 rows carry fit disposition only; B6 edge fields not formed"
+  },
+  "B7": {
+   "accepted": 0,
+   "refused": 59,
+   "first_fail": "REQUIRES_MISSING:ref/digest/hold_set",
+   "basis": "B4 digest/hold_set not formed"
+  }
+ },
+ "claim": "FIT/AUTH candidate; no COMMIT; HOLD rows named"
+}

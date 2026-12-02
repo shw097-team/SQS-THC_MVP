@@ -1,0 +1,758 @@
+{
+ "schema": "SST.PH01.W0.E5MC.T1Ledger/1",
+ "checked_at": "2026-12-02T13:02:57+0800",
+ "pins": {
+  "B1": {
+   "path": "SST_PLP_PH01_W0_B1_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md",
+   "bytes": 266543,
+   "expected": "28437e1b249291f9a89c54c35c23fa11f515d1803c770d4a65e6b28f394f63f7",
+   "actual": "28437e1b249291f9a89c54c35c23fa11f515d1803c770d4a65e6b28f394f63f7",
+   "match": true
+  },
+  "B2": {
+   "path": "SST_PLP_PH01_W0_B2_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md",
+   "bytes": 12552061,
+   "expected": "acd3282319116142cf55b1bd7d109d1cf08a62907cd05dee8e65eef49554c340",
+   "actual": "acd3282319116142cf55b1bd7d109d1cf08a62907cd05dee8e65eef49554c340",
+   "match": true
+  },
+  "B3": {
+   "path": "SST_PLP_PH01_W0_B3_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md",
+   "bytes": 1577104,
+   "expected": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5",
+   "actual": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5",
+   "match": true
+  },
+  "B4": {
+   "path": "SST_PLP_PH01_W0_B4_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+   "bytes": 348822,
+   "expected": "15a74095f1f0855c9d3efeb0efb7897564fa175d43e3b70e454358f7981bc5ae",
+   "actual": "15a74095f1f0855c9d3efeb0efb7897564fa175d43e3b70e454358f7981bc5ae",
+   "match": true
+  },
+  "B5": {
+   "path": "SST_PLP_PH01_W0_B5_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+   "bytes": 423169,
+   "expected": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e",
+   "actual": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e",
+   "match": true
+  },
+  "B6": {
+   "path": "SST_PLP_PH01_W0_B6_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+   "bytes": 615677,
+   "expected": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+   "actual": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+   "match": true
+  },
+  "B7": {
+   "path": "SST_PLP_PH01_W0_B7_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+   "bytes": 125574,
+   "expected": "a78f3dc38f410bd9e72b247cc8de0853820b4d397ae4401ee51bd3c3ef2d0a55",
+   "actual": "a78f3dc38f410bd9e72b247cc8de0853820b4d397ae4401ee51bd3c3ef2d0a55",
+   "match": true
+  },
+  "B8": {
+   "path": "SST_PLP_PH01_W0_B8_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md",
+   "bytes": 121378,
+   "expected": "fdd364a767dcfad1f12d56884c779a9b9a592e4b667cadc54ac7ec30fbb3efe8",
+   "actual": "fdd364a767dcfad1f12d56884c779a9b9a592e4b667cadc54ac7ec30fbb3efe8",
+   "match": true
+  }
+ },
+ "documents": {
+  "plan": {
+   "path": "SST_PLP_PH01_W0_B0-B8\\SST_PH01_W0_B1-MP_全量阻斷清查_成熟技術替代_必要性取捨暨最小收斂結案工程_方案.md",
+   "bytes": 253578,
+   "expected": "c190243db19355b7e560243991049b0d809302a9fc0c147b96d1f1a3f4eb27f2",
+   "actual": "c190243db19355b7e560243991049b0d809302a9fc0c147b96d1f1a3f4eb27f2",
+   "match": true
+  },
+  "control": {
+   "bytes": 19602,
+   "sha256": "b452d26cf8ed438090dae8cb386ec8122d691e9ab172bbb4222ceaa700de0056"
+  },
+  "prompt": {
+   "bytes": 3794,
+   "sha256": "91ace1fb8a408d6c5d9119b51067e1c99d45382bcec908fea20cdc879bf3707e"
+  }
+ },
+ "a6": {
+  "A6-B2DMP-R1-20261201-02.signed.json": {
+   "file": "SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\A6-B2DMP-R1-20261201-02.signed.json",
+   "a6_id": "A6-B2DMP-R1-20261201-02",
+   "window_id": "WIN-ac9fc8bc5560",
+   "ops_used": 1,
+   "signed_at": "2026-12-01T22:55:23+0800",
+   "payload_sha_match": true,
+   "ed25519_over_payload": true,
+   "candidates": {
+    "dmp_r1": {
+     "recorded": "c8642ffd0832e3bbd36f55bbb15e5cc93fce284daf0b771de726a0fa9a1f1220",
+     "actual": "c8642ffd0832e3bbd36f55bbb15e5cc93fce284daf0b771de726a0fa9a1f1220",
+     "exists": true,
+     "match": true
+    },
+    "applied": {
+     "recorded": "6c6b2d47d5e31de3bc4158c169714319a0ebbf6fca2986f1518bffa099fda7ef",
+     "actual": "3f4f8bc93ed36d4a8908e56c6d21bcb103a9c8b79777283977481dade8a9ee49",
+     "exists": true,
+     "match": false
+    }
+   },
+   "scope": [
+    "B2_REQUIREDNESS_AND_ROUTE_ONLY"
+   ],
+   "counts": {
+    "adopted": 124,
+    "hold": 40
+   },
+   "r12_release": null
+  },
+  "A6-B3DMP-R4-20261201-03.signed.json": {
+   "file": "SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\dmp\\A6-B3DMP-R4-20261201-03.signed.json",
+   "a6_id": "A6-B3DMP-R4-20261201-03",
+   "window_id": "WIN-ac9fc8bc5560",
+   "ops_used": 3,
+   "signed_at": "2026-12-01T22:56:42+0800",
+   "payload_sha_match": true,
+   "ed25519_over_payload": true,
+   "candidates": {
+    "dmp_r4": {
+     "recorded": "b57002cb81217e11883debc99f6b5c19228ed03a1872b2816e3260a27c53deb5",
+     "actual": "b57002cb81217e11883debc99f6b5c19228ed03a1872b2816e3260a27c53deb5",
+     "exists": true,
+     "match": true
+    },
+    "a5_semantic": {
+     "recorded": "b692c5f526645dd1cd284de931c29bc470904c2850ab84b8fbb8067ccf177745",
+     "actual": "b692c5f526645dd1cd284de931c29bc470904c2850ab84b8fbb8067ccf177745",
+     "exists": true,
+     "match": true
+    },
+    "draft_reconcile": {
+     "recorded": "e08e2e20db4707982f0cf4cd72f93ea2588b3a2793504bb2c8c8fb9059b4ec72",
+     "actual": "e08e2e20db4707982f0cf4cd72f93ea2588b3a2793504bb2c8c8fb9059b4ec72",
+     "exists": true,
+     "match": true
+    }
+   },
+   "scope": [
+    "B3_IN_MEMORY_JOIN_CHILD_ROUTE",
+    "B3_PRODUCT_CONSTRUCTION_READY_SUBSET"
+   ],
+   "counts": {
+    "ready": 90,
+    "pointer_hold": 220
+   },
+   "r12_release": {
+    "released": true,
+    "basis": "draft reconcile complete; same-candidate A5 PASS_SEMANTIC; this signature is the new construction authorisation",
+    "limits": [
+     "product COMMIT only after the five preconditions",
+     "POINTER rows stay HOLD until the source supplies a value"
+    ]
+   }
+  }
+ },
+ "e5_freeze": {
+  "tsv_rows": 33,
+  "missing": [],
+  "mismatch": [],
+  "freeze_json_member_count": 33,
+  "declared_evidence_digest": "53be1324fabba4a56cc8ca267ef4a5d630bd33ad1bc86c2bfabe178351f0358b",
+  "recomputed_digest": "53be1324fabba4a56cc8ca267ef4a5d630bd33ad1bc86c2bfabe178351f0358b",
+  "digest_match": true,
+  "frozen_at": "2026-12-02T11:29:52+0800"
+ },
+ "base_e4": {
+  "HOLD": 164,
+  "HOLD_ABI_UNBOUND": 73,
+  "HOLD_BASELINE_NOT_VALID": 279,
+  "HOLD_DENY_INVARIANT_CONSTANT": 6,
+  "HOLD_FIXTURE_CONSTRUCTED": 63,
+  "HOLD_FUO_NOT_QUALIFIED": 5,
+  "HOLD_ORACLE_UNBOUND": 57,
+  "HOLD_ORIGINAL_ARTEFACT_ABSENT": 12,
+  "HOLD_ORIGINAL_AUDIT_ABSENT": 16,
+  "HOLD_PARITY_NOT_CLAIMED": 6,
+  "HOLD_R12_NO_NEW_AUTHORISATION": 752,
+  "HOLD_REQUIRES_INCOMPLETE": 3,
+  "HOLD_SOURCE_UNBOUND": 69,
+  "HOLD_TARGET_UNRESOLVED": 6,
+  "PASS": 2766,
+  "PASS_REFUSAL": 53,
+  "PASS_SOURCE_BOUND": 117
+ },
+ "causes": {
+  "HOLD_R12_NO_NEW_AUTHORISATION": 752,
+  "HOLD_BASELINE_NOT_VALID": 278,
+  "HOLD_ABI_UNBOUND": 73,
+  "HOLD_SOURCE_UNBOUND": 69,
+  "HOLD_FIXTURE_CONSTRUCTED": 63,
+  "HOLD_ORACLE_UNBOUND": 57,
+  "HOLD_UNCLASSIFIED": 34,
+  "HOLD_ORIGINAL_AUDIT_ABSENT": 16,
+  "HOLD_ORIGINAL_ARTEFACT_ABSENT": 12,
+  "HOLD_ORACLE_B2F05": 6,
+  "HOLD_PARITY_NOT_CLAIMED": 6,
+  "HOLD_TARGET_UNRESOLVED": 5,
+  "HOLD_FUO_NOT_QUALIFIED": 5,
+  "HOLD_DENY_INVARIANT_CONSTANT": 4,
+  "HOLD_REQUIRES_INCOMPLETE": 3,
+  "HOLD_CANDIDATE_NOT_RATIFIED": 2,
+  "HOLD_COMPOSITE_TRUNCATED_IN_SOURCE": 2,
+  "HOLD_CONSTRUCTIVE_NEG": 1
+ },
+ "b2_recheck": {
+  "verdicts": {
+   "HOLD_COMPOSITE_TRUNCATED_IN_SOURCE": 2,
+   "HOLD_ORACLE_B2F05": 6,
+   "HOLD_UNCLASSIFIED": 34,
+   "PASS_DMP_COMPOSITE_PENDING_A6": 2,
+   "PASS_DMP_QLF_FULL_COMPOSITE": 66,
+   "PASS_REFUSAL_DMP_ROUTE_PENDING_A6": 54
+  },
+  "moved_to_pass": 122,
+  "changed": [
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-005__ROW_623",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REFERENCE_ONLY",
+    "carrier_cell": "REFERENCE_ONLY"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-006__ROW_624",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-007__ROW_625",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-008__ROW_626",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-013__ROW_631",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_FOR_PROVIDER",
+    "carrier_cell": "EVAL_ONLY_FOR_PROVIDER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-015__ROW_633",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED",
+    "carrier_cell": "BASE_REQUIRED"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-016__ROW_634",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_AS_FORMAT",
+    "carrier_cell": "EVAL_ONLY_AS_FORMAT"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-019__ROW_637",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_WHEN_NEED",
+    "carrier_cell": "EVAL_ONLY_WHEN_NEED"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-020__ROW_638",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-021__ROW_639",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "DEFER_UNTIL_GAP",
+    "carrier_cell": "DEFER_UNTIL_GAP"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-022__ROW_640",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_OPTIONAL",
+    "carrier_cell": "EVAL_ONLY_OPTIONAL"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-023__ROW_641",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BLOCKED_REPO",
+    "carrier_cell": "BLOCKED_REPO"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-024__ROW_642",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_LOGICAL",
+    "carrier_cell": "BASE_REQUIRED_LOGICAL"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-025__ROW_643",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AS_STUDY_SURFACE",
+    "carrier_cell": "BASE_REQUIRED_AS_STUDY_SURFACE"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-026__ROW_644",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-027__ROW_645",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_WHEN_GAP",
+    "carrier_cell": "EVAL_ONLY_WHEN_GAP"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-028__ROW_646",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_ALTERNATIVE",
+    "carrier_cell": "EVAL_ONLY_ALTERNATIVE"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-029__ROW_647",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-030__ROW_648",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_AFTER_BASELINE",
+    "carrier_cell": "EVAL_ONLY_AFTER_BASELINE"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-035__ROW_653",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-036__ROW_654",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-037__ROW_655",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-038__ROW_656",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AUTHORITY",
+    "carrier_cell": "BASE_REQUIRED_AUTHORITY"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-040__ROW_658",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "HOLD_COMPOSITE_TRUNCATED_IN_SOURCE",
+    "unit_cell": "REUSE_EXISTING_PROVIDER_FIRST / FDA_FO…",
+    "carrier_cell": "REUSE_EXISTING_PROVIDER_FIRST / FDA_FO…"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-041__ROW_659",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_CONDITIONAL",
+    "carrier_cell": "EVAL_ONLY_CONDITIONAL"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-042__ROW_660",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-043__ROW_661",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-044__ROW_662",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "HOLD_COMPOSITE_TRUNCATED_IN_SOURCE",
+    "unit_cell": "REUSE_INTERNAL_FIRST / GOVERNED_PA…",
+    "carrier_cell": "REUSE_INTERNAL_FIRST / GOVERNED_PA…"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-045__ROW_663",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_ADAPTER",
+    "carrier_cell": "EVAL_ONLY_ADAPTER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-047__ROW_665",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_UNTIL_REPO",
+    "carrier_cell": "EVAL_ONLY_UNTIL_REPO"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-049__ROW_667",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REFERENCE_STANDARD",
+    "carrier_cell": "REFERENCE_STANDARD"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-052__ROW_670",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_STD_TEST_FIRST",
+    "carrier_cell": "REUSE_STD_TEST_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-053__ROW_671",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "DEFER_UNTIL_REPO",
+    "carrier_cell": "DEFER_UNTIL_REPO"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q1__TOOL_R2_TECH54__TECH-054__ROW_672",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "DEFER_BY_DEFAULT",
+    "carrier_cell": "DEFER_BY_DEFAULT"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-005__ROW_1143",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REFERENCE_ONLY",
+    "carrier_cell": "REFERENCE_ONLY"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-006__ROW_1144",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-007__ROW_1145",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AS_ADAPTER",
+    "carrier_cell": "BASE_REQUIRED_AS_ADAPTER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-008__ROW_1146",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-013__ROW_1151",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_FOR_PROVIDER",
+    "carrier_cell": "EVAL_ONLY_FOR_PROVIDER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-015__ROW_1153",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED",
+    "carrier_cell": "BASE_REQUIRED"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-016__ROW_1154",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_AS_FORMAT",
+    "carrier_cell": "EVAL_ONLY_AS_FORMAT"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-019__ROW_1157",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_WHEN_NEED",
+    "carrier_cell": "EVAL_ONLY_WHEN_NEED"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-020__ROW_1158",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-021__ROW_1159",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "DEFER_UNTIL_GAP",
+    "carrier_cell": "DEFER_UNTIL_GAP"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-022__ROW_1160",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_OPTIONAL",
+    "carrier_cell": "EVAL_ONLY_OPTIONAL"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-023__ROW_1161",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BLOCKED_REPO",
+    "carrier_cell": "BLOCKED_REPO"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-024__ROW_1162",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_LOGICAL",
+    "carrier_cell": "BASE_REQUIRED_LOGICAL"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-025__ROW_1163",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AS_STUDY_SURFACE",
+    "carrier_cell": "BASE_REQUIRED_AS_STUDY_SURFACE"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-026__ROW_1164",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_INTERNAL_FIRST",
+    "carrier_cell": "REUSE_INTERNAL_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-027__ROW_1165",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_WHEN_GAP",
+    "carrier_cell": "EVAL_ONLY_WHEN_GAP"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-028__ROW_1166",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_ALTERNATIVE",
+    "carrier_cell": "EVAL_ONLY_ALTERNATIVE"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-029__ROW_1167",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_NATIVE_FIRST",
+    "carrier_cell": "REUSE_NATIVE_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-030__ROW_1168",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_AFTER_BASELINE",
+    "carrier_cell": "EVAL_ONLY_AFTER_BASELINE"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-035__ROW_1173",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-036__ROW_1174",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-037__ROW_1175",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_COMPARATOR",
+    "carrier_cell": "EVAL_ONLY_COMPARATOR"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-038__ROW_1176",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "BASE_REQUIRED_AUTHORITY",
+    "carrier_cell": "BASE_REQUIRED_AUTHORITY"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-040__ROW_1178",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_EXISTING_PROVIDER_FIRST / FDA_FOR_PAPER_ONLY",
+    "carrier_cell": "REUSE_EXISTING_PROVIDER_FIRST / FDA_FOR_PAPER_ONLY"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-041__ROW_1179",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_CONDITIONAL",
+    "carrier_cell": "EVAL_ONLY_CONDITIONAL"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-042__ROW_1180",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-043__ROW_1181",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_RESEARCH",
+    "carrier_cell": "EVAL_ONLY_RESEARCH"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-044__ROW_1182",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_INTERNAL_FIRST / GOVERNED_PAPER_SHADOW_ONLY",
+    "carrier_cell": "REUSE_INTERNAL_FIRST / GOVERNED_PAPER_SHADOW_ONLY"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-045__ROW_1183",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_ADAPTER",
+    "carrier_cell": "EVAL_ONLY_ADAPTER"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-047__ROW_1185",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "EVAL_ONLY_UNTIL_REPO",
+    "carrier_cell": "EVAL_ONLY_UNTIL_REPO"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-049__ROW_1187",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REFERENCE_STANDARD",
+    "carrier_cell": "REFERENCE_STANDARD"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-052__ROW_1190",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "REUSE_STD_TEST_FIRST",
+    "carrier_cell": "REUSE_STD_TEST_FIRST"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-053__ROW_1191",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "DEFER_UNTIL_REPO",
+    "carrier_cell": "DEFER_UNTIL_REPO"
+   },
+   {
+    "case_id": "B2.POS.R3-REGISTRY-Q2__TOOL_R2_TECH54__TECH-054__ROW_1192",
+    "before": "PASS_DMP_QLF_PENDING_A6",
+    "after": "PASS_DMP_QLF_FULL_COMPOSITE",
+    "unit_cell": "DEFER_BY_DEFAULT",
+    "carrier_cell": "DEFER_BY_DEFAULT"
+   }
+  ]
+ },
+ "tally": {
+  "cases": 4447,
+  "pass": 3059,
+  "hold": 1388,
+  "fail": 0,
+  "sum": 4447,
+  "per_batch": {
+   "B1": {
+    "pass": 30,
+    "hold": 30
+   },
+   "B2": {
+    "pass": 2888,
+    "hold": 42
+   },
+   "B3": {
+    "hold": 752
+   },
+   "B4": {
+    "hold": 99,
+    "pass": 37
+   },
+   "B5": {
+    "hold": 124,
+    "pass": 52
+   },
+   "B6": {
+    "pass": 41,
+    "hold": 268
+   },
+   "B7": {
+    "pass": 11,
+    "hold": 31
+   },
+   "B8": {
+    "hold": 42
+   }
+  }
+ },
+ "comparison": {
+  "a6_tally_state": {
+   "pass": 3061,
+   "hold": 1386
+  },
+  "e7": {
+   "pass": 3060,
+   "hold": 1385,
+   "fail": 2
+  },
+  "delta_vs_a6": {
+   "pass": -2,
+   "nonpass": 2
+  }
+ },
+ "owner_window": {
+  "window_id": "WIN-fbf0c1b236dc",
+  "state": "CLOSED",
+  "ops_used": 2,
+  "max_ops": 12,
+  "expires_at": 1796200187,
+  "task_id": "SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202"
+ },
+ "claim": "read-only reconciliation; no product effect, no COMMIT, no adoption"
+}

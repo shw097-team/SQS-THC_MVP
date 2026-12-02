@@ -1,0 +1,42 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-3c992ed57d0b",
+  "issued_at": "2026-12-02T13:28:22+0800",
+  "a6_id": "A6-B5COMMIT-20261202-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT\\candidates\\WheelAdmissionPlan.draft.md",
+    "sha256": "f748cda28b642bba0ca5830d71415c08c434eb7e4dab19006c0657219b01bab0"
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/WheelAdmissionPlan.draft.md"
+  ],
+  "output_root": "~/SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 85,
+   "HOLD_NO_B2_ROW": 5,
+   "JOIN_ACCEPTED": 26,
+   "HOLD_MISSING_REQUIREDNESS": 54
+  }
+ },
+ "payload_sha256": "81a6f65a13db57b12a01183b36e92029c769113918ad7b3183287a04f647c1e7",
+ "signature_hex": "635a9aa77f1cb275a4ac3cd6d64ce6f6480eacd0441b5f5bc75e2465fa0ed5c04928271c36b719173b8753a788d9d044e87bf52ede8f52296eec2b768d687706",
+ "window_id": "WIN-3c992ed57d0b",
+ "ops_used": 2,
+ "signed_at": "2026-12-02T13:28:22+0800"
+}
