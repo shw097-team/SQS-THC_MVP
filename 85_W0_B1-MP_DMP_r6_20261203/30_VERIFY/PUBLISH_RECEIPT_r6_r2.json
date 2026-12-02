@@ -1,0 +1,52 @@
+{
+ "schema": "SST.PH01.W0.PUBLISH_RECEIPT/1",
+ "claim": "publication record only; not an acceptance, not R18 release authority beyond the named scope",
+ "at": "2026-12-03T00:52:00+08:00",
+ "window_id": "WIN-098188a241a2",
+ "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+ "branch": "main",
+ "push": {
+  "from_commit": "a147681a12799beea5a98d93b0fbacb0035c20b7",
+  "to_commit": "547010c95d50200926b31b494b6fe22513a6e9ba",
+  "fast_forward": true,
+  "force": false,
+  "files_changed": 18,
+  "credential_source": "C:\\Projects\\Agent_Workspace\\API KEY\\GITHUB-REPO_SHW097-4.txt",
+  "credential_handling": "inline git credential helper read the named file; never printed, never in argv/URL/log/worktree/commit"
+ },
+ "remote_readback": {
+  "method": "GitHub contents API at the pushed commit, anonymous, base64-decoded and re-hashed",
+  "verified": [
+   {
+    "path": "85_W0_B1-MP_DMP_r6_20261203/products/FHSConsumerExitEdge.draft.v3.md",
+    "bytes": 119418,
+    "sha256": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5"
+   },
+   {
+    "path": "85_W0_B1-MP_DMP_r6_20261203/products/W0Handoff-TT.draft.v5.md",
+    "bytes": 136708,
+    "sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a"
+   },
+   {
+    "path": "85_W0_B1-MP_DMP_r6_20261203/60_CLOSEOUT/PRODUCTS.json",
+    "bytes": 8087
+   },
+   {
+    "path": "85_W0_B1-MP_DMP_r6_20261203/40_OPS/A6-B6COMMIT-V3-20261203-01.signed.json",
+    "bytes": 1555
+   },
+   {
+    "path": "85_W0_B1-MP_DMP_r6_20261203/40_OPS/A6-B7COMMIT-V5-20261203-01.signed.json",
+    "bytes": 1454
+   }
+  ],
+  "note": "5/5 readback sha256 equal local bytes; both product shas equal the sha256 pinned inside their A6 bodies"
+ },
+ "not_published": [
+  "K 私有規格與 P/SΔ/DMP 原件",
+  "window.token、owner key、任何 PAT 副本",
+  "原始受限來源與金融資料",
+  "未受權後波效果"
+ ],
+ "receipt_self_reference": "not inside commit 547010c; a later separate increment"
+}

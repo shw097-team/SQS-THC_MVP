@@ -1,0 +1,34 @@
+{
+ "schema": "SST.PH01.W0.PUBLISH_RECEIPT/1",
+ "claim": "publication record only; not an acceptance, not R18 release authority beyond the named scope",
+ "at": "2026-12-03T00:21:28+08:00",
+ "window_id": "WIN-098188a241a2",
+ "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+ "branch": "main",
+ "push": {
+  "from_commit": "c59b8b1e41cf0628bf5b15dbd93e90b53d01d774",
+  "to_commit": "a147681a12799beea5a98d93b0fbacb0035c20b7",
+  "fast_forward": true,
+  "force": false,
+  "files_added": 22,
+  "credential_source": "C:\\\\Projects\\\\Agent_Workspace\\\\API KEY\\\\GITHUB-REPO_SHW097-4.txt",
+  "credential_handling": "read by an inline git credential helper from the named file; never printed, never placed in argv, URL, log, working tree or commit"
+ },
+ "remote_readback": {
+  "method": "GitHub contents API at the pushed commit, anonymous, content base64-decoded and re-hashed",
+  "verified": [
+   {"path": "85_W0_B1-MP_DMP_r6_20261203/products/WheelAdmissionPlan.draft.v6.md", "bytes": 89009, "sha256": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857"},
+   {"path": "85_W0_B1-MP_DMP_r6_20261203/products/W0Handoff-TT.draft.v4.md", "bytes": 136703, "sha256": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a"},
+   {"path": "85_W0_B1-MP_DMP_r6_20261203/60_CLOSEOUT/PRODUCTS.json", "bytes": 6387, "sha256": "596972aa001c647f"},
+   {"path": "85_W0_B1-MP_DMP_r6_20261203/40_OPS/A6-B7COMMIT-V4-20261203-01.signed.json", "bytes": 1483, "sha256": "28b069eb963b7668"}
+  ],
+  "note": "every readback sha256 equals the local bytes; the two product shas equal the sha256 pinned inside their A6 bodies"
+ },
+ "not_published": [
+  "K 內私有規格與 P/SΔ/DMP 原件",
+  "window.token、owner key、任何 PAT 副本",
+  "raw 原始來源與受限金融資料",
+  "任何未受權的後波效果"
+ ],
+ "receipt_self_reference": "this receipt is NOT inside commit a147681; it is a later, separate increment so that the commit it describes is already fixed"
+}
