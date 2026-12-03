@@ -12,7 +12,7 @@
 | 1 | B0–B8 當期必要原義務全部接受 | **未成立** |
 | 2 | 四 Outcome 真原義、原 Writer、Consumer | 僅 draft，未接受 |
 | 3 | 獨立 `WheelAdmissionPlan` | 僅 v6 draft |
-| 4 | B7 `W0Handoff-TT` | 僅 v6 draft（hold_set 437/453 已 exact） |
+| 4 | B7 `W0Handoff-TT` | 僅 v7 draft（hold_set 437/453 已 exact；382→331 已更正） |
 | 5 | B8 `AuthorReadback`／`FindingSet` | 控制已判、審計 0/16 未執行 |
 | 6 | 適用原 Reader／R16 | **未綁**（`H-R16`） |
 | 7 | 同候選 raw／合法交付／W1 真讀回 | 交付已推；W1 讀回未成立 |

@@ -17,7 +17,7 @@
 | B8 五控制 | `30_VERIFY/B8_CONTROL_CHECK.json` | F01 24/24、F02 63/63、F03 OPEN、A01A16 BOUND |
 | B8 審計矩陣 | `30_VERIFY/B8_AUDIT_MATRIX.json` | A01–A16 16/16 綁定、0/16 執行；F02 dispatch 126 |
 | F03 提案 | `60_CLOSEOUT/proposals/PD_PATCH_F03_PROPOSAL.md` | `PROPOSAL_NOT_ADOPTED`（規格層，非產品） |
-| 發布收據 | `30_VERIFY/PUBLISH_RECEIPT_r7.json`、`_r8.json` | commit 固定連結見檔內 |
+| 發布收據 | `30_VERIFY/PUBLISH_RECEIPT_r7.json`、`_r8.json`、`_r9.json` | commit 固定連結見檔內 |
 
 ## 2｜新 session 開工順序
 

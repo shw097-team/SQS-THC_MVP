@@ -1,7 +1,7 @@
 {
  "wave": "85_W0_B1-MP_DMP_r6_20261203",
- "round": 13,
- "files": 104,
+ "round": 14,
+ "files": 105,
  "members": [
   {
    "path": "10_CODE/a5_struct.py",
@@ -97,6 +97,11 @@
    "path": "10_CODE/native_sign.py",
    "bytes": 7475,
    "sha256": "64a0aa2fc6b915bc0f298b3b7032bfd9cdb70096c7a7ee53b5b65203138d3c13"
+  },
+  {
+   "path": "10_CODE/publish_r10.sh",
+   "bytes": 3313,
+   "sha256": "2bc0ba624ad477998fefa44743ae40a7afecfd9ae8d8793ec178ec8fbca39703"
   },
   {
    "path": "10_CODE/publish_r7.sh",
@@ -320,13 +325,13 @@
   },
   {
    "path": "60_CLOSEOUT/CLOSEOUT.md",
-   "bytes": 6714,
-   "sha256": "02471b7df9b046febc91e4e18da695e5f16eab4c938566f60dbdf408807787ef"
+   "bytes": 6736,
+   "sha256": "50af7f03600cc09e9cf59cece456f31eb911522fcaf2c7974e22f6921e27c0c4"
   },
   {
    "path": "60_CLOSEOUT/HANDOFF.md",
-   "bytes": 3345,
-   "sha256": "5aa5ca0ff42f3f52f9a85c03abe73f0176578bea6d3eb5b8ca32a03309b06f0d"
+   "bytes": 3358,
+   "sha256": "a71fe7114b0a60e359332a676e0c03a7d7a05778db44c847da9efb35979d4f7d"
   },
   {
    "path": "60_CLOSEOUT/HANDOFF_DMP_r6.md",
