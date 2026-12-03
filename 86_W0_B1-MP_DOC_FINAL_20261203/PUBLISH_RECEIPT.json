@@ -5,9 +5,9 @@
   "branch": "main",
   "base_commit": "f11d26afecfe3b62f3dd7d975b345a2c3dbfbc68",
   "target_dir": "86_W0_B1-MP_DOC_FINAL_20261203",
-  "commit": "0832b7ae74b2c05f4a693743f529aafa02fa1970",
-  "tree": "aaf8516e82a035522afbcefe706a32f17d82fa95",
-  "published_at": "2026-12-03T11:27:00+08:00",
+  "commit": "8ec1c53d9f7842fa8ec720c8887d3400e73586ea",
+  "tree": "c360fb7f58d6ab9c7dbd5cfaed6a94e85f103785",
+  "published_at": "2026-12-03T11:30:00+08:00",
   "files": [
     {
       "name": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
