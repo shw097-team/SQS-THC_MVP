@@ -5,9 +5,9 @@
   "branch": "main",
   "base_commit": "f11d26afecfe3b62f3dd7d975b345a2c3dbfbc68",
   "target_dir": "86_W0_B1-MP_DOC_FINAL_20261203",
-  "commit": "a53b04c89162eeb8af2e010f51be3be2eacdaf84",
-  "tree": "b8101f4188af94dc84cad52de2c812289ec931fc",
-  "published_at": "2026-12-03T11:24:00+08:00",
+  "commit": "0832b7ae74b2c05f4a693743f529aafa02fa1970",
+  "tree": "aaf8516e82a035522afbcefe706a32f17d82fa95",
+  "published_at": "2026-12-03T11:27:00+08:00",
   "files": [
     {
       "name": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
@@ -38,7 +38,7 @@
       "scope": "evidence-b",
       "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_B_終審修補採納發布.md",
       "local_sha256": "a945dec6825820166d051350ac646c58d7b032399725e15c2e1e72dfe33201f3",
-      "raw_sha256": "0a53faeb9e603acea61e5ded78b6e57d32f73a15c5e3867c324840f6757b489e",
+      "raw_sha256": "e763e40be9ea89ab3399a641d6e952cb98df1d5bd4c8912709b18381a38d02a7",
       "readback": "PASS"
     }
   ],
