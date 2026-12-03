@@ -1,0 +1,57 @@
+{
+  "schema": "SST.PH01.W0.B1MP.A6_RECEIPT/1",
+  "decision_id": "A6-B1MP-R5-20261203-02",
+  "decision": "OWNER_DECLARED_MAIN_USE_AND_EXECUTION",
+  "scope": "B1-MP_DOCUMENT_AND_HERMES_NAVIGATION",
+  "candidate": {
+    "document_id": "SST_PLP_PH01_W0_B1-MP",
+    "version": "2026-12-03_r5_HERMES_FINAL",
+    "path": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+    "bytes": 158781,
+    "sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3",
+    "unchanged_since": "A6-B1MP-R5-20261203-01（本次宣達不改正文 bytes）"
+  },
+  "owner_declaration": {
+    "issuer_kind": "HUMAN_OWNER_DIRECT",
+    "quote": "把升級修補新版 SST_PLP_PH01_W0_B1-MP，直接升格、宣達為「主用 & 授權可執行施工」。",
+    "declared_at": "2026-12-03T12:35:00+08:00",
+    "effect": "升格為「主用」並宣達「授權可執行施工」：r5 為唯一 B1-MP 文件主用版本，可作 HERMES 產品施工的執行合同與導航。",
+    "authority_level": "OWNER（直接宣達，非受委派記錄者）"
+  },
+  "relationship": {
+    "same_candidate_as": "A6-B1MP-R5-20261203-01",
+    "elevates": "A6-01 的 issuer 基礎由「委派授權＋HERMES 記錄」升為「OWNER 直接宣達」；不新增任何產品 effect",
+    "a5_unchanged": "A5-B1MP-R5-20261203-01（同候選 100/100；正文未變故不重簽）",
+    "second_layer": "HERMES 終審 63/63；反證 10/10 拒絕（同候選）"
+  },
+  "conditions_still_required": [
+    "產品 A5（原分離 Checker 逐案語義）",
+    "產品 A6（原具權 issuer 對 exact payload）",
+    "Grant（具體 effect／scope／Host／WriteSet／epoch）",
+    "R16（真 principal 四負控、最新同候選 verdict）",
+    "B3 R12 三前置",
+    "原 Oracle／DOC14／A01–16 原文",
+    "第三方 Source／FDA／Kernel 授權"
+  ],
+  "not_authorized": [
+    "產品 ACCEPTED／READY 宣稱",
+    "W0_COMPLETE",
+    "W1 施工效果",
+    "金融 order/replace/cancel（FIN_ORDER=DENY）",
+    "部署、權限、ACL、散布權變更",
+    "代簽任何原具權 payload",
+    "繞過 R12／R16／SoD"
+  ],
+  "product_status_at_declaration": {
+    "W0": "W0_PARTIAL（七件 0/7）",
+    "W1": "W1_NOT_ADMITTED",
+    "FIN_ORDER": "DENY",
+    "product_active": "B1-B3 r7; B4-B8 r4; B0 r34",
+    "product_last_good": "unchanged"
+  },
+  "effective_at": "2026-12-03T12:35:00+08:00",
+  "publication": {
+    "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+    "status": "see PUBLISH_RECEIPT.json"
+  }
+}

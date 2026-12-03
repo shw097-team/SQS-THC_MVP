@@ -86,6 +86,7 @@ J1 §5.1–5.15／§10（`CR_OPEN-001`、HO-02–17）、J2 RC01–10／H1–H17
 | 第二層 | `hermes_final_review.py`／63 checks／0 failed；`HERMES_FINAL_REVIEW.json` |
 | 反證 | 10／10 被拒；`A5_NEGATIVE_CONTROLS.json` |
 | A6 | `A6-B1MP-R5-20261203-01`／`ADOPT_DOCUMENT_BOUNDED`／`B1-MP_DOCUMENT_AND_HERMES_NAVIGATION` |
+| OWNER 宣達 | `A6-B1MP-R5-20261203-02`／`OWNER_DECLARED_MAIN_USE_AND_EXECUTION`／`2026-12-03T12:35+08`；OWNER 原文「直接升格、宣達為『主用 & 授權可執行施工』」；候選不變（`d95604c7…`），故 A5／終審／反證不重簽 |
 | 唯一入口 | `00_唯一入口_主用_20261203_r5.md` |
 | 發布 | `87_W0_B1-MP_HERMES_FINAL_20261203/`；實際 commit／raw／readback 見 `PUBLISH_RECEIPT.json` |
 | 未上推 | `LOCAL_ONLY` 原 maps（`UNIT_CASE_MAP_*`）、B6 126 明細、原 raw、秘密、受限金融資料 |
@@ -98,6 +99,7 @@ J1 §5.1–5.15／§10（`CR_OPEN-001`、HO-02–17）、J2 RC01–10／H1–H17
 4. 未改 K（唯讀）、未動產品 current／LastGood、未改任何已簽 payload。
 5. 文件 A5／A6 只覆蓋文件與 HERMES 導航；`W0_PARTIAL`／`W1_NOT_ADMITTED`／`FIN_ORDER=DENY` 不變。
 6. r4 的 K 內投影（`知識庫/.../SST_PLP_PH01_W0_B1-MP_CODEX_FINAL_20261203/`）仍指向 r4；K 為唯讀，r5 歸檔需原 K 寫入權，本輪不做。
+7. 本宣達（A6-02）只授予「以 r5 為施工合同開工」，**未啟動產品波**：產品 A5／A6／Grant／R16／R12 仍需在原權位下另行成立；`W0_PARTIAL`（0/7）與 `W1_NOT_ADMITTED` 不因宣達改變。
 
 ## B.10 停止點
 
