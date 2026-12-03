@@ -103,3 +103,21 @@
 
 可主張：舊 exact-set 收據綁錯世代且檢查器釘到已刪檔名（已修並以真 current 重生成、13/13）；7 個 B4 資產的 `func`／`phys` 已實際執行且零副作用（有正控與元控制）；F01／F02 在活動規格已封閉且判定可重跑；A01–A16 原文已依 sha 綁定；F03 仍開且已具名 Resume。
 不主張：任何產品 Case 執行或接受、任何 B4 資產 KEEP、B8 任一 A-ID 審結、R16、W0 任一件成立、W1 准入、DOC14／Oracle 已具。
+
+
+## 7｜同一輪追加：B7 v6 已 COMMIT 並發布（視窗 WIN-6d66ad76e0db）
+
+OWNER 於 13:2x 完成口令輸入，視窗 `WIN-6d66ad76e0db`（scope `b3..b7_commit,index_update,publish`／ceiling `HOST_OPERATIONS`／12 ops）。
+
+| 步 | 實況 |
+|---|---|
+| 交易器修正 | `dmp_commit.py` 三處真缺陷先修：①scope 改**精確成員**匹配（`b7_commit` 不再靠 substring）；②寫入迴圈處理短寫並 `fsync`；③readback 不等即 `UNKNOWN_READBACK_MISMATCH` 且**不切 index**；index 另以 `.engineering.new` + `os.replace` 原子落盤 |
+| 候選 | `build_b7_v6.py` → `candidates/W0Handoff-TT.draft.v6.md`（138,558 B，`da9d253f…`）；語義差恰為 `version`＋`hold_reason_rule`，`hold_set/units/expected_set/input_refs` 逐項不動；簽前在暫存集上跑 exact-set **EXACT 437/453** |
+| COMMIT | `A6-B7COMMIT-V6-20261203-01` 簽章 PASS，`preimage=ABSENT`、`WriteSet=[products/W0Handoff-TT.draft.v6.md]`、完整寫入 138,558 B、readback 相等；收據 `40_OPS/A6-B7COMMIT-V6-20261203-01.signed.json` |
+| 索引 | `current` 5/5；B7 → `W0Handoff-TT.draft.v6.md`／`da9d253f…`；v5 移入 `90_SUPERSEDED/products/` |
+| 簽後重驗 | `B7_EXACT_SET_V3.POST_V6.json` = `EXACT 437/453`、`hard_findings 0`、`input_refs_wrong []`；`SELFTEST_B7_V3.POST_V6.json` = **13/13 PASS**（A12 規則總體性仍成立） |
+| 發布 | `25fdec0f…` → `7ca5eb20…`（fast-forward、非強推、30 檔）；遠端以 contents API 逐檔 base64 解碼重算 **10/10 byte-equal、products 5/5**；收據 `30_VERIFY/PUBLISH_RECEIPT_r7.json` |
+
+**`hold_reason_rule` 內容**：`identity=(source, enclosing unit_id)`（key 取所屬 unit，不取 hold 記錄自身字串）；五來源規則（B3 `EXACT_NOT_READY::`/`POINTER_HOLD::`、B4 逐字、B5 `<disposition>`、B6 `<physical_status>`、B7 `<unit disposition>` 且 `EXPECTED_NOT_OBSERVED` 必帶 hold）；總體性要求 `observed − rule_vocabulary == []`，並註明「 plausible-but-wrong（如 ledger key 上的 `DEFER_EWI`）必拒」。`measured` 記 453／437／382／0。**不內嵌任何收據 hash**，因收據釘的是當時 bytes，commit 後必然過期——規則本身每次重跑都重證。
+
+**仍未做**：F03（B5 recipe 對 B6 §04.EX 的 `filename@sha`）屬**原 S5 規格**層，需原 B5 作者 PD_PATCH＋規格 A5/A6，不是產品 COMMIT 能解的，維持具名 HOLD。`H-R16`／`H-DOC14`／`H-ORACLE`／`H-R12`／`H-W1` 不變。W0 仍 `W0_PARTIAL`（七件 0/7 不因本輪改變）。

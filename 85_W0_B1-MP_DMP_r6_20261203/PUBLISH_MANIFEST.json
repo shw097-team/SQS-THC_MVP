@@ -1,7 +1,7 @@
 {
  "wave": "85_W0_B1-MP_DMP_r6_20261203",
- "round": 8,
- "files": 75,
+ "round": 9,
+ "files": 76,
  "members": [
   {
    "path": "10_CODE/a5_struct.py",
@@ -194,6 +194,11 @@
    "sha256": "3f938511fc213990eabb19ea5e41e3547a00c05acb302d96b8be4155b089eb5b"
   },
   {
+   "path": "30_VERIFY/PUBLISH_RECEIPT_r7.json",
+   "bytes": 2078,
+   "sha256": "96d187adef1a5c7ec8a29cc4e099d98f5aced54b1f5babf98c15ef92f08bff0a"
+  },
+  {
    "path": "30_VERIFY/SELFTEST_B7.rev3.json",
    "bytes": 3267,
    "sha256": "0467e08f605fbd813c5a689a9be33330e42da86c3afbafa5d9038d2949a21222"
@@ -265,8 +270,8 @@
   },
   {
    "path": "60_CLOSEOUT/STATUS_R7_FUNC_B8_CONTROLS.md",
-   "bytes": 9942,
-   "sha256": "c1a5c501e8d3f779e7459e047c4d5c10a45ccb761af9608f2c3542d6e0e02b5f"
+   "bytes": 12462,
+   "sha256": "0c8663593467c0d1ac2779484a2d9f5d5fb8a5cd670bfa2e2b7135b6bc79de2d"
   },
   {
    "path": "60_CLOSEOUT/STATUS_T1_DMP_r6.md",

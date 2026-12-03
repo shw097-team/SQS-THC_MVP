@@ -1,0 +1,52 @@
+{
+ "schema": "SST.PH01.W0.PUBLISH_RECEIPT/1",
+ "claim": "publication record only; not an acceptance",
+ "at": "2026-12-03T13:33:39+0800",
+ "window_id": "WIN-6d66ad76e0db",
+ "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+ "branch": "main",
+ "push": {
+  "from_commit": "25fdec0f357b54e48f9c6ab352df9ca4efd5bf39",
+  "to_commit": "7ca5eb20218af99f05e4d3afb994f41906366e19",
+  "fast_forward": true,
+  "force": false,
+  "files_changed": 30,
+  "purpose": "ship B7 v6 (hold_reason_rule committed under A6-B7COMMIT-V6-20261203-01), index current 5/5, retire the two stale exact-set receipts bound to B6v2/B7v4, add B4_FUNC_PROBE / B8_CONTROL_CHECK / B7_V6_BUILD / STATUS_R7 + updated HANDOFF"
+ },
+ "a6": "A6-B7COMMIT-V6-20261203-01",
+ "product_committed": {
+  "file": "W0Handoff-TT.draft.v6.md",
+  "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+  "bytes": 138558,
+  "supersedes": "W0Handoff-TT.draft.v5.md",
+  "candidate_equal_to_written": true,
+  "readback_equal": true
+ },
+ "remote_readback": {
+  "method": "GitHub contents API anonymous at the pushed commit, base64-decoded and re-hashed",
+  "verified": [
+   "products/BrownfieldFitGap.draft.v4.md 914d29415e7d OK",
+   "products/FHSConsumerExitEdge.draft.v3.md c936e936a094 OK",
+   "products/SourceChildLedger.draft.v2.md b9400813dfe8 OK",
+   "products/W0Handoff-TT.draft.v6.md da9d253f31a8 OK",
+   "products/WheelAdmissionPlan.draft.v6.md f52c7f9f4db1 OK",
+   "60_CLOSEOUT/PRODUCTS.json OK",
+   "30_VERIFY/B8_CONTROL_CHECK.json OK",
+   "30_VERIFY/B4_FUNC_PROBE.json OK",
+   "30_VERIFY/B7_V6_BUILD.json OK",
+   "60_CLOSEOUT/STATUS_R7_FUNC_B8_CONTROLS.md OK"
+  ],
+  "published_products_count": 5,
+  "manifest_vs_directory": "5 declared CURRENT / 5 present / 5 sha256 match"
+ },
+ "post_commit_checks": {
+  "b7_exact_set": "EXACT 437/453, hard_findings 0",
+  "selftest": "13/13 PASS",
+  "index": "current 5/5, B7 -> W0Handoff-TT.draft.v6.md / A6-B7COMMIT-V6-20261203-01"
+ },
+ "not_published": [
+  "K 私有規格",
+  "window.token、owner key、PAT 副本",
+  "受限原始來源與金融資料"
+ ]
+}
