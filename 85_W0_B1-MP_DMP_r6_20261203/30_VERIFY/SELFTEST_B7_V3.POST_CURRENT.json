@@ -1,0 +1,147 @@
+{
+ "schema": "SST.PH01.W0.B7.SELFTEST/3",
+ "claim": "discriminating selftest of the v3 consumer; one POS + eleven single mutations + a rule-totality check",
+ "passed": 13,
+ "total": 13,
+ "arms": [
+  {
+   "id": "A00_POS_BASELINE",
+   "mutation": "none (current product set, resolved from PRODUCTS.json)",
+   "got": {
+    "verdict": "EXACT",
+    "hard": 0
+   },
+   "expected_first_fail": "none — EXACT 437 keys / 453 records",
+   "pass": true,
+   "verdict": "EXACT"
+  },
+  {
+   "id": "A01_REF_DIGEST_UPPERCASE",
+   "mutation": "input_refs.b4 upper-cased",
+   "got": {
+    "verdict": "EXACT",
+    "refs_wrong": []
+   },
+   "expected_first_fail": "none — hex compared case-insensitively",
+   "pass": true,
+   "verdict": "EXACT"
+  },
+  {
+   "id": "A02_REF_DIGEST_WRONG_NIBBLE",
+   "mutation": "input_refs.b4 first nibble changed",
+   "got": {
+    "refs_wrong": [
+     "b4"
+    ]
+   },
+   "expected_first_fail": "input_refs_wrong contains b4",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A03_EMPTY_HOLD_SET",
+   "mutation": "hold_set := []",
+   "got": {
+    "missing": 437
+   },
+   "expected_first_fail": "437 MISSING",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A04_SINGLE_SOURCE_ONLY",
+   "mutation": "keep only B3 records",
+   "got": {
+    "missing": 162
+   },
+   "expected_first_fail": "162 MISSING in B4/B5/B6/B7",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A05_COUNT_EQUAL_WRONG_KEYS",
+   "mutation": "swap two full_key values",
+   "got": {
+    "identity": 2,
+    "missing": 0,
+    "extra": 0
+   },
+   "expected_first_fail": "IDENTITY/MISSING/EXTRA",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A06_REASON_EMPTIED",
+   "mutation": "first record reason := ''",
+   "got": {
+    "reason": 1
+   },
+   "expected_first_fail": "REASON_RULE_MISMATCH",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A07_REASON_PLAUSIBLE_BUT_WRONG",
+   "mutation": "first record reason := DEFER_EWI",
+   "got": {
+    "reason": 1
+   },
+   "expected_first_fail": "REASON_RULE_MISMATCH",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A08_FOREIGN_OWNER",
+   "mutation": "first record owner := 'B9 唯一 Writer'",
+   "got": {
+    "owner": 1
+   },
+   "expected_first_fail": "OWNER_MARKER_MISSING",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A09_RESUME_ECHOES_REASON",
+   "mutation": "resume_input := reason",
+   "got": {
+    "resume": 1
+   },
+   "expected_first_fail": "RESUME_NOT_A_RESUME",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A10_UNIT_ID_MISBOUND",
+   "mutation": "swap two unit_id values",
+   "got": {
+    "identity": 2
+   },
+   "expected_first_fail": "UNIT_ID_MISMATCH",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A11_DUPLICATE_IDENTICAL",
+   "mutation": "duplicate the first record",
+   "got": {
+    "duplicate": 1
+   },
+   "expected_first_fail": "DUPLICATE_IDENTICAL",
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
+  },
+  {
+   "id": "A12_RULE_IS_TOTAL",
+   "mutation": "none (vocabulary check)",
+   "got": {
+    "rule_codes": 17,
+    "observed": 17,
+    "outside_rule": []
+   },
+   "expected_first_fail": "outside_rule == [] (all 382 divergences resolved by the rule, none escapes)",
+   "pass": true,
+   "verdict": "EXACT"
+  }
+ ],
+ "verdict": "PASS"
+}

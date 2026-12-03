@@ -1,0 +1,382 @@
+{
+ "wave": "85_W0_B1-MP_DMP_r6_20261203",
+ "round": 8,
+ "files": 75,
+ "members": [
+  {
+   "path": "10_CODE/a5_struct.py",
+   "bytes": 6603,
+   "sha256": "a468211f4797543343f34f2bf58eca8495b8a4bc64a824f144e4aa6de6897072"
+  },
+  {
+   "path": "10_CODE/b7_exact_set.py",
+   "bytes": 10467,
+   "sha256": "8aa216a68ca4825d2264d8c7e03a4b26cc324b898d21b93192c631313f37b73f"
+  },
+  {
+   "path": "10_CODE/b7_exact_set_v2.py",
+   "bytes": 9684,
+   "sha256": "263cd9491ae1eb623d85473d46a6b6b794cae4c5ac7f05131f942493302061ba"
+  },
+  {
+   "path": "10_CODE/b7_exact_set_v3.py",
+   "bytes": 10444,
+   "sha256": "095efa2d10200656df67fd628c14578e7582b79ad19d50e9e8b624f20c8b48fc"
+  },
+  {
+   "path": "10_CODE/build_b6_v3.py",
+   "bytes": 6474,
+   "sha256": "c19dac56f5d0acf4b4c653e73261552be19e09cec468ae6c7611824e6f221853"
+  },
+  {
+   "path": "10_CODE/build_b7_v5.py",
+   "bytes": 3649,
+   "sha256": "623113c6004e35f1bf90e9b725ffa054c6badf35b3ae10c872ab17e57a9f2ce8"
+  },
+  {
+   "path": "10_CODE/build_candidates.py",
+   "bytes": 5691,
+   "sha256": "8c542688b4333d1a6463a968d274ce6738750539826c65bf70e227f516d20f05"
+  },
+  {
+   "path": "10_CODE/dmp_commit.py",
+   "bytes": 7206,
+   "sha256": "f3371f506b83bf5b12333c97fbaa8aafa80da6ed4820a3508cf4dbb38fd35b88"
+  },
+  {
+   "path": "10_CODE/native_sign.py",
+   "bytes": 7475,
+   "sha256": "64a0aa2fc6b915bc0f298b3b7032bfd9cdb70096c7a7ee53b5b65203138d3c13"
+  },
+  {
+   "path": "10_CODE/selftest_b7.py",
+   "bytes": 8872,
+   "sha256": "0511b9636846bd42cda0e6a370f3adfaf1eb07b69348376c0c8866abb99ea620"
+  },
+  {
+   "path": "10_CODE/selftest_b7_v3.py",
+   "bytes": 8405,
+   "sha256": "84649748a8eb819337064e7f7f97eda0557672c145a6d0f291b1cfbce436d9b9"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/A5_STRUCT_B6_V3.json",
+   "bytes": 2053,
+   "sha256": "8a9aaeb5509f1f6a2cfaa1ba984e7a6ade98f67384991a161d5ed8266fa49196"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/A5_STRUCT_CANDIDATES.json",
+   "bytes": 2192,
+   "sha256": "f3ca3f15e5fbc4f2b9e0cfe9dc210e71284db899024b02101c808b4833efdc7e"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET.json",
+   "bytes": 9165,
+   "sha256": "168b9f09efe0a262143516f8d323f9162ee57d97eec2566412d29ed22f1b6eec"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET_CAND.json",
+   "bytes": 168962,
+   "sha256": "f4fdf568143b84b93181850deba3af5c5280d745ea22d0f00babb2a119d07567"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET_CAND2.json",
+   "bytes": 61434,
+   "sha256": "7265f8e27834d81fb823b353d9da771801c50acdbf7b6020626ba71ee9fbffda"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET_V2_POST.json",
+   "bytes": 61532,
+   "sha256": "341da6c3a957280da263870324ebef5ab78200b3dc60d6288c8efc6d24fd3702"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET_V3.json",
+   "bytes": 2754,
+   "sha256": "5c0f5934ba1e7c63d3352ef086ae2c1256649b81824b5978357bfb8fef22a451"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET_V3.rev2_bound_B6v2_B7v4.json",
+   "bytes": 2754,
+   "sha256": "5c0f5934ba1e7c63d3352ef086ae2c1256649b81824b5978357bfb8fef22a451"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/B7_EXACT_SET_V3_POST_bound_B6v2_B7v4.json",
+   "bytes": 2754,
+   "sha256": "5c0f5934ba1e7c63d3352ef086ae2c1256649b81824b5978357bfb8fef22a451"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/HYGIENE_AUDIT.json",
+   "bytes": 3070,
+   "sha256": "699faa3fc6df78c14152618d433ba659dc7f0902b06e86a47d35e9bbb72da171"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/SELFTEST_B7.json",
+   "bytes": 2912,
+   "sha256": "aad90065d3bb39d82ac6be0cef4b78456c92b75f1b4e3d0a377e21cb487bdabf"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/SELFTEST_B7.rev2.json",
+   "bytes": 3374,
+   "sha256": "d1fc8caa813acd1cfcbf1a77eb499ce0cc1a747082de07240f83deaafbfabe1e"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/SELFTEST_B7_V3.json",
+   "bytes": 3334,
+   "sha256": "bd0179b274a634b61d7f5c05edc1cab4e05abe57d362e265868441436caf446f"
+  },
+  {
+   "path": "30_VERIFY/90_SUPERSEDED/STATUS_SUPERSEDED.md",
+   "bytes": 441,
+   "sha256": "7a2fb4096a7b0dd140c55f8ec2e4b5171f76fb0f6d667898d41cee37c11e69c9"
+  },
+  {
+   "path": "30_VERIFY/A5_STRUCT_B6_V3.rev2.json",
+   "bytes": 2369,
+   "sha256": "fcbace10f8edfac12731de630acc79b4a92c3adcd910e59a73357d586bbb342c"
+  },
+  {
+   "path": "30_VERIFY/A5_STRUCT_B7_V5.json",
+   "bytes": 1134,
+   "sha256": "628c492d36027f49c9817e0102ac977a0b92986ab1836d3e0b7892bd56c0c0e7"
+  },
+  {
+   "path": "30_VERIFY/B4_FUNC_PROBE.json",
+   "bytes": 19792,
+   "sha256": "db391a711c660f8cfdfc76ff5c770f816d1cafcc56eb18a69913fba940235b2a"
+  },
+  {
+   "path": "30_VERIFY/B7_EXACT_SET.rev2.json",
+   "bytes": 9096,
+   "sha256": "0dec0215eb63048e05f03cf40342d69d3757931db6955777f90dd0fc2fbed928"
+  },
+  {
+   "path": "30_VERIFY/B7_EXACT_SET_V3.POST_CURRENT.json",
+   "bytes": 3178,
+   "sha256": "b4df092d80c7a90c769d6222dbca0256c02f0915b7d9dd0ffe38110c83585013"
+  },
+  {
+   "path": "30_VERIFY/B7_EXACT_SET_V3.POST_V6.json",
+   "bytes": 3178,
+   "sha256": "fc92ab21a9194e2564a1629099ec0b4a2a01d41f438644203dab424006553ec8"
+  },
+  {
+   "path": "30_VERIFY/B7_V6_BUILD.json",
+   "bytes": 740,
+   "sha256": "6278a46ea95b250e39595de4d9d674c60672b7d316ba84273ccb789ce4a273b9"
+  },
+  {
+   "path": "30_VERIFY/B8_CONTROL_CHECK.json",
+   "bytes": 6825,
+   "sha256": "2ba0e12ab296ced387d14ffe8cfaef519ee27f43b890d59d047cd0ae14a2a970"
+  },
+  {
+   "path": "30_VERIFY/HYGIENE_AUDIT.rev2.json",
+   "bytes": 3887,
+   "sha256": "658ccb741c6b003563a4019f3bf67bbfd24c12bb25009db6e6c282af5882274a"
+  },
+  {
+   "path": "30_VERIFY/NATIVE_SIGN_SELFTEST.json",
+   "bytes": 590,
+   "sha256": "fcd396bab11eaf191766eee919000d97bed19abf96d4ac514d7f610e5af2ba4d"
+  },
+  {
+   "path": "30_VERIFY/PUBLISH_RECEIPT_r6.json",
+   "bytes": 1981,
+   "sha256": "73f8eb9d810e2546b61fa24ab37e5ba49a58514bdf15c8ca6580de0e39220c99"
+  },
+  {
+   "path": "30_VERIFY/PUBLISH_RECEIPT_r6_r2.json",
+   "bytes": 1960,
+   "sha256": "54ac4da3a1db3b66b5d9af776a0275b297a025f8928bb23ad9ea17d57ce07b24"
+  },
+  {
+   "path": "30_VERIFY/PUBLISH_RECEIPT_r6_r3.json",
+   "bytes": 1369,
+   "sha256": "3f938511fc213990eabb19ea5e41e3547a00c05acb302d96b8be4155b089eb5b"
+  },
+  {
+   "path": "30_VERIFY/SELFTEST_B7.rev3.json",
+   "bytes": 3267,
+   "sha256": "0467e08f605fbd813c5a689a9be33330e42da86c3afbafa5d9038d2949a21222"
+  },
+  {
+   "path": "30_VERIFY/SELFTEST_B7_V3.POST_CURRENT.json",
+   "bytes": 3386,
+   "sha256": "1d609ae496b19ad8842492b2f9c81ef712b0c32f06164b906a89468105ec3e60"
+  },
+  {
+   "path": "30_VERIFY/SELFTEST_B7_V3.POST_V6.json",
+   "bytes": 3386,
+   "sha256": "1d609ae496b19ad8842492b2f9c81ef712b0c32f06164b906a89468105ec3e60"
+  },
+  {
+   "path": "30_VERIFY/SELFTEST_B7_V3.rev2.json",
+   "bytes": 3361,
+   "sha256": "14dead16c5d52ecf84820a019121503960b937e1e4f891f9441ed71f10c1d606"
+  },
+  {
+   "path": "40_OPS/A6-B5COMMIT-V6-20261203-01.signed.json",
+   "bytes": 1417,
+   "sha256": "b4f52b2a783ac3dddfb4547441a18a2bbecc3860e04e3c9883db5ba63d2f3cfb"
+  },
+  {
+   "path": "40_OPS/A6-B6COMMIT-V3-20261203-01.signed.json",
+   "bytes": 1555,
+   "sha256": "2ccb5f7c2ffd0fff77367ba8dd828ba80d514a348ffb32d8ffc94a2cd49924d1"
+  },
+  {
+   "path": "40_OPS/A6-B7COMMIT-V4-20261203-01.signed.json",
+   "bytes": 1483,
+   "sha256": "28b069eb963b7668a1f6e12712a3a9b49459642c175152a18990139407344212"
+  },
+  {
+   "path": "40_OPS/A6-B7COMMIT-V5-20261203-01.signed.json",
+   "bytes": 1454,
+   "sha256": "a48d2cc6b773eb2ab6ef385e6615c02fdeca48282720dddd6e84cf715ce1c286"
+  },
+  {
+   "path": "40_OPS/A6-B7COMMIT-V6-20261203-01.signed.json",
+   "bytes": 1518,
+   "sha256": "153042ec26143cf2180d3dcceccf110bf1edfecb855997271b6a75bb5a7abd1a"
+  },
+  {
+   "path": "60_CLOSEOUT/HANDOFF_DMP_r6.md",
+   "bytes": 9081,
+   "sha256": "ea5906139cb64b01bc41ea7c98be62242068139607957fbf37923c429e18aa2a"
+  },
+  {
+   "path": "60_CLOSEOUT/PRODUCTS.json",
+   "bytes": 8353,
+   "sha256": "fe54de40d9a6239f7a42547160c26b8814f23fa9a3eb5e21a1884c3c6c4b7f91"
+  },
+  {
+   "path": "60_CLOSEOUT/STATUS_R2_COMMITS.md",
+   "bytes": 6126,
+   "sha256": "b8827e0cf5e6cfb472ae3813f8a0e3a260a4dd032811d1d5ae4a8a647f836219"
+  },
+  {
+   "path": "60_CLOSEOUT/STATUS_R3_HARDENING.md",
+   "bytes": 6654,
+   "sha256": "90e54b99ddcf5b3b805eec7321292177de198ae09b4d9e5a759d908ba3e8cebb"
+  },
+  {
+   "path": "60_CLOSEOUT/STATUS_R4_BATCH2.md",
+   "bytes": 4730,
+   "sha256": "6d30ef2f424ca06a02e7a8b6083205eba3b97901ba2911f10c5b40511788f9de"
+  },
+  {
+   "path": "60_CLOSEOUT/STATUS_R7_FUNC_B8_CONTROLS.md",
+   "bytes": 9942,
+   "sha256": "c1a5c501e8d3f779e7459e047c4d5c10a45ccb761af9608f2c3542d6e0e02b5f"
+  },
+  {
+   "path": "60_CLOSEOUT/STATUS_T1_DMP_r6.md",
+   "bytes": 16432,
+   "sha256": "6e709c4fd8e2eb9659a60ab2b7f88c98a00325bf52bdb6531aef763637f84805"
+  },
+  {
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.md",
+   "bytes": 8319,
+   "sha256": "702b4e40a29247a1e963e5f9ce69d607f1ef7dab3cd7cfe73b3e814051d3d513"
+  },
+  {
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.v2.md",
+   "bytes": 7178,
+   "sha256": "63935d386c7e0d7b5488babc0f0072902f4131a51e029cafa002c53652d80687"
+  },
+  {
+   "path": "90_SUPERSEDED/products/BrownfieldFitGap.draft.v3.md",
+   "bytes": 7935,
+   "sha256": "87a81b9b06f979d48c98383a676b6c9d8c64f38e6bc3558e9a07a09f9ba8bc05"
+  },
+  {
+   "path": "90_SUPERSEDED/products/FHSConsumerExitEdge.draft.md",
+   "bytes": 11894,
+   "sha256": "c92eba4d23a534b7816be1c1a657fd1ab61f8ecf51f9ecb7bcf6f8fa968c9ed8"
+  },
+  {
+   "path": "90_SUPERSEDED/products/FHSConsumerExitEdge.draft.v2.md",
+   "bytes": 116222,
+   "sha256": "e58f8eec10257a07b09ffaf4c8b109ab0d9b6f577e1e69698434cd8553abd4e6"
+  },
+  {
+   "path": "90_SUPERSEDED/products/SourceChildLedger.draft.md",
+   "bytes": 53268,
+   "sha256": "4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.md",
+   "bytes": 1913,
+   "sha256": "014ee5badd6591efedf3fdd78033546a9b385d0b43c64f9f59e68905d21b59ac"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v2.md",
+   "bytes": 117227,
+   "sha256": "9da1450780443d35b095845a519fe22a17a3ddff637b436acf99ac6b70f6b008"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v3.md",
+   "bytes": 117753,
+   "sha256": "2586c4420ccb97a9e688db5d568d7d66c353cc135912f08efa38b3cde8d8e223"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v4.md",
+   "bytes": 136703,
+   "sha256": "b4ea746980415da089a62edaa63d3789884b1a4eb042c475315d99d8b86ee27a"
+  },
+  {
+   "path": "90_SUPERSEDED/products/W0Handoff-TT.draft.v5.md",
+   "bytes": 136708,
+   "sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.md",
+   "bytes": 11506,
+   "sha256": "f748cda28b642bba0ca5830d71415c08c434eb7e4dab19006c0657219b01bab0"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v2.md",
+   "bytes": 11482,
+   "sha256": "14d8975558afed9e6e3576b52da4ac305bd716e5de8348e376678d1765765842"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v3.md",
+   "bytes": 10872,
+   "sha256": "aa3b11356f3b5bec7f963ec0429f2a7de5bcad335289f697c2d9a1d4fcb5516b"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v4.md",
+   "bytes": 10880,
+   "sha256": "6fe5989edc740d8c25d24b0dcfa508742b55b6338055dd74896cd6e409086939"
+  },
+  {
+   "path": "90_SUPERSEDED/products/WheelAdmissionPlan.draft.v5.md",
+   "bytes": 88864,
+   "sha256": "9dedb1e2377b5b2e973126c77f8936cbcf8f9294a261e2110608970f7c18215a"
+  },
+  {
+   "path": "products/BrownfieldFitGap.draft.v4.md",
+   "bytes": 45938,
+   "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80"
+  },
+  {
+   "path": "products/FHSConsumerExitEdge.draft.v3.md",
+   "bytes": 119418,
+   "sha256": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5"
+  },
+  {
+   "path": "products/SourceChildLedger.draft.v2.md",
+   "bytes": 565274,
+   "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1"
+  },
+  {
+   "path": "products/W0Handoff-TT.draft.v6.md",
+   "bytes": 138558,
+   "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43"
+  },
+  {
+   "path": "products/WheelAdmissionPlan.draft.v6.md",
+   "bytes": 89009,
+   "sha256": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857"
+  }
+ ]
+}

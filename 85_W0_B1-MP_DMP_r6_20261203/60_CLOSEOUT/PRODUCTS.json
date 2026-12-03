@@ -27,11 +27,11 @@
    "supersedes": "FHSConsumerExitEdge.draft.v2.md"
   },
   {
-   "name": "W0Handoff-TT.draft.v5.md",
-   "sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
+   "name": "W0Handoff-TT.draft.v6.md",
+   "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
    "status": "CURRENT",
-   "a6": "A6-B7COMMIT-V5-20261203-01",
-   "supersedes": "W0Handoff-TT.draft.v4.md"
+   "a6": "A6-B7COMMIT-V6-20261203-01",
+   "supersedes": "W0Handoff-TT.draft.v5.md"
   }
  ],
  "last_good": [
@@ -230,6 +230,14 @@
    "name": "W0Handoff-TT.draft.v5.md",
    "sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
    "a6": "A6-B7COMMIT-V5-20261203-01"
+  },
+  {
+   "at": "2026-12-03T13:31:21+0800",
+   "wave": "DMP_r6_20261203",
+   "action": "CURRENT_POINTER",
+   "name": "W0Handoff-TT.draft.v6.md",
+   "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+   "a6": "A6-B7COMMIT-V6-20261203-01"
   }
  ]
 }

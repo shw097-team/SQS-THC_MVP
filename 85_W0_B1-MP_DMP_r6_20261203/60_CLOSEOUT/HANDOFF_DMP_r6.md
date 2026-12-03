@@ -94,3 +94,12 @@ W\_e8_publish_wt\85_W0_B1-MP_DMP_r6_20261203\   發布副本，manifest 與 prod
 
 可主張：三個產品版本已簽章 COMMIT、索引與目錄一致、遠端已發布並逐成員讀回、B7 HoldSet 相對四上游 exact、B6 typed 化未宣 ABI。
 不主張：任何原 Reader／R16 接受、W0 任一件成立、W1 准入、DOC14/A01–16/Oracle 已具。
+
+## 10｜R7 續接（2026-12-03 晚）— 本檔 §6 第 4／5 步已被 R7 修正
+
+`STATUS_R7_FUNC_B8_CONTROLS.md` 已把 §6 的第 4、5 步落地，並修掉兩個會讓它們變成假綠的缺陷：
+
+1. `selftest_b7_v3.py` 現在吃 `--out`；`b7_exact_set_v3.py` 的 `FILES` 改由 `PRODUCTS.json` 的 `current` 解析（原本寫死 v2/v4，兩檔已被移入 `90_SUPERSEDED/`，照 §6 第 4 步打會 `FileNotFoundError`）。
+2. 舊 `B7_EXACT_SET_V3_POST.json` 綁的是 B6 v2／B7 v4（上一代）；現行收據是 `B7_EXACT_SET_V3.POST_CURRENT.json`，`EXACT 437/453`、`hard_findings 0`、`index_pin_drift {}`。
+3. §5「可以不動 HOLD 就做的事」第 1 項（B4 四證據）與第 2 項（B8 五控制）已產出：`B4_FUNC_PROBE.json`（7 資產 `FUNC_POS_NEG_EXECUTED`、零副作用含正控與元控制）、`B8_CONTROL_CHECK.json`（F01 24/24、F02 63/63 於活動規格已封閉；F03 仍開；A01–A16 原文已依 sha 綁定）。
+4. 尚未做：§5 第 3 項（382 筆等價規則併入 B7 正文）。它與 F03 補釘都是**產品變更**，需 OWNER 在場開一次口令視窗，並同批重跑 B5／B6／B7 的 refs 與 exact-set 後重簽；不要單獨為文字開窗，否則現有 5 個 current 會變 `RIGHTS_UNVERIFIED`。

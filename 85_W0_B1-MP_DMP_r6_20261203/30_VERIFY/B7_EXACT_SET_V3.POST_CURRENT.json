@@ -1,0 +1,125 @@
+{
+ "schema": "SST.PH01.W0.B7.EXACT_SET/3",
+ "claim": "SOURCE_READ engineering evidence; six hardenings; not acceptance, not R16",
+ "products_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+ "producer_pins": {
+  "B3": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+  "B4": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
+  "B5": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
+  "B6": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+  "B7": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a"
+ },
+ "index_pins": {
+  "B3": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+  "B4": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
+  "B5": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
+  "B6": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+  "B7": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a"
+ },
+ "index_pin_drift": {},
+ "producer_units": {
+  "B3": 365,
+  "B4": 59,
+  "B5": 85,
+  "B6": 119,
+  "B7": 21
+ },
+ "expected_keys": 437,
+ "expected_records": 453,
+ "declared_keys": 437,
+ "declared_records": 453,
+ "reason_rule": {
+  "B3": "POINTER_HOLD::<disposition> if APPLICABLE_DESIGN else EXACT_NOT_READY::<disposition>",
+  "B4": "producer hold reason, verbatim",
+  "B5": "<disposition>",
+  "B6": "<physical_status>",
+  "B7": "<unit disposition>; EXPECTED_NOT_OBSERVED must hold"
+ },
+ "slot_map": [
+  [
+   "B5",
+   "CONTRACT-ABI",
+   "SLOT:CONTRACT-ABI"
+  ],
+  [
+   "B5",
+   "FHS-EXIT",
+   "SLOT:FHS-EXIT"
+  ]
+ ],
+ "findings": {
+  "missing": [],
+  "extra": [],
+  "identity": [],
+  "reason": [],
+  "owner": [],
+  "resume": [],
+  "duplicate": [],
+  "count": []
+ },
+ "input_refs": {
+  "b3": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+  "b5": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
+  "b6": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+  "b4": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80"
+ },
+ "input_refs_missing": [],
+ "input_refs_wrong": [],
+ "input_refs_unexpected": [],
+ "informational_defer_without_hold": [
+  {
+   "unit_id": "B7.U0001",
+   "disposition": "KEEP"
+  },
+  {
+   "unit_id": "B7.U0002",
+   "disposition": "DEFER"
+  },
+  {
+   "unit_id": "B7.U0003",
+   "disposition": "KEEP_SEAM"
+  },
+  {
+   "unit_id": "B7.U0004",
+   "disposition": "KEEP_SEAM"
+  },
+  {
+   "unit_id": "B7.U0005",
+   "disposition": "KEEP_SEAM"
+  },
+  {
+   "unit_id": "B7.U0006",
+   "disposition": "KEEP_SEAM"
+  },
+  {
+   "unit_id": "B7.U0007",
+   "disposition": "KEEP_SEAM"
+  },
+  {
+   "unit_id": "B7.U0008",
+   "disposition": "KEEP_READONLY"
+  },
+  {
+   "unit_id": "B7.U0009",
+   "disposition": "KEEP_READONLY"
+  },
+  {
+   "unit_id": "B7.U0010",
+   "disposition": "KEEP_READONLY"
+  },
+  {
+   "unit_id": "B7.U0011",
+   "disposition": "KEEP_READONLY"
+  },
+  {
+   "unit_id": "B7.U0012",
+   "disposition": "KEEP_READONLY"
+  },
+  {
+   "unit_id": "B7.U0013",
+   "disposition": "KEEP_READONLY"
+  }
+ ],
+ "hard_findings": 0,
+ "verdict": "EXACT"
+}

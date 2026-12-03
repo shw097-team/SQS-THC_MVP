@@ -1,0 +1,687 @@
+{
+ "schema": "SST.PH01.W0.B4_FUNC_PROBE/1",
+ "claim": "FUNC/PHYS probe inside the current repo. Expected derived from each module's own declared contract, not from the original Domain Oracle. No asset becomes KEEP.",
+ "observer": {
+  "audit_hook": true,
+  "positive_control_seen": true,
+  "path_writes_during_probe": [],
+  "fd_writes_during_probe": [],
+  "network_events": [],
+  "process_events": []
+ },
+ "targets": [
+  "BASE-001",
+  "BASE-002",
+  "BASE-003",
+  "BASE-004",
+  "BASE-005",
+  "BASE-013",
+  "BASE-014",
+  "BASE-015",
+  "BASE-016",
+  "BASE-017",
+  "BASE-018"
+ ],
+ "rows": [
+  {
+   "key": "BASE-001",
+   "family": "five-kernel",
+   "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\fsdt\\__init__.py",
+   "exists": true,
+   "sha256": "90a5f4d4e27aeafda82d15d439bbfa076cc4f55d70df6ee604b4602bad5598bb",
+   "bytes": 8034,
+   "module_docstring_sha256": "34663c2b108d6915f04e5af297a7837ec4610d0ca811bba19490c9a473aa4a50",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "POS validate_contract",
+     "expectation": "docstring: currency match + value formula + PIT-valid -> CONTRACT_VALID",
+     "observed": {
+      "raised": null,
+      "result": "CONTRACT_VALID"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS compute_value",
+     "expectation": "docstring: value = price*quantity*multiplier (10*3*2)",
+     "observed": {
+      "raised": null,
+      "result": 60.0
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG currency mismatch",
+     "expectation": "documented CurrencyMismatchError",
+     "observed": {
+      "raised": "CurrencyMismatchError",
+      "code": "ERR_CURRENCY_MISMATCH",
+      "message": "currency mismatch: contract='USD' instrument='TWD'"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG forged owner",
+     "expectation": "documented OwnerMismatchError",
+     "observed": {
+      "raised": "OwnerMismatchError",
+      "code": "ERR_OWNER_MISMATCH",
+      "message": "forged owner_id rejected: owner must be 'FSDT Financial Kernel Owner'"
+     },
+     "pass": true
+    }
+   ],
+   "symbols": [
+    "ADJUSTMENT_POLICY_ADJUSTED",
+    "ADJUSTMENT_POLICY_CORPORATE_ACTION_PENDING",
+    "ADJUSTMENT_POLICY_UNADJUSTED",
+    "AdjustmentAmbiguousError",
+    "CorporateActionAbstainError",
+    "CurrencyMismatchError",
+    "Enum",
+    "FSDTKernelError",
+    "FinancialClockInvalidError",
+    "FinancialContract",
+    "FinancialState",
+    "InstrumentIdentity"
+   ],
+   "arms_passed": 4,
+   "arms_total": 4,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-002",
+   "family": "five-kernel",
+   "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\temporal\\__init__.py",
+   "exists": true,
+   "sha256": "21e0150f8f97f1541e96b452b56571fa1518191a122fa5cf2f1af54ff9483a5d",
+   "bytes": 5048,
+   "module_docstring_sha256": "2953c0829ccabf1059fb31d7945c687663bc0d3cd52d0e22e2eb287874a1842a",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "POS bind_clocks",
+     "expectation": "docstring: ordered clocks -> CLOCK_BOUND",
+     "observed": {
+      "raised": null,
+      "type": "PITRecord",
+      "state": "CLOCK_BOUND"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS validate_calendar",
+     "expectation": "docstring: frozen dataset_version -> CALENDAR_VALID",
+     "observed": {
+      "raised": null,
+      "type": "PITRecord",
+      "state": "CALENDAR_VALID"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG lookahead",
+     "expectation": "documented LookaheadError (availability > decision)",
+     "observed": {
+      "raised": "LookaheadError",
+      "code": "ERR_LOOKAHEAD",
+      "message": "lookahead: availability_time 2026-12-03T09:05:00+08:00 is after decision_time 2026-12-03T09:02:00+08:00"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG unfrozen version",
+     "expectation": "documented StaleVersionError (draft marker)",
+     "observed": {
+      "raised": "StaleVersionError",
+      "code": "ERR_STALE_VERSION",
+      "message": "abstain: calendar dataset_version 'v1.0.0-draft' is not frozen (contains a draft marker); cannot validate against a moving version"
+     },
+     "pass": true
+    }
+   ],
+   "symbols": [
+    "CalendarGapError",
+    "ClockOrderingError",
+    "Enum",
+    "FiveClockStamp",
+    "LookaheadError",
+    "PITRecord",
+    "StaleVersionError",
+    "TemporalError",
+    "TemporalState",
+    "TradingCalendar",
+    "annotations",
+    "bind_clocks"
+   ],
+   "arms_passed": 4,
+   "arms_total": 4,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-003",
+   "family": "five-kernel",
+   "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\knowledge\\__init__.py",
+   "exists": true,
+   "sha256": "ea1e13cd7df0cf81059364c7606be4c6c317d78e4a91d3a847c7219465e33da6",
+   "bytes": 6722,
+   "module_docstring_sha256": "f3f9f142590848cbb0c40221531b1c9d014d09cb7ea43eebbb4416a037dcad75",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "POS chunk",
+     "expectation": "docstring: prefixed anchor -> CHUNKED",
+     "observed": {
+      "raised": null,
+      "type": "KnowledgeChunk",
+      "state": "CHUNKED"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS index_chunk",
+     "expectation": "docstring: fresh + provenance equal -> INDEXED",
+     "observed": {
+      "raised": null,
+      "type": "KnowledgeChunk",
+      "state": "INDEXED"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG broad locator",
+     "expectation": "documented BroadLocatorError",
+     "observed": {
+      "raised": "BroadLocatorError",
+      "code": "ERR_BROAD_LOCATOR",
+      "message": "source_anchor is broad/unresolved: 'everything'"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG context poisoning",
+     "expectation": "documented ContextPoisoningError",
+     "observed": {
+      "raised": "ContextPoisoningError",
+      "code": "ERR_CONTEXT_POISONING",
+      "message": "untrusted memory_class used as truth: 'untrusted_as_truth'"
+     },
+     "pass": true
+    }
+   ],
+   "symbols": [
+    "BroadLocatorError",
+    "ContextEnvelope",
+    "ContextPoisoningError",
+    "Enum",
+    "KnowledgeChunk",
+    "KnowledgeError",
+    "KnowledgeState",
+    "MemoryAuthorityLeakError",
+    "MemoryCandidate",
+    "OWNER_ID",
+    "RetrievalUngroundedError",
+    "annotations"
+   ],
+   "arms_passed": 4,
+   "arms_total": 4,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-004",
+   "family": "five-kernel",
+   "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\harness\\__init__.py",
+   "exists": true,
+   "sha256": "288a2a0e474a05fd38b992de5801b0f8f01668741a67c90c0d0e6f6b37ffc27e",
+   "bytes": 7253,
+   "module_docstring_sha256": "d1399805958d8fade89ef41d04fc5632fb87e90fe66ce470b5246cb0e24561ed",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "POS validate_graph",
+     "expectation": "docstring: acyclic + deterministic stop -> accepted",
+     "observed": {
+      "raised": null,
+      "type": "WorkOrderGraph"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS handoff with ACK",
+     "expectation": "docstring: ACK/NACK present -> accepted",
+     "observed": {
+      "raised": null,
+      "type": "HandoffPacket"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG circular dependency",
+     "expectation": "documented CircularDependencyError",
+     "observed": {
+      "raised": "CircularDependencyError",
+      "code": "ERR_CIRCULAR_DEPENDENCY",
+      "message": "circular dependency detected in task graph 'G-2': edges=(('a', 'b'), ('b', 'a'))"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG missing ack",
+     "expectation": "documented AckMissingError",
+     "observed": {
+      "raised": "AckMissingError",
+      "code": "ERR_ACK_MISSING",
+      "message": "handoff missing ACK/NACK: every handoff must carry an explicit ACK or NACK"
+     },
+     "pass": true
+    }
+   ],
+   "symbols": [
+    "AckMissingError",
+    "CircularDependencyError",
+    "DETERMINISTIC_STOP",
+    "EXPECTED_SCHEMA_VERSION",
+    "Enum",
+    "HARNESS_OWNER_ID",
+    "HUMAN_REVIEWED_POLICY",
+    "HandoffPacket",
+    "HandoffSchemaError",
+    "HarnessError",
+    "HarnessLoop",
+    "HarnessState"
+   ],
+   "arms_passed": 4,
+   "arms_total": 4,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-005",
+   "family": "five-kernel",
+   "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\capability\\__init__.py",
+   "exists": true,
+   "sha256": "d2a143c5c970d8a5c2174f051871066fc04c0c9f5863ff4fac253f0cb9d68a41",
+   "bytes": 4449,
+   "module_docstring_sha256": "400fa95d5f96b277471e3f208e573f3934bda03fec12c4ce1ca4201235b66ad5",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "POS designate",
+     "expectation": "docstring: qualified provider -> DESIGNATED",
+     "observed": {
+      "raised": null,
+      "type": "CapabilitySlot",
+      "admission_status": "DESIGNATED"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS qualify",
+     "expectation": "docstring: receipt with exit_manifest -> QUALIFIED",
+     "observed": {
+      "raised": null,
+      "type": "CapabilitySlot",
+      "admission_status": "QUALIFIED"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG unqualified provider",
+     "expectation": "documented ProviderUnqualifiedError",
+     "observed": {
+      "raised": "ProviderUnqualifiedError",
+      "code": "ERR_PROVIDER_UNQUALIFIED",
+      "message": "provider 'not-qualified-provider' is not qualified; capability cannot be designated"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG disposition not ALLOWED",
+     "expectation": "documented NativeControlUnsuppressedError",
+     "observed": {
+      "raised": "NativeControlUnsuppressedError",
+      "code": "ERR_NATIVE_CONTROL_UNSUPPRESSED",
+      "message": "disposition 'DEFERRED' is not ALLOWED; native control remains unsuppressed"
+     },
+     "pass": true
+    }
+   ],
+   "symbols": [
+    "CapabilityError",
+    "CapabilitySlot",
+    "CapabilityState",
+    "Enum",
+    "ExportUnreadableError",
+    "FallbackNonequivalentError",
+    "NativeControlUnsuppressedError",
+    "ProviderUnqualifiedError",
+    "QualificationReceipt",
+    "ToolDecisionCard",
+    "annotations",
+    "dataclass"
+   ],
+   "arms_passed": 4,
+   "arms_total": 4,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-013",
+   "family": "seven-fda",
+   "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+   "exists": true,
+   "sha256": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4",
+   "bytes": 11110,
+   "module_docstring_sha256": null,
+   "import": "NOT_A_CALLABLE",
+   "kind": ".yaml",
+   "reason": ".yaml data carrier (11110 bytes); no callable to execute",
+   "head_sha": "9406456db853e9e6",
+   "head_hint": "schema: FDA-DESKTOP-CAPABILITY-MATRIX/1",
+   "arms_passed": 0,
+   "arms_total": 0,
+   "verdict": "NOT_A_CALLABLE",
+   "function_evidence": "PROBED_INCOMPLETE",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-014",
+   "family": "seven-fda",
+   "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\fda_router.py",
+   "exists": true,
+   "sha256": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c",
+   "bytes": 1115,
+   "module_docstring_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "PROPERTY financial_side_effect => never autonomous",
+     "expectation": "module guard order: financial_side_effect returns HITL before any matrix lookup",
+     "observed": {
+      "combinations": 128,
+      "provider_vocabulary": [
+       "BLOCKED",
+       "CUA",
+       "HITL"
+      ],
+      "leaks": []
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS non-financial certified -> CUA",
+     "expectation": "matrix cua=PASS for watch",
+     "observed": {
+      "raised": null,
+      "result": "CUA"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG live submit -> HITL",
+     "expectation": "financial_side_effect -> HITL (human in the loop, never autonomous)",
+     "observed": {
+      "raised": null,
+      "result": "HITL"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG position policy mutation -> BLOCKED",
+     "expectation": "active_position_policy_mutation -> BLOCKED",
+     "observed": {
+      "raised": null,
+      "result": "BLOCKED"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG uncertified -> BLOCKED",
+     "expectation": "no certification -> BLOCKED",
+     "observed": {
+      "raised": null,
+      "result": "BLOCKED"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG failover unknown outcome -> BLOCKED",
+     "expectation": "outcome not PASS/DETECTED_FAIL/SAFE_HALT -> BLOCKED",
+     "observed": {
+      "raised": null,
+      "result": "BLOCKED"
+     },
+     "pass": true
+    }
+   ],
+   "arms_passed": 6,
+   "arms_total": 6,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-015",
+   "family": "seven-fda",
+   "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\fda_lease.py",
+   "exists": true,
+   "sha256": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2",
+   "bytes": 2510,
+   "module_docstring_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "import": "OK",
+   "arms": [
+    {
+     "arm": "POS acquire",
+     "expectation": "first writer acquires",
+     "observed": {
+      "raised": null,
+      "result": "writer-A"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG second writer",
+     "expectation": "documented LeaseDenied",
+     "observed": {
+      "raised": "LeaseDenied",
+      "code": null,
+      "message": "second writer denied for session s1"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG transfer without checkpoint",
+     "expectation": "ValueError('transfer requires checkpoint first')",
+     "observed": {
+      "raised": "ValueError",
+      "code": null,
+      "message": "transfer requires checkpoint first"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS transfer after checkpoint",
+     "expectation": "transfer succeeds",
+     "observed": {
+      "raised": null,
+      "result": "writer-B"
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG replay after applied effect",
+     "expectation": "prior receipt + confirmed applied -> False",
+     "observed": {
+      "raised": null,
+      "result": false
+     },
+     "pass": true
+    },
+    {
+     "arm": "NEG replay with unknown state",
+     "expectation": "documented UnknownState (fail closed)",
+     "observed": {
+      "raised": "UnknownState",
+      "code": null,
+      "message": "desktop state unknown"
+     },
+     "pass": true
+    },
+    {
+     "arm": "POS idempotency key deterministic",
+     "expectation": "same inputs -> same digest",
+     "observed": {
+      "equal": true,
+      "len": 64
+     },
+     "pass": true
+    }
+   ],
+   "arms_passed": 7,
+   "arms_total": 7,
+   "verdict": "FUNC_POS_NEG_EXECUTED",
+   "function_evidence": "PROBED_EXECUTED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-016",
+   "family": "seven-fda",
+   "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\xq_native_adapter.py",
+   "exists": true,
+   "sha256": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4",
+   "bytes": 6631,
+   "module_docstring_sha256": "63a8add3a645ed41ca178881e456de59455be5fcf883db5561343f572546c98c",
+   "import": "OK",
+   "note": "imported only; execution requires a live desktop, not attempted",
+   "symbols": [
+    "BM_CLICK",
+    "TB_BUTTONCOUNT",
+    "TB_ISBUTTONENABLED",
+    "TB_PRESSBUTTON",
+    "WM_CLOSE",
+    "WM_GETTEXT",
+    "WM_SETTEXT",
+    "close_window",
+    "ctypes",
+    "enum_children",
+    "find_child",
+    "find_main_window"
+   ],
+   "arms_passed": 0,
+   "arms_total": 0,
+   "verdict": "IMPORT_ONLY",
+   "function_evidence": "PROBED_INCOMPLETE",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-017",
+   "family": "seven-fda",
+   "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\governance\\FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+   "exists": true,
+   "sha256": "6e1c808e278592f2b4d75c6296b4b81d9e227a2f21e188c9594b18085bbf0f8f",
+   "bytes": 2995,
+   "module_docstring_sha256": null,
+   "import": "NOT_A_CALLABLE",
+   "kind": ".yaml",
+   "reason": ".yaml data carrier (2995 bytes); no callable to execute",
+   "head_sha": "6e1c808e278592f2",
+   "head_hint": "# FDA Deferred SQS/XQ Semi-Auto Consumer Safety Contract",
+   "arms_passed": 0,
+   "arms_total": 0,
+   "verdict": "NOT_A_CALLABLE",
+   "function_evidence": "PROBED_INCOMPLETE",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  },
+  {
+   "key": "BASE-018",
+   "family": "seven-fda",
+   "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\docs\\FDA_USER_GUIDE.md",
+   "exists": true,
+   "sha256": "21a3d22b26e499b1bad10dc7fb0235402b460c3138e0fd719e7791d120815ee5",
+   "bytes": 22327,
+   "module_docstring_sha256": null,
+   "import": "NOT_A_CALLABLE",
+   "kind": ".md",
+   "reason": ".md data carrier (22327 bytes); no callable to execute",
+   "head_sha": "21a3d22b26e499b1",
+   "head_hint": "# FDA（fabric-desktop-automation）完整使用手冊",
+   "arms_passed": 0,
+   "arms_total": 0,
+   "verdict": "NOT_A_CALLABLE",
+   "function_evidence": "PROBED_INCOMPLETE",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "OBSERVED_IN_PROCESS",
+   "oracle_status": "ORACLE_UNBOUND",
+   "decision_unchanged": "HOLD"
+  }
+ ],
+ "meta_controls": {
+  "available": true,
+  "injected_leak_detected": true,
+  "injected_leaks": 16,
+  "clean_leaks": 0,
+  "pass": true
+ },
+ "summary": {
+  "probed_executed": [
+   "BASE-001",
+   "BASE-002",
+   "BASE-003",
+   "BASE-004",
+   "BASE-005",
+   "BASE-014",
+   "BASE-015"
+  ],
+  "arms_failed": [],
+  "import_blocked": [],
+  "not_a_callable": [
+   "BASE-013",
+   "BASE-017",
+   "BASE-018"
+  ],
+  "import_only": [
+   "BASE-016"
+  ],
+  "zero_side_effects": true
+ },
+ "ceiling": "Converts NOT_PROBED to PROBED_EXECUTED for decidable assets only. Authority stays NOT_BOUND (no R02/R17 named), Oracle stays ORACLE_UNBOUND (no original Case POS), B4 decision stays HOLD. Not acceptance; not R16."
+}

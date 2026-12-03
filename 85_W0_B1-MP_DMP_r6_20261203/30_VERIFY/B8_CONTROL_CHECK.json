@@ -1,0 +1,156 @@
+{
+ "schema": "SST.PH01.W0.B8_CONTROL_CHECK/1",
+ "claim": "B8 control regression against the ACTIVE B-specs. Decides whether the 2026-11-24 audit findings F01/F02/F03 are still open in the frozen specs. Not an audit verdict, not product execution, not R16.",
+ "pins": {
+  "B0": {
+   "pin": "91119ce12f3805392410903f903093ab13d6042da7c9ed06ae4c0532a98a8316",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\SST_PLP_PH01_W0_B0-MP_r1.md",
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\SST_PLP_PH01_W0_B0-MP_r1\\SST_PLP_PH01_W0_B0-MP_r1.md"
+   ],
+   "duplicate_copies": true,
+   "authoritative_root": "OWNER_PENDING"
+  },
+  "B0SPEC": {
+   "pin": "582a54048d8b63e37be3d803c829a12ffe164be72963f026cea1a1b6183345d9",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\SST_PLP_PH01_W0_B0_執行控制小包.md",
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B3_GEN3_2026-11-27_r6\\SST_PLP_PH01_W0_B0_執行控制小包.md",
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B3_r7\\SST_PLP_PH01_W0_B0_執行控制小包.md",
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\W0_B0_NATIVE_r4\\SST_PLP_PH01_W0_B0_執行控制小包.md",
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\W0_B0_NATIVE_r4\\B0_NATIVE_FIRST_2026-11-25_r4_CODEX_FINAL\\SST_PLP_PH01_W0_B0_執行控制小包_實質正文_2026-11-25_r4_Native-first_定案.md"
+   ],
+   "duplicate_copies": true,
+   "authoritative_root": "OWNER_PENDING"
+  },
+  "B3": {
+   "pin": "c1c9c5326a36c1e0e0b00dc1231b39b4f7c21e10a4f9320f2a4dbaabe6125ec5",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B3_r7\\SST_PLP_PH01_W0_B3_執行控制小包_實質正文_2026-11-27_r7_Native-first_CODEX_FINAL.md"
+   ],
+   "duplicate_copies": false,
+   "authoritative_root": "SINGLE"
+  },
+  "B4": {
+   "pin": "15a74095f1f0855c9d3efeb0efb7897564fa175d43e3b70e454358f7981bc5ae",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B4_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md"
+   ],
+   "duplicate_copies": false,
+   "authoritative_root": "SINGLE"
+  },
+  "B5": {
+   "pin": "4c8af9a9fc1c8941d97bf6f3273ba51b4e331446f25788b762ebf33972dea29e",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B5_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md"
+   ],
+   "duplicate_copies": false,
+   "authoritative_root": "SINGLE"
+  },
+  "B6": {
+   "pin": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B6_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md"
+   ],
+   "duplicate_copies": false,
+   "authoritative_root": "SINGLE"
+  },
+  "CONTROL": {
+   "pin": "dfb004a2350f46825ce4bf7761184fac91d2884b4a564d65f81fc42f7bcae771",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\SST_PLP_PH01_W0_B0-B8_本地GPT_WORK_最小執行控制包_2026-11-24_r1.md"
+   ],
+   "duplicate_copies": false,
+   "authoritative_root": "SINGLE"
+  }
+ },
+ "spec_unit_counts": {
+  "B0": 0,
+  "B3": 365,
+  "B4": 59,
+  "B5": 85,
+  "B6": 119
+ },
+ "controls": [
+  {
+   "control": "CTL-F01",
+   "audit_ref": "AUDIT r1 §F01 (04a5d0b5)",
+   "expectation": "24 author-split Child units carry DELETE_CHILD + DELETE_NEG + FIELD_<x> as separate cases with three DISTINCT FirstFail codes on one baseline",
+   "units_expected": 24,
+   "units_split": 24,
+   "absent": [],
+   "missing_variant": [],
+   "first_fail_not_distinct": [],
+   "verdict": "CLOSED_IN_ACTIVE_SPEC"
+  },
+  {
+   "control": "CTL-F02",
+   "audit_ref": "AUDIT r1 §F02 (04a5d0b5)",
+   "expectation": "63 PORT_FIELD units carry POS + delete_field + wrong_type as separate cases and a rule naming SW_FIELD_ORPHAN / SWOF_ABI_HOLD / ABI_UNBOUND",
+   "port_field_units": 63,
+   "conforming": 63,
+   "violations": [],
+   "verdict": "CLOSED_IN_ACTIVE_SPEC"
+  },
+  {
+   "control": "CTL-F03",
+   "audit_ref": "AUDIT r1 §F03 (P3)",
+   "expectation": "B5 recipe references B6 §04.EX by filename@sha, not by bare section name",
+   "references": 2,
+   "pinned_with_sha": [],
+   "with_filename": [],
+   "verdict": "OPEN",
+   "resume": "B5 recipe 需具名 B6 §04.EX 的 filename@sha（現僅『設計 pin』字樣）"
+  },
+  {
+   "control": "CTL-A01A16",
+   "audit_ref": "control pack §09 A01–A16",
+   "expectation": "A01–A16 each carry a named regression responsibility and original entry",
+   "path": "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\SST_PLP_PH01_W0_B0-B8_本地GPT_WORK_最小執行控制包_2026-11-24_r1.md",
+   "sha256": "dfb004a2350f46825ce4bf7761184fac91d2884b4a564d65f81fc42f7bcae771",
+   "rows": 16,
+   "ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A16"
+   ],
+   "duplicates": [],
+   "empty_responsibility": [],
+   "verdict": "BOUND"
+  },
+  {
+   "control": "CTL-C01",
+   "verdict": "DEFERRED",
+   "reason": "portable-coverage replay needs the historical 4,461-case replay set; the audit itself records the blind spot as disclosed, and no replay corpus is bound",
+   "resume": "原 W0 Reader 提供歷史 replay corpus＋同候選 baseline"
+  },
+  {
+   "control": "CTL-C02",
+   "verdict": "DEFERRED",
+   "reason": "B0 R/P/M needs the original RequiredSetSpec and the B0 Reader; M0 is the historical M0 projection and the field-name ambiguity is an原 Reader question",
+   "resume": "原 RequiredSetSpec＋B0 Original Reader 具名"
+  }
+ ],
+ "summary": {
+  "CTL-F01": "CLOSED_IN_ACTIVE_SPEC",
+  "CTL-F02": "CLOSED_IN_ACTIVE_SPEC",
+  "CTL-F03": "OPEN",
+  "CTL-A01A16": "BOUND",
+  "CTL-C01": "DEFERRED",
+  "CTL-C02": "DEFERRED"
+ },
+ "ceiling": "Document-level control regression. CLOSED_IN_ACTIVE_SPEC means the frozen spec row was repaired; it does not mean the product Case ran or was accepted."
+}

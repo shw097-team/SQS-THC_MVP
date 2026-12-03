@@ -1,0 +1,44 @@
+{
+ "body": {
+  "schema": "SST.PH01.W0.A6/1",
+  "subject": {
+   "project": "SST_PLP_PH01",
+   "wave": "W0",
+   "mp": "B1-MP",
+   "spec": "SST_PLP_PH01_W0_B1-MP"
+  },
+  "issuer": "OWNER",
+  "window_id": "WIN-6d66ad76e0db",
+  "issued_at": "2026-12-03T13:31:21+0800",
+  "a6_id": "A6-B7COMMIT-V6-20261203-01",
+  "kind": "PRODUCT_LOCAL_DRAFT_WRITE",
+  "candidates": {
+   "candidate": {
+    "path": "60_CLOSEOUT/candidates/W0Handoff-TT.draft.v6.md",
+    "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+    "bytes": 138558
+   }
+  },
+  "scope": [
+   "LOCAL_DRAFT_WRITE"
+  ],
+  "write_set": [
+   "products/W0Handoff-TT.draft.v6.md"
+  ],
+  "output_root": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_E5_MIN_CLOSEOUT_20261202\\products",
+  "preimage": "ABSENT",
+  "effect_class": "REPOSITORY_WRITE",
+  "counts": {
+   "units": 21,
+   "hold_set_records": 453,
+   "distinct_hold_keys": 437
+  },
+  "supersedes": "W0Handoff-TT.draft.v5.md",
+  "version_note": "adds hold_reason_rule (the declared per-source rule that resolves the 382 textual divergences) and version 2->3; hold_set / units / expected_set / input_refs byte-identical to v5"
+ },
+ "payload_sha256": "a4afa0d4f6dfb3b0163e82fc697e9c4e06dcf31e8c762bad46e13793f1fc976d",
+ "signature_hex": "44a9b9d35a96a4426e0a947fc5438b9c16aa0b20a66dfeed3349c4399cb1a5f6d515c9e5175baacde2459fb50c9b0b63917a2f44a12510be206bbfb5ba68d302",
+ "window_id": "WIN-6d66ad76e0db",
+ "ops_used": 1,
+ "signed_at": "2026-12-03T13:31:21+0800"
+}
