@@ -19,7 +19,7 @@
 | Candidate | r4 正文（`d888691a…e7cc`）＋薄 PROMPT＋A/B |
 | A5 | 同候選文件 A5 `PASS`；見 `A5_VERDICT.md` |
 | Old version | r3 `SUPERSEDED_CANDIDATE`；r2 A5/A6 只屬 r2；不刪不改 |
-| LastGood | r3（文件 scope，已被取代）；產品 LastGood 不變 |
+| LastGood | r2（文件 scope，已被 r4 取代）；產品 LastGood 不變 |
 | 產品 active | 不變：B1–B3 r7、B4–B8 r4、B0 r34 |
 
 **決策語句：** 在 `B1-MP_DOCUMENT_AND_HERMES_NAVIGATION` scope 內，採納 r4 為 B1-MP 文件主用版本與 HERMES 可執行施工導航；不採納任何產品 effect、產品 A5／A6、R16、B3 復工、金融或世界效果。
@@ -84,7 +84,7 @@
 | 入口 readback | 正文 §0.3–§0.5、§4.5、§6；A5_VERDICT；本 receipt |
 | 舊入口 | r3 候選；`SUPERSEDED_CANDIDATE` |
 | 舊版 raw | 保留在 K；不刪、不改、不再主用 |
-| LastGood | r3（文件 scope）；產品 LastGood 不變 |
+| LastGood | r2（文件 scope）；產品 LastGood 不變 |
 | 雙主用 | 無；r4 文件主用，r3 歷史候選 |
 | 原產品 active | 不變；B1–B3 r7、B4–B8 r4、B0 r34 |
 
