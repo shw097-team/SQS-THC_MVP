@@ -3,7 +3,7 @@
 > 唯一入口。主包已依 `A6-B1MP-R4-20261203-01` 在 `B1-MP_DOCUMENT_AND_HERMES_NAVIGATION` 內受界採納；產品 active 仍是 B1–B3 r7、B4–B8 r4、B0 r34，未因本文升格。合同、32 Op、驗收與未決全部由主包承擔，本檔不重述。
 
 **主包（先讀）：** `C:\Projects\Agent_Workspace\FHS-5_Workspace\SST_PLP_PH01_W0_B1-MP_CODEX_FINAL_20261203\SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md`  
-**遠端鏡像：** 同目錄 `PUBLISH_RECEIPT.json` 記錄實際 commit；raw URL 以該 commit 為前綴：`https://raw.githubusercontent.com/shw097-team/SQS-THC_MVP/<commit>/86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md`
+**遠端鏡像：** `https://raw.githubusercontent.com/shw097-team/SQS-THC_MVP/f777341fdb362b71f92b42ac554199bbc588a28a/86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md`；同目錄 `PUBLISH_RECEIPT.json` 記錄完整 raw SHA／readback。
 
 ```text
 /goal 依 Wc 唯一主用《SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md》，承接 B0 r34 與最新真成果，完成 W0 B1–B8 當期必要 Native E2E、原 Reader／R16、W0 七件、正式 C/H、合法發布及 W1 自身准入。

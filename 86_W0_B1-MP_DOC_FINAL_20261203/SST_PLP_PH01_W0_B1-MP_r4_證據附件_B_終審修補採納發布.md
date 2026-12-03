@@ -127,7 +127,7 @@
 | 檔案 | bytes | SHA-256 | 狀態 |
 |---|---:|---|---|
 | 正文 r4 | 156,991 | `d888691a391685289a773c9dee817e09ee65a131f7655ab4c977c975cc5ce7cc` | UTF-8 實讀 |
-| 薄 PROMPT r4 | 2,521 | `bb530d9b3447bd23adeb6453a1e90466f19b502b04a6009b3b54b234237fbbcf` | UTF-8 實讀 |
+| 薄 PROMPT r4 | 2,534 | `0d2a9146f6eebdd0f4deebcd4941287ff5eb9c0a050854066dbedba1454aed72` | UTF-8 實讀 |
 | 附件 A r4 | 13,167 | `c71785b1c427e70e12146d31bc0a5ca142d88fe99dacb0000e937d3d6dbdc29a` | UTF-8 實讀 |
 | 附件 B r4 | 由最終回報記錄 | 由最終回報記錄（避免自引用） | UTF-8 實讀 |
 
@@ -155,7 +155,7 @@
 | 附件 A | `86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_A_來源與原合同.md` | 見 B.9 | 見 `PUBLISH_RECEIPT.json` | 見 `PUBLISH_RECEIPT.json` |
 | 附件 B | `86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_B_終審修補採納發布.md` | 見 B.9 | 見 `PUBLISH_RECEIPT.json` | 見 `PUBLISH_RECEIPT.json` |
 
-**Remote raw base：** `https://raw.githubusercontent.com/shw097-team/SQS-THC_MVP/<commit>/86_W0_B1-MP_DOC_FINAL_20261203/`
+**Remote raw base：** `https://raw.githubusercontent.com/shw097-team/SQS-THC_MVP/f777341fdb362b71f92b42ac554199bbc588a28a/86_W0_B1-MP_DOC_FINAL_20261203/`
 
 ## B.12 r3→r4 定案差異
 
