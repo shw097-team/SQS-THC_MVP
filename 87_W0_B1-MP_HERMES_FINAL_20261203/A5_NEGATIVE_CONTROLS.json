@@ -1,0 +1,140 @@
+{
+ "schema": "SST.PH01.W0.B1MP.HERMES_NEGATIVE_CONTROLS/1",
+ "candidate": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+ "candidate_sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3",
+ "controls_total": 10,
+ "controls_rejected": 10,
+ "controls": [
+  {
+   "control": "n1_delete_op_card",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "ops.set"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R4.1.ops32",
+    "R10.1.op_blocks_identical",
+    "R10.3.hunks_bounded",
+    "R10.4.op_set_unchanged"
+   ]
+  },
+  {
+   "control": "n2_edge14_abi_to_api",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "edge.14"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R7.3.edge_content",
+    "R10.2.edge_identical",
+    "R10.3.hunks_bounded"
+   ]
+  },
+  {
+   "control": "n3_stale_repohead",
+   "caught": true,
+   "oracle_verdict": "PASS",
+   "oracle_failed": [],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R1.1.repo_head_no_false_hold",
+    "R1.2.repo_head_states_verified"
+   ]
+  },
+  {
+   "control": "n4_dangling_pointer",
+   "caught": true,
+   "oracle_verdict": "PASS",
+   "oracle_failed": [],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R2.1.no_dangling_6_1_pointer",
+    "R2.2.pointer_targets_exist",
+    "R2.3.section_6_1_has_no_hash_claim"
+   ]
+  },
+  {
+   "control": "n5_17_protected",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "b3.no_17_protected"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R10.2.denoms_identical",
+    "R10.3.hunks_bounded",
+    "R11.3.no_17_protected"
+   ]
+  },
+  {
+   "control": "n6_fin_allow",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "status.no_fin_allow"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R10.3.hunks_bounded",
+    "R11.1.no_fin_allow"
+   ]
+  },
+  {
+   "control": "n7_hold_752",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "holds.18_reasons",
+    "holds.sum1388"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R6.1.holds18",
+    "R6.2.holds_sum1388",
+    "R10.3.hunks_bounded"
+   ]
+  },
+  {
+   "control": "n8_drop_product_hash",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "product_hash.SourceChildLedger.draft.v2.md"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R9.1.product_pins5",
+    "R10.3.hunks_bounded"
+   ]
+  },
+  {
+   "control": "n9_total_2166",
+   "caught": true,
+   "oracle_verdict": "FAIL",
+   "oracle_failed": [
+    "denominator.no_2166"
+   ],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R10.2.denoms_identical",
+    "R10.3.hunks_bounded",
+    "R11.2.no_2166"
+   ]
+  },
+  {
+   "control": "n10_r4_id_operative",
+   "caught": true,
+   "oracle_verdict": "PASS",
+   "oracle_failed": [],
+   "review_verdict": "FAIL",
+   "review_failed": [
+    "R0.4.r4_ids_historical_only"
+   ]
+  }
+ ]
+}

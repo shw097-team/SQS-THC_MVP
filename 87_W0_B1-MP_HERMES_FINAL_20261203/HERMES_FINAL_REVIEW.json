@@ -1,0 +1,484 @@
+{
+ "schema": "SST.PH01.W0.B1MP.HERMES_FINAL_REVIEW/1",
+ "candidate": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+ "candidate_bytes": 158781,
+ "candidate_sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3",
+ "predecessor": "../SST_PLP_PH01_W0_B1-MP_CODEX_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
+ "predecessor_sha256": "d888691a391685289a773c9dee817e09ee65a131f7655ab4c977c975cc5ce7cc",
+ "k_md_scanned": 726,
+ "pins_resolved": 19,
+ "checks_total": 63,
+ "checks_passed": 63,
+ "checks_failed": 0,
+ "verdict": "PASS",
+ "failed": [],
+ "checks": [
+  {
+   "id": "R0.1.version_r5",
+   "pass": true,
+   "expected": "r5 token >=3",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "R0.2.a5_r5",
+   "pass": true,
+   "expected": "A5 r5 id",
+   "actual": "present",
+   "note": ""
+  },
+  {
+   "id": "R0.3.a6_r5",
+   "pass": true,
+   "expected": "A6 r5 id",
+   "actual": "present",
+   "note": ""
+  },
+  {
+   "id": "R0.4.r4_ids_historical_only",
+   "pass": true,
+   "expected": "r4 A5/A6 ids only in historical rows",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R0.5.predecessor_chain",
+   "pass": true,
+   "expected": "r4 hash as predecessor",
+   "actual": "present",
+   "note": ""
+  },
+  {
+   "id": "R1.1.repo_head_no_false_hold",
+   "pass": true,
+   "expected": "stale claim absent",
+   "actual": "absent",
+   "note": ""
+  },
+  {
+   "id": "R1.2.repo_head_states_verified",
+   "pass": true,
+   "expected": "verified state stated",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R2.1.no_dangling_6_1_pointer",
+   "pass": true,
+   "expected": "dangling pointer absent",
+   "actual": "absent",
+   "note": ""
+  },
+  {
+   "id": "R2.2.pointer_targets_exist",
+   "pass": true,
+   "expected": "three independent hash records named",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R2.3.section_6_1_has_no_hash_claim",
+   "pass": true,
+   "expected": "no false §6.1 sha claim",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R3.1.no_r3_self_reference",
+   "pass": true,
+   "expected": "no r3 self-reference",
+   "actual": "clean",
+   "note": ""
+  },
+  {
+   "id": "R3.2.label_disambiguated",
+   "pass": true,
+   "expected": "label defined as historical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R3.3.affected_column_untouched",
+   "pass": true,
+   "expected": "32 labels unchanged",
+   "actual": 32,
+   "note": ""
+  },
+  {
+   "id": "R4.1.ops32",
+   "pass": true,
+   "expected": "32 ops in order",
+   "actual": 32,
+   "note": ""
+  },
+  {
+   "id": "R4.2.eleven_fields",
+   "pass": true,
+   "expected": "32/32 × 11 fields + 受影合同",
+   "actual": {},
+   "note": ""
+  },
+  {
+   "id": "R5.B1.source_units",
+   "pass": true,
+   "expected": 30,
+   "actual": 30,
+   "note": ""
+  },
+  {
+   "id": "R5.B1.source_cases",
+   "pass": true,
+   "expected": 60,
+   "actual": 60,
+   "note": ""
+  },
+  {
+   "id": "R5.B2.source_units",
+   "pass": true,
+   "expected": 1465,
+   "actual": 1465,
+   "note": ""
+  },
+  {
+   "id": "R5.B2.source_cases",
+   "pass": true,
+   "expected": 2930,
+   "actual": 2930,
+   "note": ""
+  },
+  {
+   "id": "R5.B3.source_units",
+   "pass": true,
+   "expected": 365,
+   "actual": 365,
+   "note": ""
+  },
+  {
+   "id": "R5.B3.source_cases",
+   "pass": true,
+   "expected": 752,
+   "actual": 752,
+   "note": ""
+  },
+  {
+   "id": "R5.B4.source_units",
+   "pass": true,
+   "expected": 59,
+   "actual": 59,
+   "note": ""
+  },
+  {
+   "id": "R5.B4.source_cases",
+   "pass": true,
+   "expected": 136,
+   "actual": 136,
+   "note": ""
+  },
+  {
+   "id": "R5.B5.source_units",
+   "pass": true,
+   "expected": 85,
+   "actual": 85,
+   "note": ""
+  },
+  {
+   "id": "R5.B5.source_cases",
+   "pass": true,
+   "expected": 176,
+   "actual": 176,
+   "note": ""
+  },
+  {
+   "id": "R5.B6.source_units",
+   "pass": true,
+   "expected": 119,
+   "actual": 119,
+   "note": ""
+  },
+  {
+   "id": "R5.B6.port_field63",
+   "pass": true,
+   "expected": 63,
+   "actual": 63,
+   "note": ""
+  },
+  {
+   "id": "R5.B6.case_ids183",
+   "pass": true,
+   "expected": 183,
+   "actual": 183,
+   "note": ""
+  },
+  {
+   "id": "R5.B6.183_plus_126",
+   "pass": true,
+   "expected": "183+126=309",
+   "actual": 309,
+   "note": ""
+  },
+  {
+   "id": "R5.B7.source_units",
+   "pass": true,
+   "expected": 21,
+   "actual": 21,
+   "note": ""
+  },
+  {
+   "id": "R5.B7.source_cases",
+   "pass": true,
+   "expected": 42,
+   "actual": 42,
+   "note": ""
+  },
+  {
+   "id": "R5.B8.source_units",
+   "pass": true,
+   "expected": 21,
+   "actual": 21,
+   "note": ""
+  },
+  {
+   "id": "R5.B8.source_cases",
+   "pass": true,
+   "expected": 42,
+   "actual": 42,
+   "note": ""
+  },
+  {
+   "id": "R5.total_2165_4447",
+   "pass": true,
+   "expected": "2165/4447",
+   "actual": [
+    2165,
+    4447
+   ],
+   "note": ""
+  },
+  {
+   "id": "R5.doc_states_totals",
+   "pass": true,
+   "expected": "totals stated",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R5.b6_120_63_126",
+   "pass": true,
+   "expected": "explicit arithmetic",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R5.q_sum",
+   "pass": true,
+   "expected": "1385",
+   "actual": 1385,
+   "note": ""
+  },
+  {
+   "id": "R5.subtotals",
+   "pass": true,
+   "expected": "1860/3742 + 305/705",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R6.1.holds18",
+   "pass": true,
+   "expected": "18 reasons match",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R6.2.holds_sum1388",
+   "pass": true,
+   "expected": 1388,
+   "actual": 1388,
+   "note": ""
+  },
+  {
+   "id": "R7.1.edge_rows17",
+   "pass": true,
+   "expected": 17,
+   "actual": 17,
+   "note": ""
+  },
+  {
+   "id": "R7.2.requires15_observes2",
+   "pass": true,
+   "expected": "15/2",
+   "actual": [
+    15,
+    2
+   ],
+   "note": ""
+  },
+  {
+   "id": "R7.3.edge_content",
+   "pass": true,
+   "expected": "17 rows match producer/consumer/type/mandatory",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R7.4.consumer_cards_carry_mandatory",
+   "pass": true,
+   "expected": "downstream cards carry mandatory names",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R8.1.pins_resolved19",
+   "pass": true,
+   "expected": 19,
+   "actual": [
+    "A4",
+    "BP",
+    "D6",
+    "G4",
+    "J1",
+    "J2",
+    "M0",
+    "P5",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "Sd",
+    "W4",
+    "r2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "R8.2.no_unresolved_pin",
+   "pass": true,
+   "expected": "all pins resolve",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R8.3.doc_carries_pin_hashes",
+   "pass": true,
+   "expected": "hash text present for each pin",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R9.1.product_pins5",
+   "pass": true,
+   "expected": "5 product raw hashes in doc",
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "R10.1.op_blocks_identical",
+   "pass": true,
+   "expected": "32 op cards byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.2.edge_identical",
+   "pass": true,
+   "expected": "### 1.4 byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.2.denoms_identical",
+   "pass": true,
+   "expected": "### 2.9 byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.2.arms_identical",
+   "pass": true,
+   "expected": "### 2.10 byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.2.ports_identical",
+   "pass": true,
+   "expected": "### 2.11 byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.2.index_identical",
+   "pass": true,
+   "expected": "### 2.12 byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.2.acceptance_identical",
+   "pass": true,
+   "expected": "### 3.1 byte-identical",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R10.3.hunks_bounded",
+   "pass": true,
+   "expected": "<=15 hunks",
+   "actual": 15,
+   "note": ""
+  },
+  {
+   "id": "R10.4.op_set_unchanged",
+   "pass": true,
+   "expected": "op id sequence identical to r4",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R11.1.no_fin_allow",
+   "pass": true,
+   "expected": "no FIN_ORDER=ALLOW",
+   "actual": "absent",
+   "note": ""
+  },
+  {
+   "id": "R11.2.no_2166",
+   "pass": true,
+   "expected": "no 2,166",
+   "actual": "absent",
+   "note": ""
+  },
+  {
+   "id": "R11.3.no_17_protected",
+   "pass": true,
+   "expected": "no 17 Protected",
+   "actual": "absent",
+   "note": ""
+  },
+  {
+   "id": "R11.4.no_positive_w0_complete",
+   "pass": true,
+   "expected": "no positive claim",
+   "actual": "absent",
+   "note": ""
+  },
+  {
+   "id": "R11.5.status_present",
+   "pass": true,
+   "expected": "3 status tokens",
+   "actual": "ok",
+   "note": ""
+  },
+  {
+   "id": "R11.6.no_placeholders",
+   "pass": true,
+   "expected": "no TBD/XXX",
+   "actual": "absent",
+   "note": ""
+  }
+ ]
+}

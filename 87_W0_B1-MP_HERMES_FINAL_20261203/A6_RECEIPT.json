@@ -1,0 +1,72 @@
+{
+  "schema": "SST.PH01.W0.B1MP.A6_RECEIPT/1",
+  "decision_id": "A6-B1MP-R5-20261203-01",
+  "decision": "ADOPT_DOCUMENT_BOUNDED",
+  "scope": "B1-MP_DOCUMENT_AND_HERMES_NAVIGATION",
+  "candidate": {
+    "document_id": "SST_PLP_PH01_W0_B1-MP",
+    "version": "2026-12-03_r5_HERMES_FINAL",
+    "path": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+    "bytes": 158781,
+    "sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3"
+  },
+  "predecessor": {
+    "version": "2026-12-03_r4_CODEX_FINAL",
+    "sha256": "d888691a391685289a773c9dee817e09ee65a131f7655ab4c977c975cc5ce7cc",
+    "relation": "r5 對 r4：32 Op 卡與關鍵章節逐字不變；只修 3 類導航／版本自指（15 hunks／+27−24 行）",
+    "status": "SUPERSEDED_BY_R5（原 bytes 保留，不刪、不改）"
+  },
+  "a5": {
+    "id": "A5-B1MP-R5-20261203-01",
+    "verdict": "PASS",
+    "checks": 100,
+    "failed": 0,
+    "scope": "EXACT_SET_FIELD_LINKAGE_A5A6_DELIVERY",
+    "negative_controls": "10/10 rejected",
+    "same_criteria_as_r4": "a5_file_oracle.py 判準未改；僅 11 行來源路徑常數改為 hash 解析（K 的 OLD/ 搬移）",
+    "results": "A5_RESULTS.json",
+    "negative_controls_file": "A5_NEGATIVE_CONTROLS.json",
+    "second_layer": {
+      "tool": "hermes_final_review.py",
+      "checks": 63,
+      "failed": 0,
+      "file": "HERMES_FINAL_REVIEW.json"
+    }
+  },
+  "issuer": {
+    "human_owner": "任務具權 OWNER（本次委派 MP §0 明示授權：文件級「主用＋可執行施工」及必要發布）",
+    "recorder": "HERMES",
+    "basis": "受委派文件記錄者；非人類簽章",
+    "not_product_signature": true
+  },
+  "conditions_satisfied": [
+    "同候選 A5 合格（100/100＋63/63）",
+    "文件 scope 內",
+    "不代簽、不冒產品接受／R16",
+    "未洩秘密或 LOCAL_ONLY",
+    "未繞過保護（真 principal／R12／R16 未降）"
+  ],
+  "effective_at": "2026-12-03T12:06:20+08:00",
+  "fallback": {
+    "document_previous": "2026-12-03_r4_CODEX_FINAL（轉歷史主用；bytes 保留）",
+    "product_active": "B1-B3 r7; B4-B8 r4; B0 r34",
+    "product_last_good": "unchanged"
+  },
+  "exclusions": [
+    "product A5",
+    "product A6",
+    "Grant",
+    "R16",
+    "B3 R-12 release",
+    "financial effect",
+    "world effect",
+    "W0_COMPLETE",
+    "W1 admission",
+    "產品 current／LastGood 變更"
+  ],
+  "publication": {
+    "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+    "status": "see PUBLISH_RECEIPT.json",
+    "receipt": "PUBLISH_RECEIPT.json"
+  }
+}
