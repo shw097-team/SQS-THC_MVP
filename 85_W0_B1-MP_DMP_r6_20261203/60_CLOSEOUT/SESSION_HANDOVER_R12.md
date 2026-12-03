@@ -12,7 +12,7 @@
 | R7 | B8 五控制：F01 24/24、F02 63/63（活動規格已閉）、F03 OPEN、A01–A16 原文依 sha 綁定 | `B8_CONTROL_CHECK.json`、`B8_AUDIT_MATRIX.json` |
 | R8 | B7 v6（`hold_reason_rule`，A6-B7COMMIT-V6）＋發布 | 已 COMMIT、已推 |
 | R9 | T1 世代落差歸零：10_CODE 25/25 遠端 byte-equal、CLOSEOUT/HANDOFF 重寫 | 已推（b5b8db8e、d0edb82） |
-| R12 | 衛生：19 件舊收據移舊層、2 件位元重複刪除、`__pycache__` 清除、索引 a6 回填；並發現 v6 的 382 不重現 → **B7 v7 改記 331**（A6-B7COMMIT-V7） | 已 COMMIT、待推（本輪） |
+| R12 | 衛生：19 件舊收據移舊層、2 件位元重複刪除、`__pycache__` 清除、索引 a6 回填；並發現 v6 的 382 不重現 → **B7 v7 改記 331**（A6-B7COMMIT-V7） | 已 COMMIT、已推 `001db6f1` |
 
 ## 2｜現行活動層（只認這一份）
 
@@ -57,6 +57,14 @@
 
 - B0 137／100、B7 exact-set 的 437/453 對帳、F01／F02 的規格判定、B4 locator 18/18、10_CODE 世代同步。
 - 不要為「更新日期」重簽、不要重跑未受影產品、不要把 `90_SUPERSEDED` 的東西搬回活動層。
+
+## 5.1｜發布錨
+
+| 輪 | commit |
+|---|---|
+| R9 世代同步 | `b5b8db8e` → `d0edb82` |
+| R12 衛生＋B7 v7 | `001db6f1` |
+| 收據 | `30_VERIFY/PUBLISH_RECEIPT_r8.json`（R9）、`_r9.json`（R12） |
 
 ## 6｜claim ceiling
 

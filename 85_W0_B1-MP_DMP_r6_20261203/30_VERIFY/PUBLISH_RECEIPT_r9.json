@@ -1,0 +1,45 @@
+{
+ "schema": "SST.PH01.W0.PUBLISH_RECEIPT/1",
+ "claim": "publication record only; not an acceptance",
+ "at": "2026-12-03T14:49:34+0800",
+ "window_id": "WIN-6d66ad76e0db",
+ "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+ "branch": "main",
+ "push": {
+  "from_commit": "d0edb82366cec839653149af89e61abbbce43aa0",
+  "to_commit": "001db6f11cad81187424f24854c3540339bb63b1",
+  "fast_forward": true,
+  "force": false,
+  "manifest_files": 103,
+  "purpose": "hygiene round: published live verify layer reduced to one generation (19 retired, 2 byte-duplicates removed), B7 v7 committed under A6-B7COMMIT-V7-20261203-01, selftest receipts now carry fixture pins, index a6 backfilled, closeout/handover/hygiene/handover-for-new-session published"
+ },
+ "product_committed": {
+  "file": "W0Handoff-TT.draft.v7.md",
+  "sha256": "03b530f4426b4845d69f61cd053bb6d3f40fb18c835620c6d31b4d0e14b9267e",
+  "bytes": 139228,
+  "supersedes": "W0Handoff-TT.draft.v6.md",
+  "readback_equal": true
+ },
+ "remote_readback": {
+  "method": "contents API listing + raw.githubusercontent byte compare at the pushed commit",
+  "live_verify_layer": "remote 12 = local 12, no stragglers",
+  "byte_equal_sample": "10/10 (products v7, CLOSEOUT, HANDOFF, SESSION_HANDOVER_R12, HYGIENE_AUDIT_R12, proposals/F03, PRODUCTS.json, dmp_commit.py, a5_struct_b7_v7.py, hygiene_r12.py)",
+  "superseded_layer_files": 20
+ },
+ "post_publish_checks": {
+  "b7_exact_set": "EXACT 437/453, hard_findings 0",
+  "selftest": "13/13 (fixture pins present)",
+  "a5_struct_b7": "15/15, divergence 331 reproduces",
+  "products_unchanged_others": {
+   "B3": "b9400813",
+   "B4": "914d2941",
+   "B5": "f52c7f9f",
+   "B6": "c936e936"
+  }
+ },
+ "not_published": [
+  "K 私有規格",
+  "window.token、owner key、PAT 副本",
+  "受限原始來源與金融資料"
+ ]
+}
