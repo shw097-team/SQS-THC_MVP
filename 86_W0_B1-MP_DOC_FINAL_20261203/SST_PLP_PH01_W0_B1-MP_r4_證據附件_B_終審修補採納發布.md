@@ -155,7 +155,7 @@
 | 附件 A | `86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_A_來源與原合同.md` | 見 B.9 | 見 `PUBLISH_RECEIPT.json` | 見 `PUBLISH_RECEIPT.json` |
 | 附件 B | `86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_B_終審修補採納發布.md` | 見 B.9 | 見 `PUBLISH_RECEIPT.json` | 見 `PUBLISH_RECEIPT.json` |
 
-**Remote raw base：** `https://raw.githubusercontent.com/shw097-team/SQS-THC_MVP/f777341fdb362b71f92b42ac554199bbc588a28a/86_W0_B1-MP_DOC_FINAL_20261203/`
+**Remote raw base：** 以 `PUBLISH_RECEIPT.json.commit` 為前綴的 `https://raw.githubusercontent.com/shw097-team/SQS-THC_MVP/<receipt.commit>/86_W0_B1-MP_DOC_FINAL_20261203/`；實際 commit／hash 只由該 receipt 記錄。
 
 ## B.12 r3→r4 定案差異
 
