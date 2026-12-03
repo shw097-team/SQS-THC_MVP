@@ -32,11 +32,24 @@ PLAN = {
            "counts": {"units": 85},
            "version_note": "producer repair: B5.U0084/U0085 hold key restored to SLOT:-prefixed "
                            "original key; dispositions, table, units unchanged"},
-    "B7": {"candidate": "W0Handoff-TT.draft.v4.md", "target": "W0Handoff-TT.draft.v4.md",
-           "a6": "A6-B7COMMIT-V4-20261203-01", "supersedes": "W0Handoff-TT.draft.v3.md",
+    "B6": {"candidate": "FHSConsumerExitEdge.draft.v3.md", "target": "FHSConsumerExitEdge.draft.v3.md",
+           "a6": "A6-B6COMMIT-V3-20261203-01", "supersedes": "FHSConsumerExitEdge.draft.v2.md",
+           "counts": {"units": 119, "detail_payload_typed": 111, "detail_payload_prose_kept": 8},
+           "version_note": "detail.payload encoding repaired: 111 list literals become JSON arrays; "
+                           "8 prose units kept as strings; no field type asserted, no ABI claimed, "
+                           "decision/physical_status/writer unchanged"},
+    "B7": {"candidate": "W0Handoff-TT.draft.v5.md", "target": "W0Handoff-TT.draft.v5.md",
+           "a6": "A6-B7COMMIT-V5-20261203-01", "supersedes": "W0Handoff-TT.draft.v4.md",
            "counts": {"units": 21, "hold_set_records": 453, "distinct_hold_keys": 437},
-           "version_note": "B4 joined: 66 reason records over 50 distinct units appended verbatim; "
-                           "input_refs gains b4 and re-pins b5 to v6; multi-reason records preserved"},
+           "version_note": "input_refs.b6 re-pinned to B6 v3; hold_set and every other field "
+                           "identical to v4 (453 records / 437 distinct keys)"},
+    "B7V6": {"candidate": "W0Handoff-TT.draft.v6.md", "target": "W0Handoff-TT.draft.v6.md",
+             "scope_bid": "B7",
+             "a6": "A6-B7COMMIT-V6-20261203-01", "supersedes": "W0Handoff-TT.draft.v5.md",
+             "counts": {"units": 21, "hold_set_records": 453, "distinct_hold_keys": 437},
+             "version_note": "adds hold_reason_rule (the declared per-source rule that resolves the 382 "
+                             "textual divergences) and version 2->3; hold_set / units / expected_set / "
+                             "input_refs byte-identical to v5"},
 }
 
 
@@ -63,7 +76,11 @@ def main(argv: list[str]) -> int:
     scope = win.get("scope") or []
     if isinstance(scope, str):
         scope = [s for s in scope.replace("[", "").replace("]", "").replace("'", "").split(",") if s.strip()]
-    if not any(bid.lower() in str(s).lower() for s in scope):
+    scope_norm = [str(s).strip().lower() for s in scope]
+    need = f"{p.get('scope_bid', bid).lower()}_commit"
+    if need not in scope_norm:
+        # exact membership, not substring: "b5_commit" must not authorise "b15_commit",
+        # and a bid token must not match an unrelated scope entry by accident.
         print(json.dumps({"refused": "SCOPE_NOT_COVERED", "window_scope": scope,
                           "need": f"{bid.lower()}_commit"}, ensure_ascii=False))
         return 4
@@ -109,13 +126,36 @@ def main(argv: list[str]) -> int:
     with open(os.path.join(OPS, f"{p['a6']}.signed.json"), "x", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(rec, ensure_ascii=False, indent=1))
     fd = os.open(target, os.O_CREAT | os.O_EXCL | os.O_WRONLY | getattr(os, "O_BINARY", 0), 0o600)
+    written = 0
     try:
-        os.write(fd, data)
-    finally:
-        os.close(fd)
-    readback = open(target, "rb").read()
-    out.update({"signed": True, "ops_used": s["ops_used"], "readback_equal": readback == data,
-                "written_sha256": sha(readback)})
+        while written < len(data):
+            n = os.write(fd, data[written:])
+            if n <= 0:
+                raise OSError(f"SHORT_WRITE after {written}/{len(data)} bytes")
+            written += n
+        os.fsync(fd)
+    except OSError as exc:
+        try:
+            os.close(fd)
+        except OSError:
+            pass
+        print(json.dumps({"refused": "WRITE_FAILED", "detail": str(exc), "written": written,
+                          "expected": len(data), "target": target, "index_switched": False},
+                         ensure_ascii=False))
+        return 5
+    os.close(fd)
+    with open(target, "rb") as fh:
+        readback = fh.read()
+    ok = readback == data
+    out.update({"signed": True, "ops_used": s["ops_used"], "readback_equal": ok,
+                "written_sha256": sha(readback), "bytes_written": written})
+    if not ok:
+        # A readback mismatch is UNKNOWN, not a licence to switch the programme pointer:
+        # keep the previous current and let WorldReader reconcile the half-written file.
+        out["index_switched"] = False
+        out["state"] = "UNKNOWN_READBACK_MISMATCH"
+        print(json.dumps(out, ensure_ascii=False, indent=1))
+        return 5
     idx_p = os.path.join(R83, "60_CLOSEOUT", "PRODUCTS.json")
     idx = json.loads(open(idx_p, encoding="utf-8").read())
     idx["current"] = [c for c in idx["current"] if c["name"] not in (p["supersedes"], p["target"])]
@@ -124,8 +164,12 @@ def main(argv: list[str]) -> int:
     idx.setdefault("history", []).append({"at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
                                           "wave": "DMP_r6_20261203", "action": "CURRENT_POINTER",
                                           "name": p["target"], "sha256": sha(readback), "a6": p["a6"]})
-    with open(idx_p, "w", encoding="utf-8", newline="\n") as fh:
+    tmp_p = idx_p + ".engineering.new"
+    with open(tmp_p, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(idx, ensure_ascii=False, indent=1))
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp_p, idx_p)  # engineering index only; the product write above is single-file
     out["index_updated"] = True
     print(json.dumps(out, ensure_ascii=False, indent=1))
     return 0 if readback == data else 5

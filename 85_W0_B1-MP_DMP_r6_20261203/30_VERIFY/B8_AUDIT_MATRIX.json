@@ -1,0 +1,283 @@
+{
+ "schema": "SST.PH01.W0.B8_AUDIT_MATRIX/1",
+ "claim": "A01–A16 control text bound by sha and joined to B8's own case table; F02 case-level dispatch counted. No audit executed — every verdict stays NOT_EXECUTED.",
+ "pins": {
+  "CONTROL": {
+   "pin": "dfb004a2350f46825ce4bf7761184fac91d2884b4a564d65f81fc42f7bcae771",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\SST_PLP_PH01_W0_B0-B8_本地GPT_WORK_最小執行控制包_2026-11-24_r1.md"
+   ],
+   "resolved": true,
+   "authoritative_root": "SINGLE"
+  },
+  "AUDIT": {
+   "pin": "04a5d0b523cf15e99ed8d3c53d92c9080bca9170617e34c54b6dd800332a1e51",
+   "hits": [
+    "C:\\Users\\user\\Documents\\Codex\\2026-11-24\\sbl-tpm-sp-plugin-sbl-tpm-9\\outputs\\AUDIT_SST_PLP_PH01_W0_B0-B8_藍圖_整合破壞性驗收審查報告_2026-11-24_r1.md"
+   ],
+   "resolved": true,
+   "authoritative_root": "SINGLE"
+  },
+  "B8": {
+   "pin": "fdd364a767dcfad1f12d56884c779a9b9a592e4b667cadc54ac7ec30fbb3efe8",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B8_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md"
+   ],
+   "resolved": true,
+   "authoritative_root": "SINGLE"
+  },
+  "B6": {
+   "pin": "bab32ae40e0caca101f1fe87c28b5aaf77ce3249dbaecc927cf05f68b59c2f00",
+   "hits": [
+    "C:\\Projects\\Agent_Workspace\\知識庫\\SQS\\【1】SST_PLP_PH01-04\\SST_PLP_PH01_W0_B0-B8\\OLD\\W0_B0-B8_NATIVE_r4\\SST_PLP_PH01_W0_B1-B8_執行控制小包\\SST_PLP_PH01_W0_B6_執行控制小包_實質正文_2026-11-26_r4_Native-first_HERMES_FINAL.md"
+   ],
+   "resolved": true,
+   "authoritative_root": "SINGLE"
+  }
+ },
+ "a_rows_parsed": 16,
+ "matrix": [
+  {
+   "id": "A01",
+   "control_text_bound": true,
+   "batches": "B1/B4/B6",
+   "responsibility": "七 Slot `watch_ui/radar_signal/xs_compile/xs_backtest/at_simulated_order/broker_external_event_read/broker_live_submit`；最後永 DENY 無允許 POS；舊五 action class 非 Slot；r2 §07",
+   "entry_ref": "r2 §07",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A02",
+   "control_text_bound": true,
+   "batches": "B3/B4/B6/B7",
+   "responsibility": "REQ17/18、F14.MIN_STOP/FULL_DURABLE 雙子；§06",
+   "entry_ref": "§06",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A03",
+   "control_text_bound": true,
+   "batches": "B3",
+   "responsibility": "92 DOC→H1→PH/W/B、受影 atom/Reader、TT-REPLACEMENT；§06.1",
+   "entry_ref": "§06.1",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A04",
+   "control_text_bound": true,
+   "batches": "所有 B",
+   "responsibility": "typed graph、四 Ready、2 observes；§03.1",
+   "entry_ref": "§03.1",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A05",
+   "control_text_bound": true,
+   "batches": "B2/B5",
+   "responsibility": "18 HARD/9 PH01/8 E00 TECH 原選型狀態、recipe/parity；§08",
+   "entry_ref": "§08",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A06",
+   "control_text_bound": true,
+   "batches": "B6",
+   "responsibility": "20 Edge、7 root、Q02、authority seam/deadline；§08.3",
+   "entry_ref": "§08.3",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A07",
+   "control_text_bound": true,
+   "batches": "B4",
+   "responsibility": "AuthorityMap、單人衝突、R09/R16/Issuer；§04/05",
+   "entry_ref": "§04/05",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A08",
+   "control_text_bound": true,
+   "batches": "B0–8",
+   "responsibility": "ReadSetRef、跨會話合法接收、B8 回送、停復；§02.1",
+   "entry_ref": "§02.1",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A09",
+   "control_text_bound": true,
+   "batches": "B1/B4/B3",
+   "responsibility": "18 BASE、CH59 差額；§07.1",
+   "entry_ref": "§07.1",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A10",
+   "control_text_bound": true,
+   "batches": "B7",
+   "responsibility": "Q03、四 FUO、WaveSliceMap；§10.1",
+   "entry_ref": "§10.1",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A11",
+   "control_text_bound": true,
+   "batches": "所有 B",
+   "responsibility": "BatchControlDesign、epoch/idempotency、pre/post/unknown；§02.1",
+   "entry_ref": "§02.1",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A12",
+   "control_text_bound": true,
+   "batches": "B8/各 B",
+   "responsibility": "具名 per-atom Case、實際作者回讀；§09",
+   "entry_ref": "§09",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A13",
+   "control_text_bound": true,
+   "batches": "B5/B6",
+   "responsibility": "schema extension/forbidden extra/unknown、hot swap；§08",
+   "entry_ref": "§08",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A14",
+   "control_text_bound": true,
+   "batches": "B0/B2/B5",
+   "responsibility": "原供體實質定位與外部研究，保留缺件；附錄 M",
+   "entry_ref": "",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A15",
+   "control_text_bound": true,
+   "batches": "所有 B",
+   "responsibility": "共用索引/最小充分、PARK_UNTIL_DELTA；§02/09",
+   "entry_ref": "§02/09",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  },
+  {
+   "id": "A16",
+   "control_text_bound": true,
+   "batches": "B6/B7",
+   "responsibility": "8 Port/63欄/126 NEG、六相容組；§07.2/09.2",
+   "entry_ref": "§07.2/09.2",
+   "b8_cases": {
+    "POS": true,
+    "NEG": true
+   },
+   "expected_first_fail": "AUTHOR:AUDIT_REGRESSION_HOLD",
+   "verdict": "NOT_EXECUTED",
+   "resume": "原 AUDIT Reader（非 Maker 權限）逐 A 回原條文取 Expected 後方可判"
+  }
+ ],
+ "f02_dispatch": {
+  "control": "CTL-F02-DISPATCH",
+  "expectation": "63 PORT_FIELD units x (delete_field, wrong_type) = 126 individually named NEG cases",
+  "port_field_units": 63,
+  "delete_field_cases": 63,
+  "wrong_type_cases": 63,
+  "distinct_pairs": 63,
+  "total_named_neg": 126,
+  "verdict": "DISPATCH_COMPLETE",
+  "ceiling": "case rows exist and are individually named; the schema that would judge them is DOC14/H-DOC14, still unbound"
+ },
+ "summary": {
+  "control_text_bound": "16/16",
+  "b8_cases_present": "16/16",
+  "audit_executed": "0/16",
+  "f02": "DISPATCH_COMPLETE"
+ },
+ "ceiling": "Binding the control text and counting the 126 named cases is not an audit verdict, not R16, not acceptance. H-AUDIT16 narrows from 'original text absent' to 'text bound, original AUDIT Reader unbound'."
+}

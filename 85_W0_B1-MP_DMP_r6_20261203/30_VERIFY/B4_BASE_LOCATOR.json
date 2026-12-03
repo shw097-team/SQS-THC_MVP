@@ -1,0 +1,421 @@
+{
+ "schema": "SST.PH01.W0.B4_BASE_LOCATOR/1",
+ "claim": "SOURCE_READ locator resolution only; a found path is not functional, authority or physical proof",
+ "pin": "d3d629e45c50f0c61823ef4dc0b48e756c54f748",
+ "head": "f11d26afecfe3b62f3dd7d975b345a2c3dbfbc68",
+ "tree_sizes": {
+  "at_pin": 938,
+  "at_head": 1012,
+  "disk_files": 5758
+ },
+ "units": 18,
+ "exact_locator": 0,
+ "lead_only": 16,
+ "no_declared_path": 2,
+ "rows": [
+  {
+   "unit_id": "B4.U0010",
+   "key": "BASE-001",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "SQS-THC/src/kernel/fsdt/__init__.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "20_DEV\\b0_reader\\__init__.py",
+       "60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\20_DEV\\b0_reader\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\72_W0_B0_R3_20261127\\10_CODE\\b0_r3_receiver\\__init__.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0011",
+   "key": "BASE-002",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "src/kernel/temporal/__init__.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "20_DEV\\b0_reader\\__init__.py",
+       "60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\20_DEV\\b0_reader\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\72_W0_B0_R3_20261127\\10_CODE\\b0_r3_receiver\\__init__.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0012",
+   "key": "BASE-003",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "src/kernel/knowledge/__init__.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "20_DEV\\b0_reader\\__init__.py",
+       "60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\20_DEV\\b0_reader\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\72_W0_B0_R3_20261127\\10_CODE\\b0_r3_receiver\\__init__.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0013",
+   "key": "BASE-004",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "src/kernel/harness/__init__.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "20_DEV\\b0_reader\\__init__.py",
+       "60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\20_DEV\\b0_reader\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\72_W0_B0_R3_20261127\\10_CODE\\b0_r3_receiver\\__init__.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0014",
+   "key": "BASE-005",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "src/kernel/capability/__init__.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "20_DEV\\b0_reader\\__init__.py",
+       "60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\20_DEV\\b0_reader\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\60_B1\\b1_consumer\\__init__.py",
+       "SST_PH01_W0_B1-MP_PLAN_FINAL_CODEX_20261202\\_publish_wt\\72_W0_B0_R3_20261127\\10_CODE\\b0_r3_receiver\\__init__.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0015",
+   "key": "BASE-006",
+   "payload_reason": "NO_RESOLVABLE_ASSET",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [],
+   "exact_resolution": false,
+   "new_class": "NO_DECLARED_PATH"
+  },
+  {
+   "unit_id": "B4.U0016",
+   "key": "BASE-007",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "SQS/TWICT_RUNTIME_PACK_MANIFEST.yaml",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0017",
+   "key": "BASE-008",
+   "payload_reason": "NO_RESOLVABLE_ASSET",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [],
+   "exact_resolution": false,
+   "new_class": "NO_DECLARED_PATH"
+  },
+  {
+   "unit_id": "B4.U0018",
+   "key": "BASE-009",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "src/backfill_daily.py",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0019",
+   "key": "BASE-010",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "adapters/xq-read-watch.yaml",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0020",
+   "key": "BASE-011",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "adapters/fda-xq-globalwinner-route.yaml",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0021",
+   "key": "BASE-012",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/TEAM.md",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0022",
+   "key": "BASE-013",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\fda_tests\\FDA_DESKTOP_CAPABILITY_MATRIX.yaml"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0023",
+   "key": "BASE-014",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/fda_router.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\fda_tests\\fda_router.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0024",
+   "key": "BASE-015",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/fda_lease.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\fda_tests\\fda_lease.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0025",
+   "key": "BASE-016",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/xq_native_adapter.py",
+     "class": "DISK_BASENAME_LEAD",
+     "evidence": {
+      "candidates": [
+       "SST_PLP_PH01_W0_B1-MP_E5_20261201\\40_OPS\\fda_tests\\xq_native_adapter.py"
+      ]
+     }
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0026",
+   "key": "BASE-017",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  },
+  {
+   "unit_id": "B4.U0027",
+   "key": "BASE-018",
+   "payload_reason": "PATH_UNBOUND",
+   "payload_evidence": {
+    "git": false,
+    "func": false,
+    "auth": false,
+    "phys": false
+   },
+   "declared": [
+    {
+     "declared": "docs/FDA_USER_GUIDE.md",
+     "class": "ABSENT",
+     "evidence": {}
+    }
+   ],
+   "exact_resolution": false,
+   "new_class": "LEAD_ONLY"
+  }
+ ]
+}

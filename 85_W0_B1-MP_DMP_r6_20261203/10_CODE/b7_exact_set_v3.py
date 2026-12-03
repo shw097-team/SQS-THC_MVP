@@ -42,6 +42,34 @@ RE = re.compile(r"<!-- MACHINE_PAYLOAD_BEGIN -->\s*```json\s*(\{.*?\})\s*```", r
 FILES = {"B3": "SourceChildLedger.draft.v2.md", "B4": "BrownfieldFitGap.draft.v4.md",
          "B5": "WheelAdmissionPlan.draft.v6.md", "B6": "FHSConsumerExitEdge.draft.v2.md",
          "B7": "W0Handoff-TT.draft.v4.md"}
+SYMBOL = {"B3": "SourceChildLedger", "B4": "BrownfieldFitGap", "B5": "WheelAdmissionPlan",
+          "B6": "FHSConsumerExitEdge", "B7": "W0Handoff-TT"}
+INDEX_PINS: dict = {}
+
+
+def resolve_from_index(root: Path = PRODUCTS):
+    """`PRODUCTS.json` is the authority for which file is CURRENT.
+
+    Hard-coded version numbers drift the moment a producer advances — they did (B6 v2→v3,
+    B7 v4→v5), and the checker then raised FileNotFoundError on a superseded name while its
+    signed-era receipt still read EXACT against the *old* pins. Resolve names from the index
+    and keep the index digests so a drift is a finding, not a crash.
+    """
+    idx = json.loads((root.parent / "60_CLOSEOUT" / "PRODUCTS.json").read_text(encoding="utf-8"))
+    files, pins = {}, {}
+    for bid, stem in SYMBOL.items():
+        hits = [c for c in idx["current"] if c["name"].startswith(stem)]
+        if len(hits) != 1:
+            raise SystemExit(f"INDEX_AMBIGUOUS:{bid}:{[h['name'] for h in hits]}")
+        files[bid] = hits[0]["name"]
+        pins[bid] = hits[0]["sha256"]
+    return files, pins
+
+
+try:
+    FILES, INDEX_PINS = resolve_from_index()
+except Exception as _exc:  # only when the index is unreachable: keep the historical names
+    print(f"WARN index-unavailable: {_exc!r}", file=sys.stderr)
 SLOT_MAP = {("B5", "CONTRACT-ABI"): "SLOT:CONTRACT-ABI", ("B5", "FHS-EXIT"): "SLOT:FHS-EXIT"}
 HOLD_BEARING = {"EXPECTED_NOT_OBSERVED"}
 
@@ -111,6 +139,9 @@ def declared(pk):
 def evaluate(root: Path = PRODUCTS):
     pk = load(root)
     pins = {b: sha(pk[b][0]) for b in pk}
+    drift = ({b: {"index": INDEX_PINS[b], "actual": pins[b]} for b in pins
+              if INDEX_PINS.get(b) and norm_hex(INDEX_PINS[b]) != norm_hex(pins[b])}
+             if INDEX_PINS and root.resolve() == PRODUCTS.resolve() else {})
     exp, dec = expected_set(pk), declared(pk)
     findings = {"missing": [], "extra": [], "identity": [], "reason": [], "owner": [],
                 "resume": [], "duplicate": [], "count": []}
@@ -171,12 +202,14 @@ def evaluate(root: Path = PRODUCTS):
 
     hard = sum(len(findings[k]) for k in ("missing", "extra", "identity", "reason",
                                          "owner", "resume", "duplicate", "count"))
-    ok = hard == 0 and not refs_missing and not refs_wrong and not refs_unexpected
+    ok = hard == 0 and not refs_missing and not refs_wrong and not refs_unexpected and not drift
     return {
         "schema": "SST.PH01.W0.B7.EXACT_SET/3",
         "claim": "SOURCE_READ engineering evidence; six hardenings; not acceptance, not R16",
         "products_root": str(root),
         "producer_pins": pins,
+        "index_pins": INDEX_PINS,
+        "index_pin_drift": drift,
         "producer_units": {b: len(pk[b][1]["units"]) for b in pk},
         "expected_keys": len(exp),
         "expected_records": sum(v["records"] for v in exp.values()),

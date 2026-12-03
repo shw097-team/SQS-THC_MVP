@@ -1,0 +1,551 @@
+{
+ "schema": "SST.PH01.W0.B4_BASE_LOCATOR/4",
+ "claim": "SOURCE_READ locator resolution only. A found file is not functional, authority or physical proof; func/auth/phys stay NOT_PROVEN for every unit.",
+ "supersedes": "B4_BASE_LOCATOR_V4.json",
+ "supersede_reason": "v2 scanned only the wave root and the SQS-THC_MVP repo tree, so it reported 0/18 resolvable. The declared BASE paths are relative to designated sibling roots (C:\\Projects\\Agent_Workspace\\SQS-THC and the FABRIC tree). v3 resolves by exact join against named roots and attributes each hit to the root that produced it; the root itself remains an assumption pending Repo/Source Owner ratification.",
+ "roots": [
+  [
+   "W",
+   "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace",
+   true
+  ],
+  [
+   "AGENT_WORKSPACE",
+   "C:\\Projects\\Agent_Workspace",
+   true
+  ],
+  [
+   "SQS_THC",
+   "C:\\Projects\\Agent_Workspace\\SQS-THC",
+   true
+  ],
+  [
+   "FABRIC_PARENT",
+   "C:\\Projects\\Agent_Workspace\\FHS\\Fabric",
+   true
+  ],
+  [
+   "FABRIC",
+   "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC",
+   true
+  ],
+  [
+   "FDA_PROJECT",
+   "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation",
+   true
+  ]
+ ],
+ "units": 18,
+ "exact_locator": 15,
+ "root_ambiguous": 0,
+ "unresolved": 1,
+ "no_declared_path": 2,
+ "rows": [
+  {
+   "unit_id": "B4.U0010",
+   "key": "BASE-001",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "resolved": [
+    {
+     "declared": "SQS-THC/src/kernel/fsdt/__init__.py",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "AGENT_WORKSPACE",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\fsdt\\__init__.py",
+       "kind": "FILE",
+       "bytes": 8034,
+       "sha256": "90a5f4d4e27aeafda82d15d439bbfa076cc4f55d70df6ee604b4602bad5598bb"
+      }
+     ],
+     "root": "AGENT_WORKSPACE",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\fsdt\\__init__.py",
+     "kind": "FILE",
+     "bytes": 8034,
+     "sha256": "90a5f4d4e27aeafda82d15d439bbfa076cc4f55d70df6ee604b4602bad5598bb"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0011",
+   "key": "BASE-002",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "resolved": [
+    {
+     "declared": "src/kernel/temporal/__init__.py",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\temporal\\__init__.py",
+       "kind": "FILE",
+       "bytes": 5048,
+       "sha256": "21e0150f8f97f1541e96b452b56571fa1518191a122fa5cf2f1af54ff9483a5d"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\temporal\\__init__.py",
+     "kind": "FILE",
+     "bytes": 5048,
+     "sha256": "21e0150f8f97f1541e96b452b56571fa1518191a122fa5cf2f1af54ff9483a5d"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0012",
+   "key": "BASE-003",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "resolved": [
+    {
+     "declared": "src/kernel/knowledge/__init__.py",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\knowledge\\__init__.py",
+       "kind": "FILE",
+       "bytes": 6722,
+       "sha256": "ea1e13cd7df0cf81059364c7606be4c6c317d78e4a91d3a847c7219465e33da6"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\knowledge\\__init__.py",
+     "kind": "FILE",
+     "bytes": 6722,
+     "sha256": "ea1e13cd7df0cf81059364c7606be4c6c317d78e4a91d3a847c7219465e33da6"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0013",
+   "key": "BASE-004",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "resolved": [
+    {
+     "declared": "src/kernel/harness/__init__.py",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\harness\\__init__.py",
+       "kind": "FILE",
+       "bytes": 7253,
+       "sha256": "288a2a0e474a05fd38b992de5801b0f8f01668741a67c90c0d0e6f6b37ffc27e"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\harness\\__init__.py",
+     "kind": "FILE",
+     "bytes": 7253,
+     "sha256": "288a2a0e474a05fd38b992de5801b0f8f01668741a67c90c0d0e6f6b37ffc27e"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0014",
+   "key": "BASE-005",
+   "payload_reason": "BASENAME_ONLY_LEAD",
+   "resolved": [
+    {
+     "declared": "src/kernel/capability/__init__.py",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\capability\\__init__.py",
+       "kind": "FILE",
+       "bytes": 4449,
+       "sha256": "d2a143c5c970d8a5c2174f051871066fc04c0c9f5863ff4fac253f0cb9d68a41"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\src\\kernel\\capability\\__init__.py",
+     "kind": "FILE",
+     "bytes": 4449,
+     "sha256": "d2a143c5c970d8a5c2174f051871066fc04c0c9f5863ff4fac253f0cb9d68a41"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0015",
+   "key": "BASE-006",
+   "payload_reason": "NO_RESOLVABLE_ASSET",
+   "resolved": [],
+   "new_class": "NO_DECLARED_PATH",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0016",
+   "key": "BASE-007",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "SQS/TWICT_RUNTIME_PACK_MANIFEST.yaml",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\SQS\\TWICT_RUNTIME_PACK_MANIFEST.yaml",
+       "kind": "FILE",
+       "bytes": 1737,
+       "sha256": "ec4245d5a5d57a525045f6c34b5a51371fd0942a89112db2d6c65222e7e75ca6"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\SQS\\TWICT_RUNTIME_PACK_MANIFEST.yaml",
+     "kind": "FILE",
+     "bytes": 1737,
+     "sha256": "ec4245d5a5d57a525045f6c34b5a51371fd0942a89112db2d6c65222e7e75ca6"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0017",
+   "key": "BASE-008",
+   "payload_reason": "NO_RESOLVABLE_ASSET",
+   "resolved": [],
+   "new_class": "NO_DECLARED_PATH",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0018",
+   "key": "BASE-009",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "src/backfill_daily.py",
+     "class": "ABSENT_ACROSS_DECLARED_ROOTS",
+     "hits": []
+    }
+   ],
+   "new_class": "UNRESOLVED",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0019",
+   "key": "BASE-010",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "adapters/xq-read-watch.yaml",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\adapters\\xq-read-watch.yaml",
+       "kind": "FILE",
+       "bytes": 850,
+       "sha256": "84e3ac67d77ce76987e368a644e98be66ce1fe64e3e347d0acf1f7b6d721096a"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\adapters\\xq-read-watch.yaml",
+     "kind": "FILE",
+     "bytes": 850,
+     "sha256": "84e3ac67d77ce76987e368a644e98be66ce1fe64e3e347d0acf1f7b6d721096a"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0020",
+   "key": "BASE-011",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "adapters/fda-xq-globalwinner-route.yaml",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "SQS_THC",
+       "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\adapters\\fda-xq-globalwinner-route.yaml",
+       "kind": "FILE",
+       "bytes": 3402,
+       "sha256": "8f65c29f2b51975d1d81d512cab6bef36601db519ebd2b5aa231144ec3f15bb7"
+      }
+     ],
+     "root": "SQS_THC",
+     "path": "C:\\Projects\\Agent_Workspace\\SQS-THC\\adapters\\fda-xq-globalwinner-route.yaml",
+     "kind": "FILE",
+     "bytes": 3402,
+     "sha256": "8f65c29f2b51975d1d81d512cab6bef36601db519ebd2b5aa231144ec3f15bb7"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0021",
+   "key": "BASE-012",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/TEAM.md",
+     "class": "EXACT_MULTI_ROOT_IDENTICAL",
+     "hits": [
+      {
+       "root": "AGENT_WORKSPACE",
+       "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\TEAM.md",
+       "kind": "FILE",
+       "bytes": 5768,
+       "sha256": "1936a4651ef549cce50f5ecec9a45a712c7bf92adab0ffd12afa12ff3d43a311"
+      },
+      {
+       "root": "FABRIC_PARENT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\TEAM.md",
+       "kind": "FILE",
+       "bytes": 5768,
+       "sha256": "1936a4651ef549cce50f5ecec9a45a712c7bf92adab0ffd12afa12ff3d43a311"
+      }
+     ],
+     "root": "AGENT_WORKSPACE",
+     "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\TEAM.md",
+     "kind": "FILE",
+     "bytes": 5768,
+     "sha256": "1936a4651ef549cce50f5ecec9a45a712c7bf92adab0ffd12afa12ff3d43a311"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0022",
+   "key": "BASE-013",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+     "class": "EXACT_MULTI_ROOT_IDENTICAL",
+     "hits": [
+      {
+       "root": "AGENT_WORKSPACE",
+       "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+       "kind": "FILE",
+       "bytes": 11110,
+       "sha256": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4"
+      },
+      {
+       "root": "FABRIC_PARENT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+       "kind": "FILE",
+       "bytes": 11110,
+       "sha256": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4"
+      }
+     ],
+     "root": "AGENT_WORKSPACE",
+     "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\FDA_DESKTOP_CAPABILITY_MATRIX.yaml",
+     "kind": "FILE",
+     "bytes": 11110,
+     "sha256": "9406456db853e9e6597c30ed400240808c7b0c777dd49c34eb611bf4c863d6c4"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0023",
+   "key": "BASE-014",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/fda_router.py",
+     "class": "EXACT_MULTI_ROOT_IDENTICAL",
+     "hits": [
+      {
+       "root": "AGENT_WORKSPACE",
+       "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\fda_router.py",
+       "kind": "FILE",
+       "bytes": 1115,
+       "sha256": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c"
+      },
+      {
+       "root": "FABRIC_PARENT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\fda_router.py",
+       "kind": "FILE",
+       "bytes": 1115,
+       "sha256": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c"
+      }
+     ],
+     "root": "AGENT_WORKSPACE",
+     "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\fda_router.py",
+     "kind": "FILE",
+     "bytes": 1115,
+     "sha256": "c3d64650a6e0c6fd3d99b5236c30c4cb03b7621be9763299e335ac1c6ed95e6c"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0024",
+   "key": "BASE-015",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/fda_lease.py",
+     "class": "EXACT_MULTI_ROOT_IDENTICAL",
+     "hits": [
+      {
+       "root": "AGENT_WORKSPACE",
+       "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\fda_lease.py",
+       "kind": "FILE",
+       "bytes": 2510,
+       "sha256": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2"
+      },
+      {
+       "root": "FABRIC_PARENT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\fda_lease.py",
+       "kind": "FILE",
+       "bytes": 2510,
+       "sha256": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2"
+      }
+     ],
+     "root": "AGENT_WORKSPACE",
+     "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\fda_lease.py",
+     "kind": "FILE",
+     "bytes": 2510,
+     "sha256": "856580b533b547a82772de8624c78792d669cb11bb9cb99551c7141a06594db2"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0025",
+   "key": "BASE-016",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "FABRIC/fabric-desktop-automation/xq_native_adapter.py",
+     "class": "EXACT_MULTI_ROOT_IDENTICAL",
+     "hits": [
+      {
+       "root": "AGENT_WORKSPACE",
+       "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\xq_native_adapter.py",
+       "kind": "FILE",
+       "bytes": 6631,
+       "sha256": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4"
+      },
+      {
+       "root": "FABRIC_PARENT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\xq_native_adapter.py",
+       "kind": "FILE",
+       "bytes": 6631,
+       "sha256": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4"
+      }
+     ],
+     "root": "AGENT_WORKSPACE",
+     "path": "C:\\Projects\\Agent_Workspace\\FABRIC\\fabric-desktop-automation\\xq_native_adapter.py",
+     "kind": "FILE",
+     "bytes": 6631,
+     "sha256": "7655c411b5dfebd2da01364f665d82a5c31db7ad66ba2ce0521214401915ddc4"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0026",
+   "key": "BASE-017",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "governance/FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "FDA_PROJECT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\governance\\FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+       "kind": "FILE",
+       "bytes": 2995,
+       "sha256": "6e1c808e278592f2b4d75c6296b4b81d9e227a2f21e188c9594b18085bbf0f8f"
+      }
+     ],
+     "root": "FDA_PROJECT",
+     "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\governance\\FDA_DEFERRED_SEMIAUTO_CONTRACT.yaml",
+     "kind": "FILE",
+     "bytes": 2995,
+     "sha256": "6e1c808e278592f2b4d75c6296b4b81d9e227a2f21e188c9594b18085bbf0f8f"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  },
+  {
+   "unit_id": "B4.U0027",
+   "key": "BASE-018",
+   "payload_reason": "PATH_UNBOUND",
+   "resolved": [
+    {
+     "declared": "docs/FDA_USER_GUIDE.md",
+     "class": "EXACT_SINGLE_ROOT",
+     "hits": [
+      {
+       "root": "FDA_PROJECT",
+       "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\docs\\FDA_USER_GUIDE.md",
+       "kind": "FILE",
+       "bytes": 22327,
+       "sha256": "21a3d22b26e499b1bad10dc7fb0235402b460c3138e0fd719e7791d120815ee5"
+      }
+     ],
+     "root": "FDA_PROJECT",
+     "path": "C:\\Projects\\Agent_Workspace\\FHS\\Fabric\\FABRIC\\fabric-desktop-automation\\docs\\FDA_USER_GUIDE.md",
+     "kind": "FILE",
+     "bytes": 22327,
+     "sha256": "21a3d22b26e499b1bad10dc7fb0235402b460c3138e0fd719e7791d120815ee5"
+    }
+   ],
+   "new_class": "EXACT_LOCATOR",
+   "function_evidence": "NOT_PROBED",
+   "authority_evidence": "NOT_BOUND",
+   "physical_evidence": "NOT_OBSERVED"
+  }
+ ]
+}

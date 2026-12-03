@@ -54,13 +54,18 @@ def arm(arms, ident, mutation, check, expected):
 
 
 def main():
+    out_name = "SELFTEST_B7_V3.rev2.json"
+    argv = sys.argv[1:]
+    for i, a in enumerate(argv):
+        if a == "--out":
+            out_name = argv[i + 1]
     arms = []
 
     arm(arms, "A00_POS_BASELINE", None,
         lambda r: (r["verdict"] == "EXACT" and r["hard_findings"] == 0
                    and r["expected_keys"] == 437 and r["expected_records"] == 453,
                    {"verdict": r["verdict"], "hard": r["hard_findings"]}),
-        {"mutation": "none (committed B5 v6 / B7 v4)",
+        {"mutation": "none (current product set, resolved from PRODUCTS.json)",
          "first_fail": "none — EXACT 437 keys / 453 records"})
 
     # H1 digest case: uppercase hex must still verify
@@ -181,7 +186,7 @@ def main():
            "passed": passed, "total": len(arms), "arms": arms,
            "verdict": "PASS" if passed == len(arms) else "FAIL"}
     OUT.mkdir(parents=True, exist_ok=True)
-    tgt = OUT / "SELFTEST_B7_V3.rev2.json"
+    tgt = OUT / out_name
     text = json.dumps(res, ensure_ascii=False, indent=1)
     with open(tgt, "x", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
