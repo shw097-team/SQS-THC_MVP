@@ -5,9 +5,9 @@
   "branch": "main",
   "base_commit": "f11d26afecfe3b62f3dd7d975b345a2c3dbfbc68",
   "target_dir": "86_W0_B1-MP_DOC_FINAL_20261203",
-  "commit": "f777341fdb362b71f92b42ac554199bbc588a28a",
-  "tree": "091aa152874147ea36af8060f371a72cea621728",
-  "published_at": "2026-12-03T11:19:22+08:00",
+  "commit": "a53b04c89162eeb8af2e010f51be3be2eacdaf84",
+  "tree": "b8101f4188af94dc84cad52de2c812289ec931fc",
+  "published_at": "2026-12-03T11:24:00+08:00",
   "files": [
     {
       "name": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
@@ -22,7 +22,7 @@
       "scope": "hermes-prompt",
       "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_啟動續工薄PROMPT.md",
       "local_sha256": "bb530d9b3447bd23adeb6453a1e90466f19b502b04a6009b3b54b234237fbbcf",
-      "raw_sha256": "bb530d9b3447bd23adeb6453a1e90466f19b502b04a6009b3b54b234237fbbcf",
+      "raw_sha256": "0d2a9146f6eebdd0f4deebcd4941287ff5eb9c0a050854066dbedba1454aed72",
       "readback": "PASS"
     },
     {
@@ -38,7 +38,7 @@
       "scope": "evidence-b",
       "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_B_終審修補採納發布.md",
       "local_sha256": "a945dec6825820166d051350ac646c58d7b032399725e15c2e1e72dfe33201f3",
-      "raw_sha256": "a945dec6825820166d051350ac646c58d7b032399725e15c2e1e72dfe33201f3",
+      "raw_sha256": "0a53faeb9e603acea61e5ded78b6e57d32f73a15c5e3867c324840f6757b489e",
       "readback": "PASS"
     }
   ],
