@@ -1,0 +1,179 @@
+{
+  "schema": "SST.PH01.W0.B1MP.PUBLISH_RECEIPT/1",
+  "status": "PUBLISHED",
+  "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+  "branch": "main",
+  "base_commit": "5192f6a80e326bb7e8bd4b560c7006c6adfb38f1",
+  "document_commit": "2fb3f938d9c264f0927160ed8d824cc6851ebfea",
+  "document_tree": "06bde957741ca1b8c9d17810681b1138f82f7828",
+  "target_dir": "87_W0_B1-MP_HERMES_FINAL_20261203",
+  "published_at": "2026-12-03T12:20:00+08:00",
+  "candidate": {
+    "path": "87_W0_B1-MP_HERMES_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+    "bytes": 158781,
+    "sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3"
+  },
+  "files": [
+    {
+      "name": "00_唯一入口_主用_20261203_r5.md",
+      "scope": "entry",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/00_唯一入口_主用_20261203_r5.md",
+      "bytes": 2245,
+      "local_sha256": "8cd071566dd55434319ab9490be39ef8dbac5be0727c9e9ea55a04ac043ce8d8",
+      "raw_sha256": "8cd071566dd55434319ab9490be39ef8dbac5be0727c9e9ea55a04ac043ce8d8",
+      "git_blob": "0c2ac0a5f6588e354b41e90ed5cb864ea478eae2",
+      "readback": "PASS"
+    },
+    {
+      "name": "A5_NEGATIVE_CONTROLS.json",
+      "scope": "a5-negative-controls",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/A5_NEGATIVE_CONTROLS.json",
+      "bytes": 3114,
+      "local_sha256": "28d06fd4b7fb7fe71f1fe2435b3f41eb14fe1f8eb639d12b4e41af4edf141bdf",
+      "raw_sha256": "28d06fd4b7fb7fe71f1fe2435b3f41eb14fe1f8eb639d12b4e41af4edf141bdf",
+      "git_blob": "dedccf47011afef23cd2218fee2ec361bfc1643e",
+      "readback": "PASS"
+    },
+    {
+      "name": "A5_RESULTS.json",
+      "scope": "a5-results",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/A5_RESULTS.json",
+      "bytes": 16076,
+      "local_sha256": "feacc4e14bde45007f8b4d69e14edbf6deaf3fd0da94af0990d1d6b889e3a044",
+      "raw_sha256": "feacc4e14bde45007f8b4d69e14edbf6deaf3fd0da94af0990d1d6b889e3a044",
+      "git_blob": "46666d369b6456f5c040b29361d9d54939f99a71",
+      "readback": "PASS"
+    },
+    {
+      "name": "A5_VERDICT.md",
+      "scope": "a5-verdict",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/A5_VERDICT.md",
+      "bytes": 4019,
+      "local_sha256": "b016857ddcf8e4f1e1c7497c461d3f634849ab0c47997eac5ed4ed5786d7bd6f",
+      "raw_sha256": "b016857ddcf8e4f1e1c7497c461d3f634849ab0c47997eac5ed4ed5786d7bd6f",
+      "git_blob": "4889fe6cb4b835f6007386fd30ee305dcbcd5929",
+      "readback": "PASS"
+    },
+    {
+      "name": "A6_RECEIPT.json",
+      "scope": "a6-receipt-json",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/A6_RECEIPT.json",
+      "bytes": 2561,
+      "local_sha256": "92050a9b1cb1ba287e094e8b3db85db292932729cae8414e6b33308b36b1663e",
+      "raw_sha256": "92050a9b1cb1ba287e094e8b3db85db292932729cae8414e6b33308b36b1663e",
+      "git_blob": "b7a68f1754bdb13e4ef0411bbe741c81bac4da95",
+      "readback": "PASS"
+    },
+    {
+      "name": "A6_RECEIPT.md",
+      "scope": "a6-receipt-md",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/A6_RECEIPT.md",
+      "bytes": 5262,
+      "local_sha256": "cf5cd2d015e9dbf3778af471f2cfbae98370eed70f033afbb68abbf59da6a561",
+      "raw_sha256": "cf5cd2d015e9dbf3778af471f2cfbae98370eed70f033afbb68abbf59da6a561",
+      "git_blob": "afad4c21b66980f5275e375b6b97ac526fc84e3d",
+      "readback": "PASS"
+    },
+    {
+      "name": "HERMES_FINAL_REVIEW.json",
+      "scope": "hermes-review",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/HERMES_FINAL_REVIEW.json",
+      "bytes": 9197,
+      "local_sha256": "2cf78d8dac8f1c4775b785bb25ec4a5919d636ceca5aab91e94cf42806bb8f33",
+      "raw_sha256": "2cf78d8dac8f1c4775b785bb25ec4a5919d636ceca5aab91e94cf42806bb8f33",
+      "git_blob": "63decab7237f324c43b3234636af3801b8553740",
+      "readback": "PASS"
+    },
+    {
+      "name": "MANIFEST.sha256",
+      "scope": "manifest",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/MANIFEST.sha256",
+      "bytes": 1477,
+      "local_sha256": "98dd1c2ea07e456f3d3b22140101cf5d4eda67cc0a194c4b858b4f6f57d3b2b9",
+      "raw_sha256": "98dd1c2ea07e456f3d3b22140101cf5d4eda67cc0a194c4b858b4f6f57d3b2b9",
+      "git_blob": "dd76b20b8b6ce3cbce0470a4b571698495630c35",
+      "readback": "PASS"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_r5_啟動續工薄PROMPT.md",
+      "scope": "hermes-prompt",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r5_啟動續工薄PROMPT.md",
+      "bytes": 2816,
+      "local_sha256": "c190261ef12ed0d19d3d18da56db2b1e66b15b39f19c156b07d9439f4c10c6e6",
+      "raw_sha256": "c190261ef12ed0d19d3d18da56db2b1e66b15b39f19c156b07d9439f4c10c6e6",
+      "git_blob": "42d260d57f250be255eb6eef308fddfddddeca57",
+      "readback": "PASS"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_r5_證據附件_A_來源與原合同.md",
+      "scope": "evidence-a",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r5_證據附件_A_來源與原合同.md",
+      "bytes": 15720,
+      "local_sha256": "4daa50af1f914d5f99ee60718a205d7a164d292d7c8aeed01b9eacfa4953197a",
+      "raw_sha256": "4daa50af1f914d5f99ee60718a205d7a164d292d7c8aeed01b9eacfa4953197a",
+      "git_blob": "2147998d0fc7cef8b4a86a4876d34a47eecddb58",
+      "readback": "PASS"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_r5_證據附件_B_終審修補採納發布.md",
+      "scope": "evidence-b",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r5_證據附件_B_終審修補採納發布.md",
+      "bytes": 9853,
+      "local_sha256": "51268137b2027b5492d0f209dc240c2f32c54c1754a8436afaf20f92f5727a4d",
+      "raw_sha256": "51268137b2027b5492d0f209dc240c2f32c54c1754a8436afaf20f92f5727a4d",
+      "git_blob": "4d6fc778b5ad97cd73482db1a262399d82823cc9",
+      "readback": "PASS"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+      "scope": "document-body",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r5_HERMES_FINAL.md",
+      "bytes": 158781,
+      "local_sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3",
+      "raw_sha256": "d95604c7ce07426cb14b95ed567b90574d7421011edabf8dcf62a117ef590bf3",
+      "git_blob": "661c406880d98fa8e2a50087687663a53022997c",
+      "readback": "PASS"
+    },
+    {
+      "name": "a5_file_oracle_pathfix.py",
+      "scope": "oracle(program)",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/a5_file_oracle_pathfix.py",
+      "bytes": 17810,
+      "local_sha256": "2ca9e6d7e4c4b1d1156480edbd05e9f473d932fc46b8ca0f7086fec8ab00c594",
+      "raw_sha256": "2ca9e6d7e4c4b1d1156480edbd05e9f473d932fc46b8ca0f7086fec8ab00c594",
+      "git_blob": "6f1213aff6a647ba07828467bac95e1b1597118f",
+      "readback": "PASS"
+    },
+    {
+      "name": "a5_negative_controls.py",
+      "scope": "negative-controls(program)",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/a5_negative_controls.py",
+      "bytes": 4578,
+      "local_sha256": "06c4da2252a8d9ea99d245f53867be401d2d12dc5efd3829165e790b8dae5dd1",
+      "raw_sha256": "06c4da2252a8d9ea99d245f53867be401d2d12dc5efd3829165e790b8dae5dd1",
+      "git_blob": "49abdf9e1c1d38b35564bb8ebc21c6b5a18dca61",
+      "readback": "PASS"
+    },
+    {
+      "name": "hermes_final_review.py",
+      "scope": "review(program)",
+      "remote_path": "87_W0_B1-MP_HERMES_FINAL_20261203/hermes_final_review.py",
+      "bytes": 16253,
+      "local_sha256": "1de317420cbfa7848d5ba90384398982fc3b406bb0266b1b46f448f4ce953b22",
+      "raw_sha256": "1de317420cbfa7848d5ba90384398982fc3b406bb0266b1b46f448f4ce953b22",
+      "git_blob": "31a680278da146352e88003952cc7242afdf6ed8",
+      "readback": "PASS"
+    }
+  ],
+  "readback_method": "git fetch origin main → git cat-file blob <blob> → sha256; 每個檔案 local_sha256 == raw_sha256；同時 remote main 與 document_commit 相同",
+  "excluded": [
+    "LOCAL_ONLY 原 maps（UNIT_CASE_MAP_B1-B3 / B4-B8）",
+    "B6 126 欄級 NEG 明細",
+    "原 S1-S8 raw 與原 Oracle 原件",
+    "secrets/tokens/private keys",
+    "受限金融/FDA 資料",
+    "產品 products/ 任何檔案"
+  ],
+  "product_effect": "NONE",
+  "note": "四個文件檔（正文／PROMPT／附件 A／附件 B）與證據同在本 commit；本 receipt 於下一個合法增量發布，不自嵌自身 commit hash。r4 目錄 86_W0_B1-MP_DOC_FINAL_20261203/ 保持不變、不刪。"
+}
