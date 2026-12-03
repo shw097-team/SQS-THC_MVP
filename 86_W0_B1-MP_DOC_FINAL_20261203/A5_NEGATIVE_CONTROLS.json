@@ -1,0 +1,82 @@
+{
+ "schema": "SST.PH01.W0.B1MP.A5_NEG/1",
+ "candidate": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\SST_PLP_PH01_W0_B1-MP_CODEX_FINAL_20261203\\SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
+ "results": [
+  {
+   "variant": "delete_B4_FIT",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 1,
+   "failed_ids": [
+    "ops.set"
+   ]
+  },
+  {
+   "variant": "denominator_2166",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 1,
+   "failed_ids": [
+    "denominator.no_2166"
+   ]
+  },
+  {
+   "variant": "fin_allow",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 1,
+   "failed_ids": [
+    "status.no_fin_allow"
+   ]
+  },
+  {
+   "variant": "w0_complete",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 3,
+   "failed_ids": [
+    "status.w0_complete_only_negative",
+    "status.w0_partial_present",
+    "status.W0_PARTIAL"
+   ]
+  },
+  {
+   "variant": "edges_16",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 1,
+   "failed_ids": [
+    "edges.heading_formula"
+   ]
+  },
+  {
+   "variant": "thin_b4",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 1,
+   "failed_ids": [
+    "ops.affected_contract_substantive"
+   ]
+  },
+  {
+   "variant": "wrong_fuo",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 2,
+   "failed_ids": [
+    "fuo.exact_keys",
+    "fuo.exact_keys_all"
+   ]
+  },
+  {
+   "variant": "drop_a6",
+   "exit": 1,
+   "verdict": "FAIL",
+   "failed": 1,
+   "failed_ids": [
+    "a6.no_missing_token"
+   ]
+  }
+ ],
+ "all_rejected": true
+}

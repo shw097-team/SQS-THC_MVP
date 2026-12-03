@@ -1,0 +1,50 @@
+{
+  "schema": "SST.PH01.W0.B1MP.A6_RECEIPT/1",
+  "decision_id": "A6-B1MP-R4-20261203-01",
+  "decision": "ADOPT_DOCUMENT_BOUNDED",
+  "scope": "B1-MP_DOCUMENT_AND_HERMES_NAVIGATION",
+  "candidate": {
+    "document_id": "SST_PLP_PH01_W0_B1-MP",
+    "version": "2026-12-03_r4_CODEX_FINAL",
+    "path": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
+    "bytes": 156991,
+    "sha256": "d888691a391685289a773c9dee817e09ee65a131f7655ab4c977c975cc5ce7cc"
+  },
+  "a5": {
+    "id": "A5-B1MP-R4-20261203-01",
+    "verdict": "PASS",
+    "checks": 100,
+    "failed": 0,
+    "scope": "EXACT_SET_FIELD_LINKAGE_A5A6_DELIVERY",
+    "negative_controls": "8/8 rejected",
+    "results": "A5_RESULTS.json",
+    "negative_controls_file": "A5_NEGATIVE_CONTROLS.json"
+  },
+  "issuer": {
+    "human_owner": "task owner explicit delegation (this request)",
+    "recorder": "CODEX",
+    "not_product_signature": true
+  },
+  "effective_at": "2026-12-03T11:08:32+08:00",
+  "fallback": {
+    "document_previous": "2026-12-03_r3 (SUPERSEDED_CANDIDATE)",
+    "product_active": "B1-B3 r7; B4-B8 r4; B0 r34",
+    "product_last_good": "unchanged"
+  },
+  "exclusions": [
+    "product A5",
+    "product A6",
+    "Grant",
+    "R16",
+    "B3 R-12 release",
+    "financial effect",
+    "world effect",
+    "W0_COMPLETE",
+    "W1 admission"
+  ],
+  "publication": {
+    "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+    "status": "see PUBLISH_RECEIPT.json",
+    "receipt": "PUBLISH_RECEIPT.json"
+  }
+}

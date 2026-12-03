@@ -1,0 +1,53 @@
+{
+  "schema": "SST.PH01.W0.B1MP.PUBLISH_RECEIPT/1",
+  "status": "PENDING",
+  "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+  "branch": "main",
+  "base_commit": "f11d26afecfe3b62f3dd7d975b345a2c3dbfbc68",
+  "target_dir": "86_W0_B1-MP_DOC_FINAL_20261203",
+  "commit": null,
+  "tree": null,
+  "published_at": null,
+  "files": [
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
+      "scope": "document-body",
+      "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
+      "local_sha256": "d888691a391685289a773c9dee817e09ee65a131f7655ab4c977c975cc5ce7cc",
+      "raw_sha256": null,
+      "readback": "PENDING"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_r4_啟動續工薄PROMPT.md",
+      "scope": "hermes-prompt",
+      "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_啟動續工薄PROMPT.md",
+      "local_sha256": "bb530d9b3447bd23adeb6453a1e90466f19b502b04a6009b3b54b234237fbbcf",
+      "raw_sha256": null,
+      "readback": "PENDING"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_r4_證據附件_A_來源與原合同.md",
+      "scope": "evidence-a",
+      "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_A_來源與原合同.md",
+      "local_sha256": "c71785b1c427e70e12146d31bc0a5ca142d88fe99dacb0000e937d3d6dbdc29a",
+      "raw_sha256": null,
+      "readback": "PENDING"
+    },
+    {
+      "name": "SST_PLP_PH01_W0_B1-MP_r4_證據附件_B_終審修補採納發布.md",
+      "scope": "evidence-b",
+      "remote_path": "86_W0_B1-MP_DOC_FINAL_20261203/SST_PLP_PH01_W0_B1-MP_r4_證據附件_B_終審修補採納發布.md",
+      "local_sha256": "a945dec6825820166d051350ac646c58d7b032399725e15c2e1e72dfe33201f3",
+      "raw_sha256": null,
+      "readback": "PENDING"
+    }
+  ],
+  "excluded": [
+    "LOCAL_ONLY original maps",
+    "original S1-S8 raw",
+    "secrets/tokens/private keys",
+    "restricted financial data"
+  ],
+  "product_effect": "NONE",
+  "note": "The four document files are frozen; this receipt is updated in the next legal increment with the actual commit and raw readback. Do not claim publication while status=PENDING."
+}

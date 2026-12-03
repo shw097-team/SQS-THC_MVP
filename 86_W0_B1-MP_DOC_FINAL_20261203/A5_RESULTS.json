@@ -1,0 +1,831 @@
+{
+ "schema": "SST.PH01.W0.B1MP.A5_FILE/1",
+ "candidate": "C:\\Projects\\Agent_Workspace\\FHS-5_Workspace\\SST_PLP_PH01_W0_B1-MP_CODEX_FINAL_20261203\\SST_PLP_PH01_W0_B1-MP_單一MD_2026-12-03_r4_CODEX_FINAL.md",
+ "candidate_sha256": "d888691a391685289a773c9dee817e09ee65a131f7655ab4c977c975cc5ce7cc",
+ "candidate_bytes": 156991,
+ "scope": "EXACT_SET_FIELD_LINKAGE_A5A6_DELIVERY (document only)",
+ "checks_total": 100,
+ "checks_passed": 100,
+ "checks_failed": 0,
+ "verdict": "PASS",
+ "failed": [],
+ "checks": [
+  {
+   "id": "candidate.utf8",
+   "pass": true,
+   "expected": "strict UTF-8",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "candidate.no_replacement_char",
+   "pass": true,
+   "expected": "no U+FFFD",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "candidate.nonempty",
+   "pass": true,
+   "expected": ">100k chars",
+   "actual": 108259,
+   "detail": ""
+  },
+  {
+   "id": "candidate.version_r4",
+   "pass": true,
+   "expected": "2026-12-03_r4_CODEX_FINAL",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "candidate.adopted_status",
+   "pass": true,
+   "expected": "DOCUMENT_ADOPTED_BOUNDED",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "candidate.a5_id",
+   "pass": true,
+   "expected": "A5-B1MP-R4-20261203-01",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "candidate.a6_id",
+   "pass": true,
+   "expected": "A6-B1MP-R4-20261203-01",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "ops.set",
+   "pass": true,
+   "expected": [
+    "B1.REPO",
+    "B1.BASE",
+    "B1.FDA",
+    "B1.ROOTS",
+    "B2.QROWS",
+    "B2.HARD",
+    "B2.META",
+    "B2.RETURN",
+    "B3.JOIN",
+    "B3.CHILD",
+    "B3.ROUTE",
+    "B3.COMMIT",
+    "B4.JOIN",
+    "B4.FIT",
+    "B4.AUTH",
+    "B4.COMMIT",
+    "B5.JOIN",
+    "B5.SELECT",
+    "B5.RECIPE",
+    "B5.COMMIT",
+    "B6.JOIN",
+    "B6.EXIT",
+    "B6.PORT",
+    "B6.COMMIT",
+    "B7.JOIN",
+    "B7.WAVE",
+    "B7.FUO",
+    "B7.COMMIT",
+    "B8.EXPECTED",
+    "B8.READ",
+    "B8.CHECK",
+    "B8.RETURN"
+   ],
+   "actual": [
+    "B1.REPO",
+    "B1.BASE",
+    "B1.FDA",
+    "B1.ROOTS",
+    "B2.QROWS",
+    "B2.HARD",
+    "B2.META",
+    "B2.RETURN",
+    "B3.JOIN",
+    "B3.CHILD",
+    "B3.ROUTE",
+    "B3.COMMIT",
+    "B4.JOIN",
+    "B4.FIT",
+    "B4.AUTH",
+    "B4.COMMIT",
+    "B5.JOIN",
+    "B5.SELECT",
+    "B5.RECIPE",
+    "B5.COMMIT",
+    "B6.JOIN",
+    "B6.EXIT",
+    "B6.PORT",
+    "B6.COMMIT",
+    "B7.JOIN",
+    "B7.WAVE",
+    "B7.FUO",
+    "B7.COMMIT",
+    "B8.EXPECTED",
+    "B8.READ",
+    "B8.CHECK",
+    "B8.RETURN"
+   ],
+   "detail": ""
+  },
+  {
+   "id": "ops.11_fields_and_affected",
+   "pass": true,
+   "expected": "32/32 11 fields + 受影合同",
+   "actual": [],
+   "detail": ""
+  },
+  {
+   "id": "ops.affected_contract_substantive",
+   "pass": true,
+   "expected": "32/32 >=120 chars with substantive marker",
+   "actual": [],
+   "detail": ""
+  },
+  {
+   "id": "count.B1",
+   "pass": true,
+   "expected": [
+    30,
+    60
+   ],
+   "actual": [
+    30,
+    60
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B2",
+   "pass": true,
+   "expected": [
+    1465,
+    2930
+   ],
+   "actual": [
+    1465,
+    2930
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B3",
+   "pass": true,
+   "expected": [
+    365,
+    752
+   ],
+   "actual": [
+    365,
+    752
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B4",
+   "pass": true,
+   "expected": [
+    59,
+    136
+   ],
+   "actual": [
+    59,
+    136
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B5",
+   "pass": true,
+   "expected": [
+    85,
+    176
+   ],
+   "actual": [
+    85,
+    176
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B6",
+   "pass": true,
+   "expected": [
+    119,
+    309
+   ],
+   "actual": [
+    119,
+    309
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B7",
+   "pass": true,
+   "expected": [
+    21,
+    42
+   ],
+   "actual": [
+    21,
+    42
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.B8",
+   "pass": true,
+   "expected": [
+    21,
+    42
+   ],
+   "actual": [
+    21,
+    42
+   ],
+   "detail": ""
+  },
+  {
+   "id": "count.total",
+   "pass": true,
+   "expected": "2,165 / 4,447",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source.B1.units",
+   "pass": true,
+   "expected": 30,
+   "actual": 30,
+   "detail": ""
+  },
+  {
+   "id": "source.B1.cases",
+   "pass": true,
+   "expected": 60,
+   "actual": 60,
+   "detail": ""
+  },
+  {
+   "id": "source.B2.units",
+   "pass": true,
+   "expected": 1465,
+   "actual": 1465,
+   "detail": ""
+  },
+  {
+   "id": "source.B2.cases",
+   "pass": true,
+   "expected": 2930,
+   "actual": 2930,
+   "detail": ""
+  },
+  {
+   "id": "source.B3.units",
+   "pass": true,
+   "expected": 365,
+   "actual": 365,
+   "detail": ""
+  },
+  {
+   "id": "source.B3.cases",
+   "pass": true,
+   "expected": 752,
+   "actual": 752,
+   "detail": ""
+  },
+  {
+   "id": "source.B4.units",
+   "pass": true,
+   "expected": 59,
+   "actual": 59,
+   "detail": ""
+  },
+  {
+   "id": "source.B4.cases",
+   "pass": true,
+   "expected": 136,
+   "actual": 136,
+   "detail": ""
+  },
+  {
+   "id": "source.B5.units",
+   "pass": true,
+   "expected": 85,
+   "actual": 85,
+   "detail": ""
+  },
+  {
+   "id": "source.B5.cases",
+   "pass": true,
+   "expected": 176,
+   "actual": 176,
+   "detail": ""
+  },
+  {
+   "id": "source.B6.units",
+   "pass": true,
+   "expected": 119,
+   "actual": 119,
+   "detail": ""
+  },
+  {
+   "id": "source.B6.case_ids_183",
+   "pass": true,
+   "expected": 183,
+   "actual": 183,
+   "detail": ""
+  },
+  {
+   "id": "source.B6.field_units_63",
+   "pass": true,
+   "expected": 63,
+   "actual": 63,
+   "detail": ""
+  },
+  {
+   "id": "source.B6.183_plus_126",
+   "pass": true,
+   "expected": "183+126=309",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "source.B7.units",
+   "pass": true,
+   "expected": 21,
+   "actual": 21,
+   "detail": ""
+  },
+  {
+   "id": "source.B7.cases",
+   "pass": true,
+   "expected": 42,
+   "actual": 42,
+   "detail": ""
+  },
+  {
+   "id": "source.B8.units",
+   "pass": true,
+   "expected": 21,
+   "actual": 21,
+   "detail": ""
+  },
+  {
+   "id": "source.B8.cases",
+   "pass": true,
+   "expected": 42,
+   "actual": 42,
+   "detail": ""
+  },
+  {
+   "id": "edges.count",
+   "pass": true,
+   "expected": 17,
+   "actual": 17,
+   "detail": ""
+  },
+  {
+   "id": "edges.requires15_observes2",
+   "pass": true,
+   "expected": "15/2",
+   "actual": [
+    15,
+    2
+   ],
+   "detail": ""
+  },
+  {
+   "id": "edges.heading_formula",
+   "pass": true,
+   "expected": "17 邊（15 requires＋2 observes）",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "edge.1",
+   "pass": true,
+   "expected": "B0->B1 requires SourceReadSet/2",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.2",
+   "pass": true,
+   "expected": "B0->B2 requires SourceReadSet/2",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.3",
+   "pass": true,
+   "expected": "B0->B3 requires SourceReadSet/2",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.4",
+   "pass": true,
+   "expected": "B1->B4 requires RepoReadSet",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.5",
+   "pass": true,
+   "expected": "B1->B6 observes B4.RepoReadSetRef",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.6",
+   "pass": true,
+   "expected": "B2->B3 requires ToolReadSet",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.7",
+   "pass": true,
+   "expected": "B2->B5 requires ToolReadSet",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.8",
+   "pass": true,
+   "expected": "B3->B4 requires SourceChildLedger",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.9",
+   "pass": true,
+   "expected": "B3->B5 requires SourceChildLedger",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.10",
+   "pass": true,
+   "expected": "B3->B6 observes B4/B5.SourceChildLedgerRef",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.11",
+   "pass": true,
+   "expected": "B3->B7 requires SourceChildLedger",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.12",
+   "pass": true,
+   "expected": "B4->B6 requires BrownfieldFitGap",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.13",
+   "pass": true,
+   "expected": "B4->B7 requires BrownfieldFitGap",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.14",
+   "pass": true,
+   "expected": "B5->B6 requires WheelAdmissionPlan",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.15",
+   "pass": true,
+   "expected": "B5->B7 requires WheelAdmissionPlan",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.16",
+   "pass": true,
+   "expected": "B6->B7 requires FHSConsumerExitEdge",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "edge.17",
+   "pass": true,
+   "expected": "B7->B8 requires W0Handoff-TT",
+   "actual": "ok",
+   "detail": ""
+  },
+  {
+   "id": "commits.five",
+   "pass": true,
+   "expected": "5 files",
+   "actual": "all present",
+   "detail": ""
+  },
+  {
+   "id": "domains.12",
+   "pass": true,
+   "expected": "12 names",
+   "actual": "all present",
+   "detail": ""
+  },
+  {
+   "id": "ready.4",
+   "pass": true,
+   "expected": "4 states",
+   "actual": "all present",
+   "detail": ""
+  },
+  {
+   "id": "b1.arms9",
+   "pass": true,
+   "expected": "9 arms",
+   "actual": "all present",
+   "detail": ""
+  },
+  {
+   "id": "b6.edges20",
+   "pass": true,
+   "expected": "20 IDs",
+   "actual": "all present",
+   "detail": ""
+  },
+  {
+   "id": "b6.ports8_fields63",
+   "pass": true,
+   "expected": "8 ports / 63 fields",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "b6.compat6",
+   "pass": true,
+   "expected": "6 compat",
+   "actual": "all present",
+   "detail": ""
+  },
+  {
+   "id": "b6.arithmetic",
+   "pass": true,
+   "expected": "183+126=309",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "b3.kind.protected11",
+   "pass": true,
+   "expected": "PROTECTED 11",
+   "actual": "CHILD 11、DOC_BRIDGE 92、H1_ROUTE 81、CHILD_ROUTE 90、BEHAVIOR_ROUTE 73、PROTECTED 11、RECOVERY 2、AUTHORITY_SEAM 5",
+   "detail": ""
+  },
+  {
+   "id": "b3.no_17_protected",
+   "pass": true,
+   "expected": "no 17 Protected",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "b2.q_arithmetic",
+   "pass": true,
+   "expected": "440+513+378+54=1385",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "denominator.no_2166",
+   "pass": true,
+   "expected": "no 2,166",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "status.no_fin_allow",
+   "pass": true,
+   "expected": "no FIN_ORDER=ALLOW",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "status.w0_complete_only_negative",
+   "pass": true,
+   "expected": "all W0_COMPLETE lines negative/conditional",
+   "actual": [],
+   "detail": ""
+  },
+  {
+   "id": "status.w0_partial_present",
+   "pass": true,
+   "expected": ">=3 W0_PARTIAL",
+   "actual": 6,
+   "detail": ""
+  },
+  {
+   "id": "fuo.exact_keys",
+   "pass": true,
+   "expected": "4 exact S7 FUO keys",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "fuo.exact_keys_all",
+   "pass": true,
+   "expected": "each exact key >=2 occurrences",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "a6.no_missing_token",
+   "pass": true,
+   "expected": "no A6-MISSING",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "a5.no_missing_token",
+   "pass": true,
+   "expected": "no A5-MISSING",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "holds.18_reasons",
+   "pass": true,
+   "expected": "18 reasons",
+   "actual": [],
+   "detail": ""
+  },
+  {
+   "id": "holds.sum1388",
+   "pass": true,
+   "expected": 1388,
+   "actual": 1388,
+   "detail": ""
+  },
+  {
+   "id": "status.W0_PARTIAL",
+   "pass": true,
+   "expected": "W0_PARTIAL",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "status.W1_NOT_ADMITTED",
+   "pass": true,
+   "expected": "W1_NOT_ADMITTED",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "status.FIN_ORDER=DENY",
+   "pass": true,
+   "expected": "FIN_ORDER=DENY",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "claim.no_w0_complete_positive",
+   "pass": true,
+   "expected": "no positive W0_COMPLETE",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "claim.no_product_accepted_positive",
+   "pass": true,
+   "expected": "no product accepted",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "placeholder.none",
+   "pass": true,
+   "expected": "no TBD/XXX",
+   "actual": "none",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.BP",
+   "pass": true,
+   "expected": "d496af7f12bfc6cfa675099ac62774dda904df2280f80ae6d627f0b13feb86b3",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.r2",
+   "pass": true,
+   "expected": "d31d990acd08017a1e51b3aad91dd57e3b7f13293222dba5e747047d1acee2be",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.P5",
+   "pass": true,
+   "expected": "112edce31cf2ae9e69101709e7e650f4564ca098709e0e621daedcf747138192",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.SΔ",
+   "pass": true,
+   "expected": "60993e12b3b0da6938d619e2e499010dc834a91df68cf255021c221721a0e982",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.D6",
+   "pass": true,
+   "expected": "f49d30142015f96c60e788c9a7833d4d7883b23a3d37b94205b09b8cae2651f0",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.J1",
+   "pass": true,
+   "expected": "82f1bcf7651a0fa9fc190a91a93e36c4dac65559f96afec20cd092a7418b448b",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.J2",
+   "pass": true,
+   "expected": "5771358b38b3b75e748ebebcb5edba100880673f3f38f9c4a8ea569d59c220a9",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.G4",
+   "pass": true,
+   "expected": "660bce4e18a29f82f3b640121b4c97e9ee85b7863899afad149b01c98bf8c4cf",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.A4",
+   "pass": true,
+   "expected": "bd680ae2c5b002537a2ad50e3e1439ad3424e02a0830488f96fd31ff36344d0b",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.W4",
+   "pass": true,
+   "expected": "7e132ec8d29d4f89c3e15dce05b32a95b9a5f0adc60f3f8a2030ec0f81f5e8ca",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "source_hash.M0",
+   "pass": true,
+   "expected": "91119ce12f3805392410903f903093ab13d6042da7c9ed06ae4c0532a98a8316",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "product_hash.SourceChildLedger.draft.v2.md",
+   "pass": true,
+   "expected": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "product_hash.BrownfieldFitGap.draft.v4.md",
+   "pass": true,
+   "expected": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "product_hash.WheelAdmissionPlan.draft.v6.md",
+   "pass": true,
+   "expected": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "product_hash.FHSConsumerExitEdge.draft.v3.md",
+   "pass": true,
+   "expected": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+   "actual": "present",
+   "detail": ""
+  },
+  {
+   "id": "product_hash.W0Handoff-TT.draft.v5.md",
+   "pass": true,
+   "expected": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
+   "actual": "present",
+   "detail": ""
+  }
+ ]
+}
