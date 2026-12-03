@@ -1,12 +1,20 @@
 {
  "schema": "SST.PH01.W0.B7.SELFTEST/3",
  "claim": "discriminating selftest of the v3 consumer; one POS + eleven single mutations + a rule-totality check",
- "passed": 12,
+ "fixture_pins": {
+  "B3": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
+  "B4": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
+  "B5": "f52c7f9f4db162ca712f9f267cb47e0ad3a8be08fbabb46c197af72c4e19e857",
+  "B6": "c936e936a0945ca83cf94d588361ad0cf9a5936737bc7f343db0f5ed149fa7a5",
+  "B7": "03b530f4426b4845d69f61cd053bb6d3f40fb18c835620c6d31b4d0e14b9267e"
+ },
+ "fixture_generation": "resolved from PRODUCTS.json (the receipt is only valid for these bytes)",
+ "passed": 13,
  "total": 13,
  "arms": [
   {
    "id": "A00_POS_BASELINE",
-   "mutation": "none (committed B5 v6 / B7 v4)",
+   "mutation": "none (current product set, resolved from PRODUCTS.json)",
    "got": {
     "verdict": "EXACT",
     "hard": 0
@@ -30,11 +38,13 @@
    "id": "A02_REF_DIGEST_WRONG_NIBBLE",
    "mutation": "input_refs.b4 first nibble changed",
    "got": {
-    "refs_wrong": []
+    "refs_wrong": [
+     "b4"
+    ]
    },
    "expected_first_fail": "input_refs_wrong contains b4",
-   "pass": false,
-   "verdict": "EXACT"
+   "pass": true,
+   "verdict": "HOLD_SET_NOT_EXACT"
   },
   {
    "id": "A03_EMPTY_HOLD_SET",
@@ -141,5 +151,5 @@
    "verdict": "EXACT"
   }
  ],
- "verdict": "FAIL"
+ "verdict": "PASS"
 }

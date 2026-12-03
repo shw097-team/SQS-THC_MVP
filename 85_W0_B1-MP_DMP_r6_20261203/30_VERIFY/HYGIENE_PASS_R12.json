@@ -1,0 +1,21 @@
+{
+ "superseded": [],
+ "duplicates_deleted": [],
+ "junk": [],
+ "kept_live": [
+  "A5_STRUCT_B6_V3.rev2.json",
+  "A5_STRUCT_B7_V7.json",
+  "B4_BASE_LOCATOR_V5.json",
+  "B4_FUNC_PROBE.json",
+  "B7_EXACT_SET_V3.POST_V7.json",
+  "B7_V7_BUILD.json",
+  "B8_AUDIT_MATRIX.json",
+  "B8_CONTROL_CHECK.json",
+  "HYGIENE_PASS_R12.json",
+  "NATIVE_SIGN_SELFTEST.json",
+  "PUBLISH_RECEIPT_r8.json",
+  "SELFTEST_B7_V3.POST_V7.json"
+ ],
+ "schema": "SST.PH01.W0.HYGIENE_PASS/1",
+ "applied": true
+}

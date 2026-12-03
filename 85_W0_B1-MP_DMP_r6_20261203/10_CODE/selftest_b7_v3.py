@@ -181,8 +181,11 @@ def main():
         shutil.rmtree(d, ignore_errors=True)
 
     passed = sum(1 for a in arms if a["pass"])
+    pins = {b: M.sha((M.PRODUCTS / fn).read_bytes()) for b, fn in M.FILES.items()}
     res = {"schema": "SST.PH01.W0.B7.SELFTEST/3",
            "claim": "discriminating selftest of the v3 consumer; one POS + eleven single mutations + a rule-totality check",
+           "fixture_pins": pins,
+           "fixture_generation": "resolved from PRODUCTS.json (the receipt is only valid for these bytes)",
            "passed": passed, "total": len(arms), "arms": arms,
            "verdict": "PASS" if passed == len(arms) else "FAIL"}
     OUT.mkdir(parents=True, exist_ok=True)

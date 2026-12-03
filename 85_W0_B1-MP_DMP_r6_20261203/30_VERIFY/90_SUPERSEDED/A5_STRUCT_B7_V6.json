@@ -1,0 +1,86 @@
+{
+ "schema": "SST.PH01.W0.A5_STRUCT/1",
+ "subject": "W0Handoff-TT.draft.v6.md",
+ "claim": "author-side structural check of v6 vs v5 and of the embedded rule; not a separated A5, not an acceptance, not R16",
+ "v6_sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+ "v6_bytes": 138558,
+ "v5_sha256": "b21074131e0e8ef5f9ef5789d2bfbcb82c42d48c15b452a0313f2a032dc6410a",
+ "semantic_delta": [
+  "hold_reason_rule",
+  "version"
+ ],
+ "divergence_recomputation": {
+  "records": 453,
+  "textually_equal": 122,
+  "textually_divergent": 331,
+  "producer_reason_unbound": 0
+ },
+ "rule_measured_declared": {
+  "hold_records": 453,
+  "distinct_keys": 437,
+  "textual_divergences_resolved": 382,
+  "codes_outside_rule": 0
+ },
+ "checks": [
+  {
+   "check": "v5_and_v6_present",
+   "pass": true
+  },
+  {
+   "check": "units_count",
+   "pass": true
+  },
+  {
+   "check": "unit_identity_order_equal",
+   "pass": true
+  },
+  {
+   "check": "semantic_delta_is_exactly_version_and_rule",
+   "pass": true
+  },
+  {
+   "check": "hold_set_identical",
+   "pass": true
+  },
+  {
+   "check": "units_identical",
+   "pass": true
+  },
+  {
+   "check": "expected_set_identical",
+   "pass": true
+  },
+  {
+   "check": "input_refs_identical",
+   "pass": true
+  },
+  {
+   "check": "hold_set_shape",
+   "pass": true
+  },
+  {
+   "check": "rule_has_identity",
+   "pass": true
+  },
+  {
+   "check": "rule_covers_five_sources",
+   "pass": true
+  },
+  {
+   "check": "rule_states_totality",
+   "pass": true
+  },
+  {
+   "check": "rule_measured_matches_body",
+   "pass": true
+  },
+  {
+   "check": "measured_382_reproduces",
+   "pass": false
+  }
+ ],
+ "passed": 13,
+ "total": 14,
+ "verdict": "FAIL",
+ "ceiling": "structural only: the rule's correctness rests on the exact-set rule-totality arm (A12), not on this file"
+}

@@ -1,0 +1,95 @@
+{
+ "schema": "SST.PH01.W0.A5_STRUCT/1",
+ "subject": "W0Handoff-TT.draft.v7.md",
+ "claim": "author-side structural check of v6 vs v5 and of the embedded rule; not a separated A5, not an acceptance, not R16",
+ "v7_sha256": "03b530f4426b4845d69f61cd053bb6d3f40fb18c835620c6d31b4d0e14b9267e",
+ "v7_bytes": 139228,
+ "v6_sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+ "semantic_delta": [
+  "hold_reason_rule",
+  "version"
+ ],
+ "divergence_recomputation": {
+  "records": 453,
+  "textually_equal": 122,
+  "textually_divergent": 331,
+  "producer_reason_unbound": 0
+ },
+ "rule_measured_declared": {
+  "hold_records": 453,
+  "distinct_keys": 437,
+  "textual_divergences": 331,
+  "comparison_rule": "for every hold record: B7's `reason` vs the enclosing producer unit's own hold reason(s) (membership); a B7-sourced record is compared to its unit's disposition. `textual_divergences` counts records where no producer reason matches verbatim.",
+  "reproduced_by": "10_CODE/a5_struct_b7_v6.py (divergence_count) on the then-current product set",
+  "superseded_figure": {
+   "value": 382,
+   "why_not_carried": "382 predates B6's producer reasons entering the comparison set: 382 = 331 + 51, and 51 is exactly B6's hold-record count. A metric whose value depends on which producers happened to be loaded is retired, not re-stated."
+  }
+ },
+ "checks": [
+  {
+   "check": "v6_and_v7_present",
+   "pass": true
+  },
+  {
+   "check": "units_count",
+   "pass": true
+  },
+  {
+   "check": "unit_identity_order_equal",
+   "pass": true
+  },
+  {
+   "check": "semantic_delta_is_exactly_version_and_rule",
+   "pass": true
+  },
+  {
+   "check": "hold_set_identical",
+   "pass": true
+  },
+  {
+   "check": "units_identical",
+   "pass": true
+  },
+  {
+   "check": "expected_set_identical",
+   "pass": true
+  },
+  {
+   "check": "input_refs_identical",
+   "pass": true
+  },
+  {
+   "check": "hold_set_shape",
+   "pass": true
+  },
+  {
+   "check": "rule_has_identity",
+   "pass": true
+  },
+  {
+   "check": "rule_covers_five_sources",
+   "pass": true
+  },
+  {
+   "check": "rule_states_totality",
+   "pass": true
+  },
+  {
+   "check": "rule_unchanged_outside_measured",
+   "pass": true
+  },
+  {
+   "check": "rule_measured_matches_body",
+   "pass": true
+  },
+  {
+   "check": "measured_divergence_reproduces",
+   "pass": true
+  }
+ ],
+ "passed": 15,
+ "total": 15,
+ "verdict": "PASS",
+ "ceiling": "structural only: the rule's correctness rests on the exact-set rule-totality arm (A12), not on this file"
+}

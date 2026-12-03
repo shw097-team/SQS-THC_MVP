@@ -5,12 +5,14 @@
   {
    "name": "SourceChildLedger.draft.v2.md",
    "sha256": "b9400813dfe8eae5ca9d6225c0f881bc78739211e08bb90e429a3bf0c8d348c1",
-   "status": "CURRENT"
+   "status": "CURRENT",
+   "a6": "A6-B3COMMIT-V2-20260812-01"
   },
   {
    "name": "BrownfieldFitGap.draft.v4.md",
    "sha256": "914d29415e7dc4c81ac0fdf1d71dd00cd82a37cb27f55741623adf61b3facd80",
-   "status": "CURRENT"
+   "status": "CURRENT",
+   "a6": "A6-B4COMMIT-V4-20260812-01"
   },
   {
    "name": "WheelAdmissionPlan.draft.v6.md",
@@ -27,11 +29,11 @@
    "supersedes": "FHSConsumerExitEdge.draft.v2.md"
   },
   {
-   "name": "W0Handoff-TT.draft.v6.md",
-   "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+   "name": "W0Handoff-TT.draft.v7.md",
+   "sha256": "03b530f4426b4845d69f61cd053bb6d3f40fb18c835620c6d31b4d0e14b9267e",
    "status": "CURRENT",
-   "a6": "A6-B7COMMIT-V6-20261203-01",
-   "supersedes": "W0Handoff-TT.draft.v5.md"
+   "a6": "A6-B7COMMIT-V7-20261203-01",
+   "supersedes": "W0Handoff-TT.draft.v6.md"
   }
  ],
  "last_good": [
@@ -238,6 +240,20 @@
    "name": "W0Handoff-TT.draft.v6.md",
    "sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
    "a6": "A6-B7COMMIT-V6-20261203-01"
+  },
+  {
+   "at": "2026-12-03T14:45:11+0800",
+   "wave": "DMP_r6_20261203",
+   "action": "CURRENT_POINTER",
+   "name": "W0Handoff-TT.draft.v7.md",
+   "sha256": "03b530f4426b4845d69f61cd053bb6d3f40fb18c835620c6d31b4d0e14b9267e",
+   "a6": "A6-B7COMMIT-V7-20261203-01"
+  },
+  {
+   "at": "2026-12-03T14:30:00+0800",
+   "wave": "DMP_r6_20261203",
+   "action": "A6_BACKFILL",
+   "detail": "current B3/B4 entries carried no a6 field; backfilled from the existing signed receipts (ids kept verbatim, incl. their 20260812 date defect)"
   }
  ]
 }

@@ -1,40 +1,52 @@
-# SST_PLP_PH01_W0｜E5 最小收斂結案 HANDOFF（2026-12-02）
+# SST_PLP_PH01_W0｜正式 HANDOFF（2026-12-03）
 
-> **本檔為歷史（E5 輪）。** 現行唯一 HANDOFF 在 `…SST_PLP_PH01_W0_B1-MP_DMP_r6/60_CLOSEOUT/HANDOFF.md`（明細版 `HANDOFF_DMP_r6.md`）；下表產品 sha 多已取代，勿照此接續。
+> 唯一現行 HANDOFF（明細版：同目錄 `HANDOFF_DMP_r6.md`，含 §10 R7 續接）
+> `W0_PARTIAL`｜`W1_NOT_ADMITTED`｜`FIN_ORDER=DENY`｜產品接受 0 件
 
-## 1｜可直接消費的結果
+## 1｜可直接消費（不重做）
 
-| 產物 | 路徑 | 身份 |
+| 產物 | 位置 | 身份 |
 |---|---|---|
-| B3 產品 draft | `products/SourceChildLedger.draft.md` | sha `4f51b7d2f6f122bf2a0b1146e10e207db449d81d9c3e4de85c78ed8a122d17a3`，365 列 |
-| B3 in-memory 202 | `30_VERIFY/B3_INMEMORY_202.json` | 90 Unit／202 Case，202 PASS |
-| B3 COMMIT 收據 | `40_OPS/B3_COMMIT_RECEIPT.json` | A6-B3COMMIT-20261202-01，preimage ABSENT，readback true |
-| B1 RepoReadSet | `30_VERIFY/B1_REPO_READSET.json` | FABRIC `765df628…`，23/23 |
-| B4 JOIN | `30_VERIFY/B4_JOIN.json` | 23 accepted，FIT 0/90 HOLD |
-| B2 ToolReadSet | `30_VERIFY/B2_TOOLREADSET.json` | 1,465 列；B3/B5 mandatory 1,411 收／54 拒 |
-| B4 FitGap v1 | `products/BrownfieldFitGap.draft.md` | 已持久化（inventory，非完整 FIT/AUTH），sha `702b4e40…` |
-| B5 Wheel v1 | `products/WheelAdmissionPlan.draft.md` | 已持久化（inventory），sha `f748cda2…` |
-| D1–D5 A6 | `40_OPS/A6-D1D5-20261202-01.signed.json` | A5 structural PASS，16 checks |
-| E2E 切片 | `30_VERIFY/E2E_SLICE.json` | B6/B7 ACCEPT、B8 PASS＋2 NEG |
-| B4 v2 | `products/BrownfieldFitGap.draft.v2.md` | 已 COMMIT `A6-B4COMMIT-V2`，sha `63935d38…` |
-| B5 v4 | `products/WheelAdmissionPlan.draft.v4.md` | 已 COMMIT `A6-B5COMMIT-V4`，`6fe5989e…` |
-| B6 | `products/FHSConsumerExitEdge.draft.md` | 已 COMMIT `A6-B6COMMIT`，`c92eba4d…`，119 Unit |
-| B7 | `products/W0Handoff-TT.draft.md` | 已 COMMIT `A6-B7COMMIT`，`014ee5ba…`，21 Unit |
+| 五份產品 current | `…E5_MIN_CLOSEOUT_20261202/products/` | B3 `b9400813`／B4 `914d2941`／B5 `f52c7f9f`／B6 `c936e936`／B7 `03b530f4`（v7） |
+| 產品索引 | 同根 `60_CLOSEOUT/PRODUCTS.json` | current 5／last_good 15，逐筆 path＋sha＋a6 |
+| A6 收據 | `SST_PLP_PH01_W0_B1-MP_DMP_r6/40_OPS/*.signed.json` | B5 V6／B6 V3／B7 V4／V5／V6／V7 |
+| B7 exact-set | `30_VERIFY/B7_EXACT_SET_V3.POST_V7.json` | `EXACT 437/453`、`hard_findings 0` |
+| B7 自測 | `30_VERIFY/SELFTEST_B7_V3.POST_V7.json` | 13/13（含 `fixture_pins`，與產物世代綁定） |
+| B7 結構 | `30_VERIFY/A5_STRUCT_B7_V7.json` | 15/15（含 331 重算） |
+| B4 探針 | `30_VERIFY/B4_FUNC_PROBE.json` | 7 資產 `FUNC_POS_NEG_EXECUTED`、零副作用（正控＋元控制） |
+| B8 五控制 | `30_VERIFY/B8_CONTROL_CHECK.json` | F01 24/24、F02 63/63、F03 OPEN、A01A16 BOUND |
+| B8 審計矩陣 | `30_VERIFY/B8_AUDIT_MATRIX.json` | A01–A16 16/16 綁定、0/16 執行；F02 dispatch 126 |
+| F03 提案 | `60_CLOSEOUT/proposals/PD_PATCH_F03_PROPOSAL.md` | `PROPOSAL_NOT_ADOPTED`（規格層，非產品） |
+| 發布收據 | `30_VERIFY/PUBLISH_RECEIPT_r7.json`、`_r8.json` | commit 固定連結見檔內 |
 
-## 2｜下一個合法動作（按解鎖順序）
+## 2｜新 session 開工順序
 
-1. **B6/B7**：B4/B5 已 COMMIT，但 B6 需 edge_ref/authority_seam/physical_status（DOC14 ABI 或雙端採納替代），B7 需四 Outcome＋Wheel 的 digest/hold_set；先做 B6 一個真必要 Edge 的退出計畫＋SQS_ONLY 窄驗證。
-2. **B5 54 ROUTE 的原 requiredness**：B2 TECH_ROUTE 54 列仍無原權威值（B3/B5 mandatory 拒）；需原 R17／Tool 權威或具權裁定，不以猜值補。
-3. **R16 Reader**：需真獨立具權 principal；作者側 202 PASS 不能代。
-4. **發布**：接入 Git credential helper 後，增量推送本輪可散布產物（去敏）；P 全文與 LOCAL_ONLY raw 不上推。
+1. `skill_view('sst-w0-batch-execution')`＋`references/hold-set-join.md`、`references/controls-and-drift.md`。
+2. 讀本檔與 `HANDOFF_DMP_r6.md`（§5 具名 HOLD、§10 R7 續接）。
+3. 核現地：`products/` 5 檔 sha、`PRODUCTS.json` current、`40_OPS` 5 張 A6。
+4. `python 10_CODE/b7_exact_set_v3.py --out <新名>` → 應得 `EXACT 437/453`；`selftest_b7_v3.py --out <新名>` → 13/13。**兩者都吃 `--out`**，且檔名由 index 解析（勿改回寫死版本號）。
+5. `owner_window.py status`；不足再請 OWNER 開窗（一次成批，勿為文字單開）。
+6. 才動 §5 的具名 HOLD；其餘合法 READ／DEV 可並行。
 
-## 3｜權位
+## 3｜不要做
 
-- 本輪 window `WIN-fbf0c1b236dc` 已使用 2/12 ops（A6-D1D5、A6-B3COMMIT），結束時關閉。
-- 新 COMMIT（B4–B7）需新窗口＋精確 WriteSet／OutputRoot／preimage；不得重用本窗 token。
+- 不重跑 B0（137／100）、不重簽未受影版本、不為更新日期開窗。
+- 不以 hold 記錄自身字串 join（會得 52/2 假數）；以所屬 unit 的 key 為權威。
+- 不以「case id 存在」代替「三個 FirstFail 互異」（F01 的真 predicate）。
+- 不以結構 PASS／COMMIT／程序分離／局部切片冒充接受。
+- 不把 A01–A16 的「原文已綁」讀成「已審結」（0/16 執行）。
 
-## 4｜不可做
+## 4｜下一步（依可動性）
 
-- 不得把 B3 202 作者側 PASS 加入全域接受；不得以 365 列 draft 宣 B3 完成（需原 Reader/R16）。
-- 不得改 E4/E5 freeze、B0、K、原 active pin。
-- 不得把五 COMMIT 合併為一交易；B4–B7 各自獨立檔、獨立簽、獨立 readback。
+| 序 | 工作 | 需窗口 | 前置 |
+|---:|---|---|---|
+| 1 | F03 PD_PATCH 採納（原 B5 作者） | 否（規格層） | 規格 A5／A6 |
+| 2 | B2 80 non-Q 父源 raw／B3 11 Child 原值 | 否 | 原 Domain／Source Reader |
+| 3 | DOC14 或雙端等價 ABI | 否 | 原 Port 雙端具權 |
+| 4 | R16 真分離 Checker | 否 | 非同一 Maker 權限＋四負控 |
+| 5 | C02 B0 R/P/M | 否 | 原 `RequiredSetSpec`＋B0 Reader |
+| 6 | W1 讀回與自身准入 | 否 | W1 入口包＋四 Ready |
+
+## 5｜claim ceiling
+
+同 `CLOSEOUT.md` §6：可主張實物、pins、控制與綁定；不主張任何接受、審結、R16、W0 完成或 W1 准入。

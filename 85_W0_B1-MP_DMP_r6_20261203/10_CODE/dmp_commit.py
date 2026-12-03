@@ -50,6 +50,14 @@ PLAN = {
              "version_note": "adds hold_reason_rule (the declared per-source rule that resolves the 382 "
                              "textual divergences) and version 2->3; hold_set / units / expected_set / "
                              "input_refs byte-identical to v5"},
+    "B7V7": {"candidate": "W0Handoff-TT.draft.v7.md", "target": "W0Handoff-TT.draft.v7.md",
+             "scope_bid": "B7",
+             "a6": "A6-B7COMMIT-V7-20261203-01", "supersedes": "W0Handoff-TT.draft.v6.md",
+             "counts": {"units": 21, "hold_set_records": 453, "distinct_hold_keys": 437},
+             "version_note": "hold_reason_rule.measured replaced: the carried 382 was a stale-generation "
+                             "figure (382 = 331 + B6's 51 records, which the original comparison predated); "
+                             "current measurement is 331 with an explicit comparison rule; version 3->4; "
+                             "no other field moved"},
 }
 
 

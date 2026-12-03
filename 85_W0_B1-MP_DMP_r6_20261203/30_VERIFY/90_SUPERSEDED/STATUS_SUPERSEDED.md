@@ -1,7 +1,6 @@
-# 30_VERIFY / 90_SUPERSEDED — 已被取代的核證件
 
-此目錄只放「已被取代」或「候選階段」的核證件；活動核證件在 `30_VERIFY/`。
-每個檔案被取代的原因見 `HYGIENE_AUDIT.json` 的 `quarantined` 段。
+## R12 批次（2026-12-03 晚）
 
-判準：同一份證據有 rev2/rev3 時，只有最高 rev 且可重現者留在活動層；
-被取代者一律保留（不刪），因為它們記錄了檢查器本身的演進與曾犯的錯。
+- 19 件已被取代收據移入本目錄（B4 locator v1–v4、B7_EXACT_SET v1 世代、POST_CURRENT/POST_V6、自測 rev2/POST_CURRENT/POST_V6、A5_STRUCT_B7_V5/V6、B7_V6_BUILD、HYGIENE_AUDIT.rev2、PUBLISH_RECEIPT r6 三張與 r7）。
+- 2 件位元重複收據刪除（`B7_EXACT_SET_V3.POST_PUBLISH_R8` 與 `SELFTEST_B7_V3.POST_PUBLISH_R8`，皆與其 POST_V6 逐 byte 相同）。
+- 判準：每個 artefact 只留一個活動世代；淘汰品不刪只移；真重複才刪。

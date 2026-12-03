@@ -1,0 +1,34 @@
+{
+ "schema": "SST.PH01.W0.B7_V7_BUILD/1",
+ "source_sha256": "da9d253f31a80b6c7b84d2bc6458dc0908a617fbbe94adf6230b857d89e15a43",
+ "candidate": "C:\\Projects\\Agent_Workspace\\SQS-THC_MVP_Workspace\\SST_PLP_PH01_W0_B1-MP_DMP_r6\\60_CLOSEOUT\\candidates\\W0Handoff-TT.draft.v7.md",
+ "candidate_sha256": "03b530f4426b4845d69f61cd053bb6d3f40fb18c835620c6d31b4d0e14b9267e",
+ "bytes": 139228,
+ "semantic_diff": [
+  "hold_reason_rule",
+  "version"
+ ],
+ "measured": {
+  "hold_records": 453,
+  "distinct_keys": 437,
+  "textual_divergences": 331,
+  "comparison_rule": "for every hold record: B7's `reason` vs the enclosing producer unit's own hold reason(s) (membership); a B7-sourced record is compared to its unit's disposition. `textual_divergences` counts records where no producer reason matches verbatim.",
+  "reproduced_by": "10_CODE/a5_struct_b7_v6.py (divergence_count) on the then-current product set",
+  "superseded_figure": {
+   "value": 382,
+   "why_not_carried": "382 predates B6's producer reasons entering the comparison set: 382 = 331 + 51, and 51 is exactly B6's hold-record count. A metric whose value depends on which producers happened to be loaded is retired, not re-stated."
+  }
+ },
+ "precommit_exact_set": {
+  "verdict": "EXACT",
+  "hard_findings": 0,
+  "expected": [
+   437,
+   453
+  ],
+  "declared": [
+   437,
+   453
+  ]
+ }
+}
