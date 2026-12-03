@@ -1,0 +1,55 @@
+{
+ "schema": "SST.PH01.W0.PUBLISH_RECEIPT/1",
+ "claim": "publication record only; not an acceptance",
+ "at": "2026-12-03T13:58:42+0800",
+ "window_id": "WIN-6d66ad76e0db",
+ "repo": "https://github.com/shw097-team/SQS-THC_MVP",
+ "branch": "main",
+ "push": {
+  "from_commit": "baaf4d859886e2fb5811cf2f09545f338bd61721",
+  "to_commit": "b5b8db8ee509e29854ac81df8bf0150550383c53",
+  "fast_forward": true,
+  "force": false,
+  "manifest_files": 94,
+  "purpose": "T1 generation-drift repair: publish the full 10_CODE set (dmp_commit hardening, index-resolved B7 checker/selftest, b4_func_probe, b8_control_check, b8_audit_matrix, build_b7_v6, publish scripts) plus new receipts and the rewritten CLOSEOUT/HANDOFF and the F03 PD_PATCH proposal"
+ },
+ "drift_closed": {
+  "before": {
+   "missing_in_repo": [
+    "b4_base_locator.py",
+    "b4_base_locator_v3.py",
+    "b4_func_probe.py",
+    "b8_control_check.py",
+    "build_b7_v6.py",
+    "publish_r7.sh"
+   ],
+   "sha_drift": [
+    "b7_exact_set_v3.py",
+    "dmp_commit.py",
+    "selftest_b7_v3.py"
+   ]
+  },
+  "after": "10_CODE 25/25 byte-equal at the pushed commit"
+ },
+ "remote_readback": {
+  "method": "raw.githubusercontent.com at the pushed commit, re-hashed",
+  "verified": "25/25 (all 10_CODE files + CLOSEOUT/HANDOFF/PD_PATCH/B8_AUDIT_MATRIX/PRODUCTS.json/products/W0Handoff-TT.draft.v6.md)",
+  "mismatch": []
+ },
+ "post_publish_checks": {
+  "b7_exact_set": "EXACT 437/453, hard_findings 0 (receipt byte-identical to the pre-publish run)",
+  "selftest": "13/13 PASS",
+  "products_unchanged": {
+   "B3": "b9400813",
+   "B4": "914d2941",
+   "B5": "f52c7f9f",
+   "B6": "c936e936",
+   "B7": "da9d253f"
+  }
+ },
+ "not_published": [
+  "K 私有規格",
+  "window.token、owner key、PAT 副本",
+  "受限原始來源與金融資料"
+ ]
+}
